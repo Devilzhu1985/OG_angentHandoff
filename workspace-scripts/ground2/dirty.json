@@ -1,0 +1,89 @@
+{
+ "ok": true,
+ "lines": [],
+ "actors": [
+  {
+   "actor": "SM_GroundPebble_A14",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/0/50/JCUYPWXXVM65JQUHVLYCAB"
+  },
+  {
+   "actor": "SM_GroundPebble_A17",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/0/NE/FSOGOC4KYRBYVI9KPH452W"
+  },
+  {
+   "actor": "SM_GroundPebble_A4",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/0/QI/9LTZIOROKRJ7FMSAOQ4MN6"
+  },
+  {
+   "actor": "SM_GroundPebble_A7",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/1/DN/ACAPC2KXO4O0V27JMSFEAK"
+  },
+  {
+   "actor": "SM_GroundPebble_A15",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/1/K0/P0QPVFX2LQTVBI9BHTLLWO"
+  },
+  {
+   "actor": "SM_GroundPebble_A13",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/3/AK/E4HX3JGJW3ZM15ERHJ14EJ"
+  },
+  {
+   "actor": "SM_GroundPebble_A10",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/4/AA/T5XQGJLH2F4PLGU8P68AOS"
+  },
+  {
+   "actor": "SM_GroundPebble_A19",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/5/VC/Z91ZX239O019TE5G8UXHMK"
+  },
+  {
+   "actor": "SM_GroundPebble_A2",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/6/37/K0SS7F4FYV7FUTYL6KT5Z6"
+  },
+  {
+   "actor": "SM_GroundPebble_A8",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/7/FW/Q0OH468UQD21DZH8FPTCMK"
+  },
+  {
+   "actor": "SM_GroundPebble_A20",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/8/KV/KBP4I5ULVRFKP6VLC7HVV9"
+  },
+  {
+   "actor": "SM_GroundPebble_A12",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/A/PR/WHP44OPD1B6T3RWVS7SGA9"
+  },
+  {
+   "actor": "SM_GroundPebble_A6",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/A/YG/D3XQIATQHUUZDFHBYLEHZU"
+  },
+  {
+   "actor": "SM_GroundPebble_A16",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/A/ZF/50BM5PWZ2M43SCLQLX47FX"
+  },
+  {
+   "actor": "SM_GroundPebble_A5",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/B/2V/B5MLGOPH92AEHTBQX4Y9BH"
+  },
+  {
+   "actor": "SM_GroundPebble_A3",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/C/A0/1CY2SDU5BZN603H6N60O2X"
+  },
+  {
+   "actor": "SM_ConcreteCracked_B_Mod4",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/C/WA/YM4W1SZU1YF4MCIRCE8Y1Y"
+  },
+  {
+   "actor": "SM_GroundPebble_A9",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/D/Z8/85VEJ2FLAK5X8D06UR6T75"
+  },
+  {
+   "actor": "SM_GroundPebble_A",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/E/CS/IAMR6FJPJ3ER89AZQ4FVTO"
+  },
+  {
+   "actor": "SM_GroundPebble_A18",
+   "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/E/GD/284T8XK0G2ZWAFRDZ3CZME"
+  }
+ ],
+ "dirty_maps": [],
+ "dirty_content": [],
+ "remote_success": true
+}

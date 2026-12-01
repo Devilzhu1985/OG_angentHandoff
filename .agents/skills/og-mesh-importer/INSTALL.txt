@@ -1,0 +1,12 @@
+安装 / Install
+==============
+1. 把本 zip 里的 `og-mesh-importer` 文件夹整个解压到
+   C://Users//<你的用户名>//.workbuddy//skills//
+   结果应为 ...\.workbuddy\skills\og-mesh-importer\SKILL.md
+2. 重启 WorkBuddy。
+3. 在设置的 Skills 列表里确认 og-mesh-importer 已启用、并允许 AI 自动调用（不是“仅手动”）。
+
+依赖：脚本用 Python 3.12 + numpy / Pillow / tkinter 运行。
+本机原来用的是 ~/.workbuddy/binaries/python/envs/toolbuild；新电脑上没有的话，
+让 AI 建一个同名 venv 并 pip install numpy pillow（另需 tkinterdnd2；完整构建见 scripts/tool/build.bat 和 PICKUP.md）。
+项目路径默认 D://OG2//MMO//UE5//IMMO_Client//IMMO_Client.uproject，可用环境变量 OG_UPROJECT 改。

@@ -1,0 +1,42 @@
+{
+ "ok": true,
+ "lines": [
+  "WRITE: done 4, skipped 0, errors 0"
+ ],
+ "done": [
+  {
+   "src": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA",
+   "values_from": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA",
+   "saved": true,
+   "mismatch": []
+  },
+  {
+   "src": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_Dark",
+   "values_from": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_Dark",
+   "saved": true,
+   "mismatch": []
+  },
+  {
+   "src": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet",
+   "values_from": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet",
+   "saved": true,
+   "mismatch": []
+  },
+  {
+   "src": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet1",
+   "values_from": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet1",
+   "saved": true,
+   "mismatch": []
+  }
+ ],
+ "skipped": [],
+ "errors": [],
+ "checked_out": [
+  "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\PW\\Art\\Env\\ThirdParty\\Ground\\RubbleA\\MI_RubbleA.uasset",
+  "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\PW\\Art\\Env\\ThirdParty\\Ground\\RubbleA\\MI_RubbleA_Dark.uasset",
+  "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\PW\\Art\\Env\\ThirdParty\\Ground\\RubbleA\\MI_RubbleA_DarknWet.uasset",
+  "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\PW\\Art\\Env\\ThirdParty\\Ground\\RubbleA\\MI_RubbleA_DarknWet1.uasset"
+ ],
+ "dry_run": false,
+ "remote_success": true
+}

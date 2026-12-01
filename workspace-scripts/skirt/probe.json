@@ -1,0 +1,167 @@
+{
+ "ok": true,
+ "lines": [],
+ "meshes": {
+  "/Game/OG2/IMMOArts/Environments/Building/Landmarks/TheWalledCity/Mesh/SM_Building_TheWalledCity_WaterWellBaseSkirtA_01": {
+   "keep": 0.02748,
+   "fallback_pct": 0.14543,
+   "trim_err": 0.0,
+   "nanite_tris": 21921,
+   "fallback_tris": 3186,
+   "size_cm": [
+    167,
+    438,
+    17
+   ],
+   "collision": {
+    "boxes": 0,
+    "convex": 0,
+    "spheres": 0,
+    "capsules": 0,
+    "trace": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "collision_profile": "BlockAll"
+  },
+  "/Game/Developers/hongczhu/_wb_probe_tmp/skirt_rev1/SM_Building_TheWalledCity_WaterWellBaseSkirtA_01": {
+   "keep": 1.0,
+   "fallback_pct": 1.0,
+   "trim_err": 0.0,
+   "nanite_tris": 792103,
+   "fallback_tris": 6393,
+   "size_cm": [
+    167,
+    438,
+    17
+   ],
+   "collision": {
+    "boxes": 0,
+    "convex": 1,
+    "spheres": 0,
+    "capsules": 0,
+    "trace": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "collision_profile": "BlockAll"
+  },
+  "/Game/OG2/IMMOArts/Environments/Building/Landmarks/TheWalledCity/Mesh/SM_Building_TheWalledCity_WaterWellBaseSkirtB_01": {
+   "keep": 0.02122,
+   "fallback_pct": 0.1454,
+   "trim_err": 0.0,
+   "nanite_tris": 8061,
+   "fallback_tris": 1172,
+   "size_cm": [
+    277,
+    74,
+    20
+   ],
+   "collision": {
+    "boxes": 0,
+    "convex": 0,
+    "spheres": 0,
+    "capsules": 0,
+    "trace": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "collision_profile": "BlockAll"
+  },
+  "/Game/Developers/hongczhu/_wb_probe_tmp/skirt_rev1/SM_Building_TheWalledCity_WaterWellBaseSkirtB_01": {
+   "keep": 1.0,
+   "fallback_pct": 1.0,
+   "trim_err": 0.0,
+   "nanite_tris": 286126,
+   "fallback_tris": 8087,
+   "size_cm": [
+    277,
+    74,
+    20
+   ],
+   "collision": {
+    "boxes": 0,
+    "convex": 1,
+    "spheres": 0,
+    "capsules": 0,
+    "trace": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "collision_profile": "BlockAll"
+  },
+  "/Game/OG2/IMMOArts/Environments/Building/Landmarks/TheWalledCity/Mesh/SM_Building_TheWalledCity_WaterWellBaseSkirtC_01": {
+   "keep": 0.02106,
+   "fallback_pct": 0.14542,
+   "trim_err": 0.0,
+   "nanite_tris": 11335,
+   "fallback_tris": 1647,
+   "size_cm": [
+    102,
+    353,
+    21
+   ],
+   "collision": {
+    "boxes": 0,
+    "convex": 0,
+    "spheres": 0,
+    "capsules": 0,
+    "trace": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "collision_profile": "BlockAll"
+  },
+  "/Game/Developers/hongczhu/_wb_probe_tmp/skirt_rev1/SM_Building_TheWalledCity_WaterWellBaseSkirtC_01": {
+   "keep": 1.0,
+   "fallback_pct": 1.0,
+   "trim_err": 0.0,
+   "nanite_tris": 505449,
+   "fallback_tris": 7122,
+   "size_cm": [
+    102,
+    353,
+    21
+   ],
+   "collision": {
+    "boxes": 0,
+    "convex": 1,
+    "spheres": 0,
+    "capsules": 0,
+    "trace": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "collision_profile": "BlockAll"
+  },
+  "/Game/OG2/IMMOArts/Environments/Building/Landmarks/TheWalledCity/Mesh/SM_Building_TheWalledCity_WaterWellBaseSkirtD_01": {
+   "keep": 0.01907,
+   "fallback_pct": 0.14539,
+   "trim_err": 0.0,
+   "nanite_tris": 8440,
+   "fallback_tris": 1227,
+   "size_cm": [
+    307,
+    79,
+    20
+   ],
+   "collision": {
+    "boxes": 0,
+    "convex": 0,
+    "spheres": 0,
+    "capsules": 0,
+    "trace": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "collision_profile": "BlockAll"
+  },
+  "/Game/Developers/hongczhu/_wb_probe_tmp/skirt_rev1/SM_Building_TheWalledCity_WaterWellBaseSkirtD_01": {
+   "keep": 1.0,
+   "fallback_pct": 1.0,
+   "trim_err": 0.0,
+   "nanite_tris": 375772,
+   "fallback_tris": 8250,
+   "size_cm": [
+    307,
+    79,
+    20
+   ],
+   "collision": {
+    "boxes": 0,
+    "convex": 1,
+    "spheres": 0,
+    "capsules": 0,
+    "trace": "<CollisionTraceFlag.CTF_USE_DEFAULT: 0>"
+   },
+   "collision_profile": "BlockAll"
+  }
+ },
+ "remote_success": true
+}

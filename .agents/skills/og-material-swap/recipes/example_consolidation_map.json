@@ -1,0 +1,12 @@
+{
+ "_why": "Hong 2026-11-18 13:47: recommended hue-family consolidation (same cat, hue<=20, sat<=0.25, <=1EV)",
+ "merge": {
+  "/Game/OG2/IMMOArts/Environments/Prop/BolanStreet/Material/MI_Prop_Signboard_Light_12": "/Game/CampDraft/SampleScene/Prop/Material/MI_SampleScene_Prop_Signboard_Light03_14",
+  "/Game/Developers/biuuli/M/LDtemp_MI_EmissiveMaster": "/Game/CampDraft/SampleScene/Prop/Material/MI_SampleScene_Prop_Signboard_Light03_14",
+  "/Game/OG2/IMMOArts/Environments/Prop/BolanStreet/Material/MI_Prop_Signboard_Light_07": "/Game/OG2/IMMOArts/Environments/Prop/BolanStreet/Material/MI_Prop_Signboard_Light_02",
+  "/Game/CampDraft/SampleScene/Prop/Material/MI_SampleScene_Prop_Signboard_Light03_13": "/Game/OG2/IMMOArts/Environments/Props/KWC/MI/MI_Props_KWC_VendingMachine_02_Emissive",
+  "/Game/Developers/karakang/Materials/M_PureEmissive_Inst1": "/Game/OG2/IMMOArts/Environments/Prop/BolanStreet/Material/MI_Prop_Signboard_Light_33",
+  "/Game/OG2/IMMOArts/Environments/Prop/BolanStreet/Material/MI_Prop_Signboard_Light_21": "/Game/OG2/IMMOArts/Environments/Prop/BolanStreet/Material/MI_Prop_Signboard_Light_22",
+  "/Game/OG2/IMMOArts/TTP/Paris/Effects/EmissiveLight_01/mi_EmissiveLight_01_01": "/Game/OG2/IMMOArts/Environments/Props/Common/Lighting/MI/MI_Props_Lighting_IndustrialLighting_01_02"
+ }
+}

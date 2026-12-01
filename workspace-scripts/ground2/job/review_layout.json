@@ -1,0 +1,158 @@
+[
+ {
+  "id": "A01",
+  "group": "A",
+  "group_desc": "Asphalt patch -> M_Variation_Simple",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/SM_AsphaltCracked.SM_AsphaltCracked",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch.MI_KowloonCity_Ground_AsphaltPatch"
+  ],
+  "mats_conv": [
+   "/Game/Developers/hongczhu/Ground2/Copies/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch.MI_KowloonCity_Ground_AsphaltPatch"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_KowloonCity_Ground_AsphaltPatch"
+  ],
+  "note": "old: M_Env_Building",
+  "conv_target": "M_Variation_Simple",
+  "conv_info": [
+   {
+    "slot_mi": "MI_KowloonCity_Ground_AsphaltPatch",
+    "text": "MI_KowloonCity_Ground_AsphaltPatch: M_Env_Building -> tint (0.332 0.313 0.290) rough (-0.10-1.10) spec 0.5",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "group": "A",
+  "group_desc": "Asphalt patch -> M_Variation_Simple",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/SM_AsphaltCracked.SM_AsphaltCracked",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch1.MI_KowloonCity_Ground_AsphaltPatch1"
+  ],
+  "mats_conv": [
+   "/Game/Developers/hongczhu/Ground2/Copies/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch1.MI_KowloonCity_Ground_AsphaltPatch1"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_KowloonCity_Ground_AsphaltPatch1"
+  ],
+  "note": "old: M_EV_Scene_Basic_Cutout",
+  "conv_target": "M_Variation_Simple",
+  "conv_info": [
+   {
+    "slot_mi": "MI_KowloonCity_Ground_AsphaltPatch1",
+    "text": "MI_KowloonCity_Ground_AsphaltPatch1: M_EV_Scene_Basic_Cutout -> tint (0.834 0.754 0.754) rough (0.00-0.75) spec 0.5",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "group": "A",
+  "group_desc": "Asphalt patch -> M_Variation_Simple",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/SM_AsphaltCracked.SM_AsphaltCracked",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatchDark.MI_KowloonCity_Ground_AsphaltPatchDark"
+  ],
+  "mats_conv": [
+   "/Game/Developers/hongczhu/Ground2/Copies/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatchDark.MI_KowloonCity_Ground_AsphaltPatchDark"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_KowloonCity_Ground_AsphaltPatchDark"
+  ],
+  "note": "old: M_EV_Scene_Basic_Cutout",
+  "conv_target": "M_Variation_Simple",
+  "conv_info": [
+   {
+    "slot_mi": "MI_KowloonCity_Ground_AsphaltPatchDark",
+    "text": "MI_KowloonCity_Ground_AsphaltPatchDark: M_EV_Scene_Basic_Cutout -> tint (0.834 0.754 0.754) rough (0.00-0.75) spec 0.5",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "id": "P01",
+  "group": "B",
+  "group_desc": "Pebble patch: Atrium override vs mesh default",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/SM_GroundPebble_A.SM_GroundPebble_A",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+  ],
+  "mats_conv": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A.MI_GroundPebble_A"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_Common_concrete_07_a"
+  ],
+  "note": "Atrium look today (concrete_07_a, WP UV)",
+  "conv_target": "M_Variation_Simple (MI_GroundPebble_A, already approved)",
+  "conv_info": [
+   {
+    "slot_mi": "MI_GroundPebble_A",
+    "text": "drop Atrium override MI_Common_concrete_07_a -> mesh default MI_GroundPebble_A",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "id": "P02",
+  "group": "B",
+  "group_desc": "Pebble POM test",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/SM_GroundPebble_A.SM_GroundPebble_A",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A.MI_GroundPebble_A"
+  ],
+  "mats_conv": [
+   "/Game/Developers/hongczhu/Ground2/POMTest/MI_GroundPebble_A_POM010.MI_GroundPebble_A_POM010"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_GroundPebble_A"
+  ],
+  "note": "orig: MI_GroundPebble_A (Variation_Simple)",
+  "conv_target": "M_Masked_Simple_POM",
+  "conv_info": [
+   {
+    "slot_mi": "MI_GroundPebble_A_POM010",
+    "text": "POM height T_GroundPebbleA_H, ratio 0.010 (~1.4 cm on the 138 cm patch), 16 steps, ref 0.5",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "id": "P03",
+  "group": "B",
+  "group_desc": "Pebble POM test",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/SM_GroundPebble_A.SM_GroundPebble_A",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A.MI_GroundPebble_A"
+  ],
+  "mats_conv": [
+   "/Game/Developers/hongczhu/Ground2/POMTest/MI_GroundPebble_A_POM025.MI_GroundPebble_A_POM025"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_GroundPebble_A"
+  ],
+  "note": "orig: MI_GroundPebble_A (Variation_Simple)",
+  "conv_target": "M_Masked_Simple_POM",
+  "conv_info": [
+   {
+    "slot_mi": "MI_GroundPebble_A_POM025",
+    "text": "POM height T_GroundPebbleA_H, ratio 0.025 (~3.5 cm on the 138 cm patch), 16 steps, ref 0.5",
+    "flags": []
+   }
+  ]
+ }
+]

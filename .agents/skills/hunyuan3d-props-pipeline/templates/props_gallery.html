@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OG2 城寨道具 · AI 模型画廊</title>
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg:#f5f6fa; --card:#fff; --ink:#1f2937; --ink2:#5f6b7a; --line:#e5e8ef; --radius:14px; --accent:#0c5a45; }
+  body { font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:34px 24px 4px; text-align:center; }
+  .badge { display:inline-block; font-size:13px; color:var(--accent); background:#e1f5ee; border:1px solid #9fe1cb; padding:4px 14px; border-radius:999px; margin-bottom:10px; }
+  h1 { font-size:24px; font-weight:600; letter-spacing:.5px; }
+  header p { margin-top:8px; font-size:13px; color:var(--ink2); }
+  main { max-width:1240px; margin:0 auto; padding:18px 22px 44px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; cursor:pointer; transition:transform .15s ease, box-shadow .15s ease; }
+  .card:hover { transform:translateY(-3px); box-shadow:0 6px 18px rgba(31,41,55,.10); }
+  .thumb { position:relative; width:100%; aspect-ratio:1/1; background:#eef0f4; overflow:hidden; display:grid; grid-template-columns:1fr 1fr; gap:0; }
+  .thumb .half { position:relative; min-width:0; }
+  .thumb .half img { width:100%; height:100%; object-fit:contain; display:block; background:#fff; }
+  .thumb .half .tg { position:absolute; left:4px; top:4px; font-size:10px; padding:2px 6px; border-radius:6px; color:#fff; background:rgba(17,24,39,.68); z-index:1; }
+  .thumb .half .tg.ref { background:rgba(12,90,69,.82); }
+  .thumb .half .tg.gen { background:rgba(79,70,229,.82); }
+  .status { position:absolute; top:8px; right:8px; font-size:11px; padding:3px 10px; border-radius:999px; background:rgba(255,255,255,.92); color:var(--accent); border:1px solid #9fe1cb; z-index:2; }
+  .status.wip { color:#8a6d1a; background:rgba(255,255,255,.92); border-color:#ecd9a0; }
+  .card h3 { font-size:14px; font-weight:600; padding:12px 14px 2px; }
+  .card .meta { font-size:12px; color:var(--ink2); padding:0 14px 12px; line-height:1.7; }
+  /* 模态框：左右分栏 */
+  .modal { position:fixed; inset:0; background:rgba(15,23,42,.60); display:none; align-items:center; justify-content:center; z-index:50; padding:18px; }
+  .modal.open { display:flex; }
+  .modal-box { width:min(1240px,96vw); max-height:94vh; background:#fff; border-radius:16px; overflow:hidden; display:flex; flex-direction:column; }
+  .modal-head { display:flex; align-items:center; justify-content:space-between; padding:13px 18px; border-bottom:1px solid var(--line); gap:12px; }
+  .modal-head h2 { font-size:16px; font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .modal-head button { border:none; background:#eef0f4; font-size:13px; padding:6px 12px; border-radius:8px; cursor:pointer; color:var(--ink); }
+  .modal-head button:hover { background:#e2e6ec; }
+  .head-right { display:flex; align-items:center; gap:8px; flex-shrink:0; }
+  .head-right #mCount { font-size:12px; color:var(--ink2); margin-right:2px; }
+  .mbody { display:flex; flex:1; min-height:0; }
+  .mleft { width:280px; flex-shrink:0; border-right:1px solid var(--line); padding:14px 16px; overflow-y:auto; }
+  .mleft .lab { font-size:11px; color:var(--ink2); margin:10px 0 6px; font-weight:600; letter-spacing:.5px; }
+  .mleft img { width:100%; border-radius:10px; border:1px solid var(--line); display:block; background:#fff; }
+  .mleft .dims { font-size:12px; line-height:1.8; color:#374151; background:#f5f6fa; border-radius:10px; padding:10px 12px; border-left:3px solid var(--accent); }
+  .mv-wrap { position:relative; flex:1; min-width:0; background:#eef0f4; }
+  model-viewer { width:100%; height:100%; --poster-color:#eef0f4; }
+  .mv-msg { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); font-size:13px; color:#4b5563; background:rgba(238,240,244,.92); padding:8px 14px; border-radius:8px; }
+  .mv-hint { position:absolute; left:50%; bottom:10px; transform:translateX(-50%); font-size:11px; color:#6b7280; background:rgba(255,255,255,.85); padding:3px 12px; border-radius:999px; pointer-events:none; }
+  /* 底部缩略图导航 */
+  .mnav { border-top:1px solid var(--line); padding:10px 16px; display:flex; gap:8px; overflow-x:auto; background:#fbfbfc; }
+  .mnav .tn { width:56px; height:56px; flex-shrink:0; border-radius:8px; overflow:hidden; border:2px solid var(--line); cursor:pointer; background:#fff; opacity:.6; transition:all .15s ease; }
+  .mnav .tn img { width:100%; height:100%; object-fit:cover; }
+  .mnav .tn.on { border-color:var(--accent); opacity:1; transform:translateY(-2px); box-shadow:0 2px 8px rgba(12,90,69,.25); }
+  footer { text-align:center; font-size:12px; color:#9aa3af; padding:20px 0 34px; }
+  @media (max-width:820px){
+    .mbody { flex-direction:column; }
+    .mleft { width:100%; border-right:none; border-bottom:1px solid var(--line); max-height:200px; display:flex; gap:12px; align-items:flex-start; }
+    .mleft .lab { margin-top:0; }
+    .mleft img { width:120px; }
+    .mv-wrap { min-height:45vh; }
+  }
+  @media (max-width:640px){ .grid{grid-template-columns:repeat(2,1fr);} }
+</style>
+</head>
+<body>
+<header>
+  <div class="badge">OG2 城寨道具 · 混元 3D 生成管线</div>
+  <h1>AI 模型画廊</h1>
+  <p>卡片双图对比（参考图 vs 生成图）· 点击查看交互式 3D</p>
+</header>
+<main>
+  <div class="grid" id="grid"></div>
+</main>
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2 id="mTitle"></h2>
+      <div class="head-right">
+        <span id="mCount"></span>
+        <button onclick="prevItem()">‹ 上一个</button>
+        <button onclick="nextItem()">下一个 ›</button>
+        <button onclick="closeModal()">✕ 关闭</button>
+      </div>
+    </div>
+    <div class="mbody">
+      <div class="mleft">
+        <div class="lab">参考图（表格图示）</div>
+        <img id="mRef" alt="参考图" onerror="this.style.display='none'">
+        <div class="lab">尺寸规格</div>
+        <div class="dims" id="mDims"></div>
+      </div>
+      <div class="mv-wrap">
+        <model-viewer id="mViewer" camera-controls auto-rotate shadow-intensity="1" exposure="1.1" camera-orbit="0deg 75deg auto" camera-target="auto"></model-viewer>
+        <div class="mv-msg" id="mMsg"></div>
+        <div class="mv-hint">拖拽旋转 · 滚轮缩放</div>
+      </div>
+    </div>
+    <div class="mnav" id="mNav"></div>
+  </div>
+</div>
+<footer>OG2 城寨道具资产管线 · 混元 3D / Tripo / Azure · 2026-08-17 · 共 <span id="cnt"></span> 个模型</footer>
+<script>
+var ITEMS = [
+  { name:"SM_Props_Kitchen_BeerGlass_01", title:"杯子 · 大排档", dims:"目标 高12 / 口7.6 / 底6.2 cm<br>实测 高12.00 / 径7.77 cm（图生版）", status:"已生成", ref:"props_out/_参考图_clean/R002_杯子_clean.png" },
+  { name:"SM_Props_Electronic_Phone_01", title:"手机 · 城寨", dims:"目标 14.76×7.16×0.78 cm<br>实测 14.76×7.17×0.78 cm（图生版）", status:"已生成", ref:"props_out/_参考图_clean/phone_2000s.png" },
+  { name:"SM_Props_Kitchen_ClayCookingPot_01", title:"汤锅 · 大排档", dims:"目标 径40 / 高37 cm<br>实测 径40.00 / 高37.00 cm（图生版）", status:"已生成", ref:"props_out/_参考图_clean/R012_汤锅_clean.png" },
+  { name:"SM_Props_Furniture_BambooChair_01", title:"竹椅 · 乘凉居民", dims:"目标 50×43×80 cm<br>实测 宽51 / 深43 / 高80 cm（图生版）", status:"已生成", ref:"props_out/_参考图/R028_竹椅.png" },
+  { name:"SM_Props_Food_TeaCup_01", title:"茶杯 · 茶餐厅", dims:"目标 8.5×5×7.5 cm / 碟14.5 cm<br>实测 12.22×12.00×7.01 cm（pivot 底心）", status:"已生成", ref:"props_out/_参考图/R039_茶杯（茶餐厅）.png" },
+  { name:"SM_Props_Kitchen_TeaPot_01", title:"茶壶 · 茶餐厅", dims:"目标 14×16×25.5 cm<br>实测 13.99×16.18×25.49 cm（pivot 底心）", status:"已生成", ref:"props_out/_参考图/R040_茶壶（茶餐厅用）.png" },
+  { name:"SM_Props_Office_NewSpaper_01", title:"中文报纸 · 茶餐厅", dims:"目标 38.5×27.5 cm<br>实测 38.5×27.5 cm（成報 1967 中文贴图）", status:"已生成", ref:"props_out/_参考图_clean/newspaper_zh.png" },
+  { name:"SM_Props_Food_EggTart_01", title:"蛋挞 · 点餐", dims:"目标 径7 cm ×3<br>实测 碟径20.00 / 高5.60 cm", status:"已生成", ref:"props_out/_参考图/R055_蛋挞.png" },
+  { name:"generated_model_20260817_105842", title:"Q版中国龙 · 演示", dims:"演示模型（非队列）", status:"演示", demo:true }
+];
+document.getElementById('cnt').textContent = ITEMS.length;
+
+/* 构建卡片（纯静态图，不挂 model-viewer —— 解决内存问题） */
+var grid = document.getElementById('grid');
+function thumbSrc(it){ return it.demo ? it.name + '_preview.png' : 'props_out/' + it.name + '/' + it.name + '_preview.png'; }
+function glbSrc(it){ return it.demo ? it.name + '.glb' : 'props_out/' + it.name + '/' + it.name + '.glb'; }
+ITEMS.forEach(function(it, idx){
+  var card = document.createElement('div');
+  card.className = 'card';
+  var cls = (it.status === '生成中') ? 'wip' : '';
+  var refHtml = it.ref
+    ? '<div class="half"><span class="tg ref">参考图</span><img src="' + it.ref + '" loading="lazy" onerror="this.parentNode.style.display=\'none\'"></div>'
+    : '';
+  card.innerHTML =
+    '<div class="thumb">' + refHtml +
+      '<div class="half"><span class="tg gen">生成图</span><img src="' + thumbSrc(it) + '" loading="lazy" onerror="this.parentNode.style.display=\'none\'"></div>' +
+      '<span class="status ' + cls + '">' + it.status + '</span></div>' +
+    '<h3>' + it.title + '</h3><div class="meta">' + it.name + '<br>' + it.dims.replace(/<br>/g,' ') + '</div>';
+  card.onclick = function(){ openModal(idx); };
+  grid.appendChild(card);
+});
+
+/* 模态框：只有一个 model-viewer（常驻内存仅 1 个模型） */
+var mv = document.getElementById('mViewer');
+var mMsg = document.getElementById('mMsg');
+var mNav = document.getElementById('mNav');
+var cur = 0;
+function buildNav(){
+  mNav.innerHTML = '';
+  ITEMS.forEach(function(it, i){
+    var tn = document.createElement('div');
+    tn.className = 'tn' + (i === cur ? ' on' : '');
+    tn.innerHTML = '<img src="' + thumbSrc(it) + '" loading="lazy" onerror="this.style.display=\'none\'">';
+    tn.title = it.title;
+    tn.onclick = function(e){ e.stopPropagation(); openModal(i); };
+    mNav.appendChild(tn);
+  });
+}
+function openModal(idx){
+  cur = idx;
+  var it = ITEMS[idx];
+  document.getElementById('mTitle').textContent = it.name + ' · ' + it.title;
+  document.getElementById('mCount').textContent = (idx + 1) + ' / ' + ITEMS.length;
+  document.getElementById('mDims').innerHTML = it.dims;
+  mMsg.textContent = '模型加载中…';
+  mv.setAttribute('src', glbSrc(it));
+  mv.setAttribute('poster', thumbSrc(it));
+  mv.setAttribute('reveal', 'auto');
+  var rimg = document.getElementById('mRef');
+  if (it.ref) { rimg.src = it.ref; rimg.style.display = 'block'; }
+  else { rimg.style.display = 'none'; }
+  document.querySelectorAll('.mnav .tn').forEach(function(t, i){ t.classList.toggle('on', i === idx); });
+  document.getElementById('modal').classList.add('open');
+}
+mv.addEventListener('load', function(){ mMsg.textContent = ''; });
+mv.addEventListener('error', function(){ mMsg.textContent = '模型加载失败（请通过 http://localhost:18899 访问本页）。'; });
+function closeModal(){ document.getElementById('modal').classList.remove('open'); }
+document.getElementById('modal').onclick = function(e){ if(e.target === this) closeModal(); };
+function prevItem(){ openModal((cur - 1 + ITEMS.length) % ITEMS.length); }
+function nextItem(){ openModal((cur + 1) % ITEMS.length); }
+document.addEventListener('keydown', function(e){
+  if (!document.getElementById('modal').classList.contains('open')) return;
+  if (e.key === 'ArrowLeft') prevItem();
+  else if (e.key === 'ArrowRight') nextItem();
+  else if (e.key === 'Escape') closeModal();
+});
+buildNav();
+</script>
+</body>
+</html>

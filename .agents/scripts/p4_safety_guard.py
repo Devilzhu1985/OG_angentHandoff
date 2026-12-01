@@ -121,9 +121,10 @@ def check_command(cmd: str, bypass_sandbox: bool) -> None:
                 )
 
         if subcmd in P4_DESTRUCTIVE_SUBCMDS:
+            extra = " Never run `p4 revert -k` on a whole folder — target individual file paths only." if subcmd == "revert" else ""
             respond(
                 "force_ask",
-                f"[SAFETY GUARD] Destructive Perforce command `p4 {subcmd}` requires explicit user confirmation.",
+                f"[SAFETY GUARD] Destructive Perforce command `p4 {subcmd}` requires explicit user confirmation.{extra}",
             )
         if subcmd in {"shelve", "change"} and any(a == "-d" for a in sub_args):
             respond(

@@ -1,0 +1,12 @@
+{
+ "ok": true,
+ "lines": [],
+ "queue_jobs": [],
+ "world": "/Game/OG2/IMMOArts/Maps/Login/L_Login.L_Login",
+ "graph_nodes": [
+  {
+   "err": "MovieGraphConfig: Failed to find property 'all_nodes' for attribute 'all_nodes' on 'MovieGraphConfig'"
+  }
+ ],
+ "remote_success": true
+}

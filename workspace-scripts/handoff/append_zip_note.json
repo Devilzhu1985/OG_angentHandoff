@@ -1,0 +1,7 @@
+[
+ {
+  "type": "insert_after",
+  "id": "",
+  "content": "<Heading level=\"2\">\n  14. 交接包（zip，可下载）\n</Heading>\n\n<Paragraph>\n  为了方便整包带走，第 13 节那套 skills、本次会话的工作流脚本、以及本交接文档，已经打成一个 zip：<Mark bold>OG2_技能与交接_2026-11-30.zip</Mark>（46.75 MiB，345 个条目）。资料库下载地址：https://www.workbuddy.cn/space/d/YmVKesZrN9QdIB4EgBIR4L\n</Paragraph>\n\n<BulletedList>包内结构：README_先看我.md（放置说明）、交接文档（完整版 + 11-29 历史版）、skills（9 个用户级 skill 的完整目录，含 references / scripts / board / templates / docs / _libs）、workspace-scripts（本次会话写的所有 .py / .json / .md / .html，不含图片和日志）。</BulletedList>\n\n<BulletedList>解压后把 skills 整个盖到新机器的 ~/.workbuddy/skills/；再按 §13.7 核对 P4、插件、python venv 和三个工具。源码里有硬编码的本机路径，按 §1.2 重映射。</BulletedList>\n\n<BulletedList>包里<Mark bold>不含</Mark>：沙盒 .uasset、渲染输出的 MP4 / PNG 序列、任何凭证或 token。这些要单独从项目盘拷。</BulletedList>"
+ }
+]

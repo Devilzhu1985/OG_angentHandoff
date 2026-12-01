@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "projectName": "Untitled art project",
+  "lanes": [
+    {
+      "id": "lock",
+      "title": "1 — Brief & locks",
+      "titleCN": "立项与锁定",
+      "color": "#e8f0fe",
+      "steps": [
+        {
+          "id": "game_brief",
+          "title": "Game brief & reference",
+          "titleCN": "游戏概述与参考",
+          "status": "pending",
+          "aiTemplate": "You are planning game art assets. Summarize: genre, camera (only change when user asks), art style (do not change unless user asks), target platform, and any reference images. Output a short bullet list and explicit LOCK statements for style and camera.",
+          "userAdjustments": "",
+          "attachmentUrls": []
+        },
+        {
+          "id": "style_sheet",
+          "title": "Style vocabulary",
+          "titleCN": "风格词表",
+          "status": "pending",
+          "aiTemplate": "From the agreed reference, extract a reusable style vocabulary: palette, silhouette rules, material language (e.g. flat-shade low-poly), and forbidden elements. Keep it under 12 bullets for reuse in every image prompt.",
+          "userAdjustments": "",
+          "attachmentUrls": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "2 — Lists & audit",
+      "titleCN": "清单与审核",
+      "color": "#e6f4ea",
+      "steps": [
+        {
+          "id": "alt_concept",
+          "title": "Optional alt concept",
+          "titleCN": "可选替代概念",
+          "status": "pending",
+          "aiTemplate": "If the user wants a variation, propose ONE alternate concept (different theme or tone) as a short pitch only. STOP and wait for approval before expanding the asset list.",
+          "userAdjustments": "",
+          "attachmentUrls": []
+        },
+        {
+          "id": "asset_categories",
+          "title": "Category asset lists",
+          "titleCN": "分类资产清单",
+          "status": "pending",
+          "aiTemplate": "Produce categorized asset lists (characters, env, props, VFX, UI, etc.) with clear names. For 3D: sizes in cm, modular rules, and animation list where relevant. STOP after lists for user approval.",
+          "userAdjustments": "",
+          "attachmentUrls": []
+        },
+        {
+          "id": "self_audit",
+          "title": "Self-audit",
+          "titleCN": "自检",
+          "status": "pending",
+          "aiTemplate": "Audit the plan: naming consistency, missing modular pieces, camera/perspective validity, duplicate assets, and whether choice gates / UI match the game loop. Output a table: Issue | Severity | Fix.",
+          "userAdjustments": "",
+          "attachmentUrls": []
+        }
+      ]
+    },
+    {
+      "id": "concepts",
+      "title": "3 — Concept art (gated)",
+      "titleCN": "概念图（分阶段确认）",
+      "color": "#fef7e0",
+      "steps": [
+        {
+          "id": "master_sheets",
+          "title": "Master sheets per category",
+          "titleCN": "各类总览主图",
+          "status": "pending",
+          "aiTemplate": "For each critical category, generate ONE master concept sheet that anchors style. Use the same lighting and palette. After each master: STOP and wait for user feedback before cutting individuals. Tool selection: for vista masters that must preserve a reference layout while applying a target style, use image-azure (gpt-image-2) text_to_image with a precise structural prompt enumerating every locked element by region — its long-prompt structural adherence beats image-to-image with Gemini Flash or Hunyuan; for per-piece asset cards use image-jimeng or image-gemini image_to_image with locked presentation spec. Prompts must say: no text, no labels on the image.",
+          "userAdjustments": "",
+          "attachmentUrls": []
+        },
+        {
+          "id": "individual_pass",
+          "title": "Individual concepts",
+          "titleCN": "单体概念",
+          "status": "pending",
+          "aiTemplate": "Using approved masters as reference, generate individual concept cards per asset. Filename = slug matching the planned asset list filename stem (the same stem that fill_xlsx.py uses). Re-run only what the user marks wrong.",
+          "userAdjustments": "",
+          "attachmentUrls": []
+        },
+        {
+          "id": "cohesion_pass",
+          "title": "Cohesion check",
+          "titleCN": "一致性检查",
+          "status": "pending",
+          "aiTemplate": "Compare random samples across categories against the style vocabulary. List mismatches and regenerate only those assets.",
+          "userAdjustments": "",
+          "attachmentUrls": []
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "title": "4 — Data export",
+      "titleCN": "数据导出",
+      "color": "#fce8f3",
+      "steps": [
+        {
+          "id": "excel_export",
+          "title": "Excel library",
+          "titleCN": "Excel 资产库",
+          "status": "pending",
+          "aiTemplate": "Fill kubee-style xlsx from template: Chinese 说明 from per-piece data (Python list/dict in fill_xlsx.py, NOT a CSV), 动画 column if applicable, 300px thumbs. User must close Excel if file is locked. Per-piece thumbs live in _thumbs/.",
+          "userAdjustments": "",
+          "attachmentUrls": []
+        },
+        {
+          "id": "html_sheet",
+          "title": "HTML visual sheet (xlsx embedded)",
+          "titleCN": "HTML 视觉图集（嵌入 Excel）",
+          "status": "pending",
+          "aiTemplate": "Build or update the HTML visual sheet so it is SELF-CONTAINED: (1) concept-card images base64-inlined as today; (2) the xlsx rendered as an inline data table grouped by category, with 80×80 per-row thumbnails (re-encode from _thumbs/, do not reuse 300×300); (3) a \"Download .xlsx\" button whose href is a base64 data URI of the xlsx binary. Implement via the {{TAG}} + _<tag>.fragment.html convention: a Python embed script (e.g. _build_xlsx_embed.py) writes the fragment, and the build script's dual resolver inlines fragments before falling back to PNG base64. Audits must skip fragment placeholders. Do NOT produce a CSV.",
+          "userAdjustments": "",
+          "attachmentUrls": []
+        }
+      ]
+    }
+  ]
+}

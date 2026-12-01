@@ -1,0 +1,51 @@
+{
+ "ok": true,
+ "lines": [],
+ "meshes": {
+  "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/SM_GroundPebble_A": {
+   "(mesh default)": {
+    "/Developers/vluweili/StallMap_03_WP": 1,
+    "/Developers/jaycecai/StallMap/L_WP_Stalll_HK_Map": 1,
+    "/Developers/peixianhong/StreamingStressTest/L_HK_Map_StressTest": 2,
+    "/OG2/Gameplay/Levelinstances/Level/Mission_PV/LI_LD_KwloonCity_MISSIONPV_0831": 6,
+    "/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01": 1,
+    "/OG2/IMMOArts/Environments/Prefabs/Buildings/Parkour/LI_Parkour_BG_Art": 7,
+    "/OG2/Gameplay/Mission/VerticalSliceGym/LevelInstances/LI_LA_KWC_Art_MissionFlow": 7,
+    "/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main": 1
+   },
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a": {
+    "/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01": 19
+   },
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_Ground_01": {
+    "/OG2/Gameplay/Mission/VerticalSliceGym/LevelInstances/LI_LA_KWC_Art_MissionFlow": 8,
+    "/OG2/IMMOArts/Environments/Prefabs/Buildings/Parkour/LI_Parkour_BG_Art": 8,
+    "/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main": 1
+   }
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/SM_AsphaltCracked": {
+   "(mesh default)": {
+    "/Developers/jaycecai/StallMap/L_WP_Stalll_HK_Map": 1,
+    "/Developers/peixianhong/StreamingStressTest/L_HK_Map_StressTest": 21,
+    "/Developers/vluweili/StallMap_03_WP": 1,
+    "/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01": 26,
+    "/OG2/Gameplay/Levelinstances/Level/Mission_PV/LI_LD_KwloonCity_MISSIONPV_0831": 31,
+    "/OG2/Gameplay/Mission/VerticalSliceGym/LevelInstances/LI_LA_KWC_Art_MissionFlow": 29,
+    "/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main": 10,
+    "/OG2/IMMOArts/Environments/Prefabs/Buildings/Parkour/LI_Parkour_BG_Art": 31,
+    "/OG2/IMMOArts/Environments/Prefabs/SetDressing/KWC/PLA_KWC_Block01_Ground_A": 3
+   },
+   "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch1": {
+    "/OG2/IMMOArts/Maps/TestCaseMap/L_HK_Map_Env_Test": 17,
+    "/OG2/IMMOArts/Maps/World_Map/L_HK_Map_LTeamMission": 17
+   },
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a": {
+    "/OG2/IMMOArts/Maps/World_Map/L_HK_Map_LTeamMission": 4,
+    "/OG2/IMMOArts/Maps/TestCaseMap/L_HK_Map_Env_Test": 4
+   },
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a + /Game/OG2/IMMOArts/Environments/Whitebox/Material/MI_WhiteBox_01 + /Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch1": {
+    "/OG2/IMMOArts/Maps/World_Map/L_HK_Map_LTeamMission": 1
+   }
+  }
+ },
+ "remote_success": true
+}

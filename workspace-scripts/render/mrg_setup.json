@@ -1,0 +1,122 @@
+{
+ "ok": true,
+ "lines": [
+  "global output nodes updated: 1"
+ ],
+ "queue_jobs": [],
+ "world": "/Game/OG2/IMMOArts/Maps/Login/L_Login.L_Login",
+ "graph_nodes": [
+  {
+   "cls": "MovieGraphGlobalOutputSettingNode",
+   "output_directory": "<Struct 'DirectoryPath' (0x000001C14013A2E8) {path: \"D:/WorkFiles/OG/Renders/Sequence/DemoGarage_Fight\"}>",
+   "ov_output_directory": true,
+   "output_resolution": "<Struct 'MovieGraphNamedResolution' (0x000001C14013A2F8) {profile_name: \"1440p (QHD)\", resolution: {x: 2560, y: 1440}, description: \"Quad high definition\"}>",
+   "ov_output_resolution": true,
+   "output_frame_rate": "<Struct 'FrameRate' (0x000001C14013A324) {numerator: 30, denominator: 1}>",
+   "ov_output_frame_rate": true
+  },
+  {
+   "cls": "MovieGraphGlobalGameOverridesNode",
+   "scalability_quality_level": "<MovieGraphScalabilityQualityLevel.CINEMATIC: 4>",
+   "ov_scalability_quality_level": true
+  },
+  {
+   "cls": "MovieGraphWarmUpSettingNode",
+   "num_warm_up_frames": 64,
+   "ov_num_warm_up_frames": true
+  },
+  {
+   "cls": "MovieGraphCameraSettingNode",
+   "shutter_timing": "<MoviePipelineShutterTiming.FRAME_OPEN: 0>",
+   "ov_shutter_timing": true
+  },
+  {
+   "cls": "MovieGraphSamplingMethodNode",
+   "temporal_sample_count": 8,
+   "ov_temporal_sample_count": true
+  },
+  {
+   "cls": "MovieGraphRenderLayerNode",
+   "layer_name": "Layer1",
+   "ov_layer_name": true
+  },
+  {
+   "cls": "MovieGraphImageSequenceOutputNode_PNG",
+   "file_name_format": "{sequence_name}.{layer_name}.{frame_number}",
+   "ov_file_name_format": true
+  },
+  {
+   "cls": "MovieGraphDeferredRenderPassNode",
+   "spatial_sample_count": 1,
+   "ov_spatial_sample_count": false,
+   "anti_aliasing_method": "<AntiAliasingMethod.AAM_TSR: 4>",
+   "ov_anti_aliasing_method": false
+  }
+ ],
+ "unexpected_add": [
+  "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\Developers\\hongczhu\\Cinematic_Temp\\Garage_raw_root_RenderGraph.uasset",
+  "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\Developers\\hongczhu\\Cinematic_Temp\\Garage_raw_root_RenderQueue_MRG.uasset"
+ ],
+ "copy_nodes": [
+  {
+   "cls": "MovieGraphGlobalOutputSettingNode",
+   "output_directory": "<Struct 'DirectoryPath' (0x000001C14013D2E8) {path: \"E:/Workfiles/OG2/Renders/Garage_raw_root/v01\"}>",
+   "ov_output_directory": true,
+   "output_resolution": "<Struct 'MovieGraphNamedResolution' (0x000001C14013D2F8) {profile_name: \"1440p (QHD)\", resolution: {x: 2560, y: 1440}, description: \"Quad high definition\"}>",
+   "ov_output_resolution": true,
+   "output_frame_rate": "<Struct 'FrameRate' (0x000001C14013D324) {numerator: 30, denominator: 1}>",
+   "ov_output_frame_rate": true
+  },
+  {
+   "cls": "MovieGraphGlobalGameOverridesNode",
+   "scalability_quality_level": "<MovieGraphScalabilityQualityLevel.CINEMATIC: 4>",
+   "ov_scalability_quality_level": true
+  },
+  {
+   "cls": "MovieGraphWarmUpSettingNode",
+   "num_warm_up_frames": 64,
+   "ov_num_warm_up_frames": true
+  },
+  {
+   "cls": "MovieGraphCameraSettingNode",
+   "shutter_timing": "<MoviePipelineShutterTiming.FRAME_OPEN: 0>",
+   "ov_shutter_timing": true
+  },
+  {
+   "cls": "MovieGraphSamplingMethodNode",
+   "temporal_sample_count": 8,
+   "ov_temporal_sample_count": true
+  },
+  {
+   "cls": "MovieGraphRenderLayerNode",
+   "layer_name": "Layer1",
+   "ov_layer_name": true
+  },
+  {
+   "cls": "MovieGraphImageSequenceOutputNode_PNG",
+   "file_name_format": "{sequence_name}.{layer_name}.{frame_number}",
+   "ov_file_name_format": true
+  },
+  {
+   "cls": "MovieGraphDeferredRenderPassNode",
+   "spatial_sample_count": 1,
+   "ov_spatial_sample_count": false,
+   "anti_aliasing_method": "<AntiAliasingMethod.AAM_TSR: 4>",
+   "ov_anti_aliasing_method": false
+  }
+ ],
+ "job": {
+  "name": "Garage_raw_root_v01",
+  "seq": "<Struct 'SoftObjectPath' (0x000001C2977CE440) {}>",
+  "map": "<Struct 'SoftObjectPath' (0x000001C2977CE468) {}>",
+  "graph": "/Game/Developers/hongczhu/Cinematic_Temp/Garage_raw_root_RenderGraph.Garage_raw_root_RenderGraph"
+ },
+ "saved_queue": true,
+ "queue_jobs_after": [
+  [
+   "Garage_raw_root_v01",
+   "<Struct 'SoftObjectPath' (0x000001C2977CE440) {}>"
+  ]
+ ],
+ "remote_success": true
+}

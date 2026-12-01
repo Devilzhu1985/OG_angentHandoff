@@ -1,0 +1,56 @@
+[
+ {
+  "id": "M01",
+  "group": "A",
+  "group_desc": "SM_GroundPebble_A: #4 (5736 tris, Nanite keep 0.5%) vs restored #3 (15312 tris, keep 50%)",
+  "mesh": "/Game/Developers/hongczhu/_wb_probe_tmp/rev4/SM_GroundPebble_A.SM_GroundPebble_A",
+  "mesh_conv": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/SM_GroundPebble_A.SM_GroundPebble_A",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+  ],
+  "mats_conv": [
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_Common_concrete_07_a (Atrium override)"
+  ],
+  "note": "left: rev #4 (CL 253238)",
+  "conv_target": "rev #3 (CL 227679) restored",
+  "conv_info": [
+   {
+    "slot_mi": "MI_Common_concrete_07_a (Atrium override)",
+    "text": "same material, mesh #3: 15312 tris / Nanite keep 50%",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "id": "M02",
+  "group": "A",
+  "group_desc": "SM_GroundPebble_A: #4 (5736 tris, Nanite keep 0.5%) vs restored #3 (15312 tris, keep 50%)",
+  "mesh": "/Game/Developers/hongczhu/_wb_probe_tmp/rev4/SM_GroundPebble_A.SM_GroundPebble_A",
+  "mesh_conv": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/SM_GroundPebble_A.SM_GroundPebble_A",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A.MI_GroundPebble_A"
+  ],
+  "mats_conv": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A.MI_GroundPebble_A"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_GroundPebble_A (mesh default)"
+  ],
+  "note": "left: rev #4 (CL 253238)",
+  "conv_target": "rev #3 (CL 227679) restored",
+  "conv_info": [
+   {
+    "slot_mi": "MI_GroundPebble_A (mesh default)",
+    "text": "same material, mesh #3: 15312 tris / Nanite keep 50%",
+    "flags": []
+   }
+  ]
+ }
+]

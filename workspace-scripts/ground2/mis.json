@@ -1,0 +1,409 @@
+{
+ "ok": true,
+ "lines": [],
+ "assets": [],
+ "unexpected_add": [],
+ "items": {
+  "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a": {
+   "class": "MaterialInstanceConstant",
+   "parent": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialMasters/M_EV_Scene_BaseBuilding.M_EV_Scene_BaseBuilding",
+   "scalars": {
+    "WP UV Scale": 260.0,
+    "WP UV Scale_add": 200.0,
+    "Normal Scale": 1.0,
+    "Roughness": 0.25,
+    "UV Scale 1": 260.0,
+    "UV Scale 1_add": 200.0,
+    "Base Normal Scale blend": 1.0,
+    "Normal Scale 1": 1.5,
+    "Roughness 1": 0.4000000059604645,
+    "UV Scale2": 400.0,
+    "UV Scale2_add": 400.0,
+    "Base Normal Scale Blend 2": 1.0,
+    "Normal Scale 2": 1.0,
+    "Roughness 2": 0.75,
+    "Blend Mask Intensity": 1.75,
+    "Blend Mask Contrast": 1.0,
+    "Mask UV_For Lerp Material": 500.0,
+    "Mask UV_For Lerp Material_add": 500.0,
+    "Blend Mask 2 Intensity": 0.6582469940185547,
+    "Blend Mask 2 Contrast": 1.828652024269104,
+    "RefractionDepthBias": 0.0
+   },
+   "vectors": {
+    "BaseColor": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "BaseColor 1": [
+     0.47396,
+     0.47396,
+     0.47396,
+     0.0
+    ]
+   },
+   "textures": {
+    "BaseCol": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/T_CourtYardGround/T_RoughConcrete_D.T_RoughConcrete_D",
+    "MRO": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/T_CourtYardGround/T_RoughConcrete_MRO.T_RoughConcrete_MRO",
+    "Normal": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/T_CourtYardGround/T_RoughConcrete_N.T_RoughConcrete_N",
+    "BaseCol 1": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/T_asphalt_D.T_asphalt_D",
+    "MRO 1": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/T_asphalt_MRO.T_asphalt_MRO",
+    "Normal 1": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/T_asphalt_N.T_asphalt_N",
+    "BaseCol 2": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/T_Common_Concrete_01_D.T_Common_Concrete_01_D",
+    "MRO 2": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/T_Common_Concrete_01_MRO.T_Common_Concrete_01_MRO",
+    "Normal 2": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/T_Common_Concrete_01_N.T_Common_Concrete_01_N",
+    "Noise Mask RGB": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/T_asphalt_H.T_asphalt_H"
+   },
+   "static_switches": {
+    "Debug Noise Mask Alpha_Detail 2": false,
+    "Debug Noise Mask Alpha_Detail": false,
+    "IsLocalSpace": false,
+    "Debug Noise Mask Alpha_Base": false,
+    "Debug Noise Mask For Blend Material": false,
+    "Invert Mask": false,
+    "Debug Base": false,
+    "Debug Detail": false,
+    "Invert Mask 2": false,
+    "Debug Noise Mask For Blend Material 2": false,
+    "Debug Detail 2": false,
+    "Use Detail 2": false,
+    "Base Use WP UV": true,
+    "Detail 1 Use WP UV": true,
+    "Detail 2 Use WP UV": true
+   },
+   "base_property_overrides": {
+    "override_blend_mode": false,
+    "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+    "override_shading_model": false,
+    "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "override_two_sided": false,
+    "two_sided": false,
+    "override_opacity_mask_clip_value": false,
+    "opacity_mask_clip_value": 0.33329999446868896,
+    "override_dithered_lod_transition": false,
+    "dithered_lod_transition": false,
+    "override_cast_dynamic_shadow_as_masked": false,
+    "cast_dynamic_shadow_as_masked": false,
+    "override_output_translucent_velocity": false,
+    "override_displacement_scaling": false
+   },
+   "phys_mat": "/Engine/EngineMaterials/DefaultPhysicalMaterial.DefaultPhysicalMaterial",
+   "chain": [
+    "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialMasters/M_EV_Scene_BaseBuilding.M_EV_Scene_BaseBuilding"
+   ],
+   "root_props": {
+    "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+    "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "two_sided": false,
+    "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+    "use_emissive_for_dynamic_area_lighting": false,
+    "used_with_nanite": true,
+    "used_with_instanced_static_meshes": true,
+    "translucency_lighting_mode": "<TranslucencyLightingMode.TLM_VOLUMETRIC_NON_DIRECTIONAL: 0>"
+   }
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A": {
+   "class": "MaterialInstanceConstant",
+   "parent": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/GenericShaders/MT_Props_MS.MT_Props_MS",
+   "scalars": {
+    "RefractionDepthBias": 0.0
+   },
+   "vectors": {
+    "BaseColorTint": [
+     0.5055,
+     0.52144,
+     0.57465,
+     1.0
+    ],
+    "Base Color Map HSV": [
+     0.0,
+     -0.512,
+     0.0,
+     0.0
+    ]
+   },
+   "textures": {
+    "BaseColor Map": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/T_GroundPebbleA_D.T_GroundPebbleA_D",
+    "Normal Map": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/T_GroundPebbleA_N.T_GroundPebbleA_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/T_GroundPebbleA_MRO.T_GroundPebbleA_MRO"
+   },
+   "static_switches": {},
+   "base_property_overrides": {
+    "override_blend_mode": false,
+    "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+    "override_shading_model": false,
+    "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "override_two_sided": false,
+    "two_sided": false,
+    "override_opacity_mask_clip_value": false,
+    "opacity_mask_clip_value": 0.33329999446868896,
+    "override_dithered_lod_transition": false,
+    "dithered_lod_transition": false,
+    "override_cast_dynamic_shadow_as_masked": false,
+    "cast_dynamic_shadow_as_masked": false,
+    "override_output_translucent_velocity": false,
+    "override_displacement_scaling": true
+   },
+   "phys_mat": null,
+   "chain": [
+    "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/GenericShaders/MT_Props_MS.MT_Props_MS",
+    "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Variation_Simple.M_Variation_Simple"
+   ],
+   "root_props": {
+    "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+    "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "two_sided": false,
+    "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+    "use_emissive_for_dynamic_area_lighting": false,
+    "used_with_nanite": true,
+    "used_with_instanced_static_meshes": true,
+    "translucency_lighting_mode": "<TranslucencyLightingMode.TLM_VOLUMETRIC_NON_DIRECTIONAL: 0>"
+   }
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch": {
+   "class": "MaterialInstanceConstant",
+   "parent": "/Game/PW/Art/MatLib/Env/RawMaterials/M_Env_Building.M_Env_Building",
+   "scalars": {
+    "Base_WorldAligned UV Scale": 400.0,
+    "Base_Normal Intensity": 1.0,
+    "Base_Roughness Contrast": 0.10000000149011612,
+    "Base_Roughness Intensity": 1.0,
+    "Base_Displacement Min": 0.550000011920929,
+    "Base_Displacement Max": 1.0,
+    "Layer1_WorldAligned UV Scale": 100.0,
+    "Layer1_BaseCol Contrast": 3.3412880897521973,
+    "Mix 1": 0.06918899714946747,
+    "Expand/Contract  1": 0.7933869957923889,
+    "Contrast 1": 0.5704010128974915,
+    "Blend Mask Intensity": 2.0430219173431396,
+    "Blend Mask Contrast": 37.94813537597656,
+    "Mask UV_For Lerp Material": 744.4255981445312,
+    "Mask UV_For Lerp Material_add": 500.0,
+    "BreakUp UV": 1539.6070556640625,
+    "BreakUp UV Intensity": 0.21333299577236176,
+    "BreakUp UV Contrast": 0.7501140236854553,
+    "RefractionDepthBias": 0.0
+   },
+   "vectors": {
+    "Base_BaseCol": [
+     0.3316,
+     0.31288,
+     0.28957,
+     0.0
+    ],
+    "Layer1_BaseCol": [
+     0.66377,
+     0.61866,
+     0.47969,
+     1.0
+    ],
+    "Mask 1 UV TillingOffset": [
+     1.0,
+     1.0,
+     -0.08,
+     0.176
+    ]
+   },
+   "textures": {
+    "Base_BaseCol": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/T_AsphaltCracked_D.T_AsphaltCracked_D",
+    "Base_MRO": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/T_AsphaltCracked_MRO.T_AsphaltCracked_MRO",
+    "Base_Normal": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/T_AsphaltCracked_N.T_AsphaltCracked_N",
+    "Base_Displacement": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/T_AsphaltCracked_MRO.T_AsphaltCracked_MRO",
+    "Layer1_BaseCol": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/T_SmoothConcrete_D.T_SmoothConcrete_D",
+    "Layer1_MRO": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/T_SmoothConcrete_MRO.T_SmoothConcrete_MRO",
+    "Layer1_Normal": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/T_SmoothConcrete_normal.T_SmoothConcrete_normal",
+    "Layer1_Displacement": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/T_SmoothConcrete_height.T_SmoothConcrete_height",
+    "Mask1": "/Game/PW/Art/Env/Buildings/Kowlooncity/Textures/Common/GrungeMasks/T_ConcreteBreakup_A.T_ConcreteBreakup_A",
+    "Noise Mask RGB": "/Game/PW/Art/MatLib/MatFunc/Env/Tex/Masks/TCom_Concrete_Base14Damaged_2x2_4K_height.TCom_Concrete_Base14Damaged_2x2_4K_height"
+   },
+   "static_switches": {
+    "Debug_BaseColor_White": false,
+    "Use Displacement?": true,
+    "Use World-Aligned Materials?": true,
+    "Base Use XYZ or XY": true,
+    "Base Use World-Aligned Materials?": false,
+    "Base Use CellBomb?": false,
+    "Layer1 Use XYZ or XY": true,
+    "Layer1 Use World-Aligned Materials?": true,
+    "Layer1 Use CellBomb?": false,
+    "Layer2 Use XYZ or XY": false,
+    "Layer2 Use World-Aligned Materials?": false,
+    "Layer2 Use CellBomb?": false,
+    "Layer3 Use XYZ or XY": false,
+    "Layer3 Use World-Aligned Materials?": false,
+    "Layer3 Use CellBomb?": false,
+    "Use Layer2?": false,
+    "Use Layer1?": false,
+    "Use Layer3?": false,
+    "Mask 1 Use Vertex Color R": true,
+    "Mask1 Use MaskMap": true,
+    "Mask 1 Use Vertex Color G": true,
+    "Mask 1 Use Vertex Color B": true,
+    "Invert Mask 1": false,
+    "Mask 2 Use Vertex Color R": true,
+    "Mask2 Use MaskMap": true,
+    "Mask 2 Use Vertex Color G": true,
+    "Mask 2 Use Vertex Color B": true,
+    "Invert Mask 2": false,
+    "Mask 3 Use Vertex Color R": true,
+    "Mask3 Use MaskMap": true,
+    "Mask 3 Use Vertex Color G": true,
+    "Mask 3 Use Vertex Color B": true,
+    "Invert Mask 3": false,
+    "DebugLLayer1": false,
+    "DebugLLayer2": false,
+    "DebugLLayer3": false,
+    "DebugBase": false,
+    "Mask1 Use Triplanar": true,
+    "Mask1 Use 2U": false,
+    "Mask2 Use 2U": false,
+    "Mask2 Use Triplanar": true,
+    "Mask3 Use 2U": false,
+    "Mask3 Use Triplanar": true
+   },
+   "base_property_overrides": {
+    "override_blend_mode": false,
+    "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+    "override_shading_model": false,
+    "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "override_two_sided": false,
+    "two_sided": false,
+    "override_opacity_mask_clip_value": false,
+    "opacity_mask_clip_value": 0.33329999446868896,
+    "override_dithered_lod_transition": false,
+    "dithered_lod_transition": false,
+    "override_cast_dynamic_shadow_as_masked": false,
+    "cast_dynamic_shadow_as_masked": false,
+    "override_output_translucent_velocity": false,
+    "override_displacement_scaling": false
+   },
+   "phys_mat": "/Engine/EngineMaterials/DefaultPhysicalMaterial.DefaultPhysicalMaterial",
+   "chain": [
+    "/Game/PW/Art/MatLib/Env/RawMaterials/M_Env_Building.M_Env_Building"
+   ],
+   "root_props": {
+    "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+    "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "two_sided": false,
+    "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+    "use_emissive_for_dynamic_area_lighting": false,
+    "used_with_nanite": true,
+    "used_with_instanced_static_meshes": true,
+    "translucency_lighting_mode": "<TranslucencyLightingMode.TLM_VOLUMETRIC_NON_DIRECTIONAL: 0>"
+   }
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch1": {
+   "class": "MaterialInstanceConstant",
+   "parent": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialMasters/M_EV_Scene_Basic_Cutout.M_EV_Scene_Basic_Cutout",
+   "scalars": {
+    "Roughness": 0.75,
+    "RefractionDepthBias": 0.0
+   },
+   "vectors": {
+    "BaseColor": [
+     0.83408,
+     0.75402,
+     0.75402,
+     0.0
+    ]
+   },
+   "textures": {
+    "BaseColor": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/T_AsphaltCracked_D.T_AsphaltCracked_D",
+    "Normal": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/T_AsphaltCracked_N.T_AsphaltCracked_N",
+    "MRO": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/T_AsphaltCracked_MRO.T_AsphaltCracked_MRO"
+   },
+   "static_switches": {
+    "WS Opacity Breakup": false,
+    "UseDither": false
+   },
+   "base_property_overrides": {
+    "override_blend_mode": false,
+    "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+    "override_shading_model": false,
+    "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "override_two_sided": false,
+    "two_sided": false,
+    "override_opacity_mask_clip_value": false,
+    "opacity_mask_clip_value": 0.33329999446868896,
+    "override_dithered_lod_transition": false,
+    "dithered_lod_transition": false,
+    "override_cast_dynamic_shadow_as_masked": false,
+    "cast_dynamic_shadow_as_masked": false,
+    "override_output_translucent_velocity": false,
+    "override_displacement_scaling": false
+   },
+   "phys_mat": null,
+   "chain": [
+    "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialMasters/M_EV_Scene_Basic_Cutout.M_EV_Scene_Basic_Cutout"
+   ],
+   "root_props": {
+    "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+    "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "two_sided": false,
+    "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+    "use_emissive_for_dynamic_area_lighting": false,
+    "used_with_nanite": true,
+    "used_with_instanced_static_meshes": true,
+    "translucency_lighting_mode": "<TranslucencyLightingMode.TLM_VOLUMETRIC_NON_DIRECTIONAL: 0>"
+   }
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatchDark": {
+   "class": "MaterialInstanceConstant",
+   "parent": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialMasters/M_EV_Scene_Basic_Cutout.M_EV_Scene_Basic_Cutout",
+   "scalars": {
+    "Roughness": 0.75,
+    "RefractionDepthBias": 0.0
+   },
+   "vectors": {
+    "BaseColor": [
+     0.83408,
+     0.75402,
+     0.75402,
+     0.0
+    ]
+   },
+   "textures": {
+    "BaseColor": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/T_AsphaltCracked_D.T_AsphaltCracked_D",
+    "Normal": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/T_AsphaltCracked_N.T_AsphaltCracked_N",
+    "MRO": "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/T_AsphaltCracked_MRO.T_AsphaltCracked_MRO"
+   },
+   "static_switches": {
+    "WS Opacity Breakup": false,
+    "UseDither": false
+   },
+   "base_property_overrides": {
+    "override_blend_mode": false,
+    "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+    "override_shading_model": false,
+    "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "override_two_sided": false,
+    "two_sided": false,
+    "override_opacity_mask_clip_value": false,
+    "opacity_mask_clip_value": 0.33329999446868896,
+    "override_dithered_lod_transition": false,
+    "dithered_lod_transition": false,
+    "override_cast_dynamic_shadow_as_masked": false,
+    "cast_dynamic_shadow_as_masked": false,
+    "override_output_translucent_velocity": false,
+    "override_displacement_scaling": false
+   },
+   "phys_mat": null,
+   "chain": [
+    "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialMasters/M_EV_Scene_Basic_Cutout.M_EV_Scene_Basic_Cutout"
+   ],
+   "root_props": {
+    "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+    "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "two_sided": false,
+    "material_domain": "<MaterialDomain.MD_SURFACE: 0>",
+    "use_emissive_for_dynamic_area_lighting": false,
+    "used_with_nanite": true,
+    "used_with_instanced_static_meshes": true,
+    "translucency_lighting_mode": "<TranslucencyLightingMode.TLM_VOLUMETRIC_NON_DIRECTIONAL: 0>"
+   }
+  }
+ },
+ "remote_success": true
+}

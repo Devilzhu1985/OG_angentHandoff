@@ -1,0 +1,304 @@
+{
+ "ok": true,
+ "lines": [],
+ "items": {
+  "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA": [
+   {
+    "pkg": "/Game/OG2/Gameplay/Combat/Map/L_Combat_GunFu",
+    "cls": "World",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\OG2\\Gameplay\\Combat\\Map\\L_Combat_GunFu.umap"
+   },
+   {
+    "pkg": "/Game/Developers/vluweili/StallMap_02",
+    "cls": "World",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\Developers\\vluweili\\StallMap_02.umap"
+   },
+   {
+    "pkg": "/Game/Developers/jaycecai/StallMap/L_StallTestMap",
+    "cls": "World",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\Developers\\jaycecai\\StallMap\\L_StallTestMap.umap"
+   },
+   {
+    "pkg": "/Game/PW/Levels/Kowlooncity/L_Kowlooncity",
+    "cls": "World",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\PW\\Levels\\Kowlooncity\\L_Kowlooncity.umap"
+   },
+   {
+    "pkg": "/Game/OG2/IMMOArts/Maps/PropGym/L_AtriumPropGym",
+    "cls": "World",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\OG2\\IMMOArts\\Maps\\PropGym\\L_AtriumPropGym.umap"
+   },
+   {
+    "pkg": "/Game/Developers/vluweili/StallMap_03",
+    "cls": "World",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\Developers\\vluweili\\StallMap_03.umap"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/2/GL/E7E4Q89XNK6M323LUW29JR",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_Atrium_01\\2\\GL\\E7E4Q89XNK6M323LUW29JR.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/7/XH/HSVE4G9ORE7KQ0DNSF3OQ8",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_Atrium_01\\7\\XH\\HSVE4G9ORE7KQ0DNSF3OQ8.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/3/FK/GV20GEZ71BZN0ZU1IWIIFY",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_WaterWell\\3\\FK\\GV20GEZ71BZN0ZU1IWIIFY.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/8/EB/2YOO27IYI90TVPYDSSZ966",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_WaterWell\\8\\EB\\2YOO27IYI90TVPYDSSZ966.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/Developers/vluweili/StallMap_03_WP/1/XO/XTDDX5REJ621R7XO7QV3F5",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\Developers\\vluweili\\StallMap_03_WP\\1\\XO\\XTDDX5REJ621R7XO7QV3F5.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/Developers/peixianhong/StreamingStressTest/L_HK_Map_StressTest/7/0F/G3GZYE8SP71SFDEFTL4YVP",
+    "cls": "Actor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\Developers\\peixianhong\\StreamingStressTest\\L_HK_Map_StressTest\\7\\0F\\G3GZYE8SP71SFDEFTL4YVP.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/Developers/jaycecai/StallMap/L_WP_Stalll_HK_Map/C/KY/A7JKCP592ANP51TOOVZSUK",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\Developers\\jaycecai\\StallMap\\L_WP_Stalll_HK_Map\\C\\KY\\A7JKCP592ANP51TOOVZSUK.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/Developers/peixianhong/StreamingStressTest/L_HK_Map_StressTest/1/Y7/HHHSL5698MNXXNJ9NL5VBG",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\Developers\\peixianhong\\StreamingStressTest\\L_HK_Map_StressTest\\1\\Y7\\HHHSL5698MNXXNJ9NL5VBG.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/TestCaseMap/L_HK_Map_Env_Test/9/NX/3PVZMGNP1WSXMVDHGM69TV",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\TestCaseMap\\L_HK_Map_Env_Test\\9\\NX\\3PVZMGNP1WSXMVDHGM69TV.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/C/9R/Q0JU0L5Z7GJDLA4XZBDCFT",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_Atrium_01\\C\\9R\\Q0JU0L5Z7GJDLA4XZBDCFT.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_Layout/1/CI/NYZ78PVWBGWEWK8G85KVL7",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_Atrium_01_Layout\\1\\CI\\NYZ78PVWBGWEWK8G85KVL7.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_Layout/F/3U/ES8F02ZWJ1HEH6Y9E55YHW",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_Atrium_01_Layout\\F\\3U\\ES8F02ZWJ1HEH6Y9E55YHW.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/0/JG/Z7WRT44EC59OCGVOIT8QYH",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_WaterWell\\0\\JG\\Z7WRT44EC59OCGVOIT8QYH.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/TestCaseMap/L_HK_Map_Env_Test/0/Y9/9YKQHKHAESRO69Q8CJAS8K",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\TestCaseMap\\L_HK_Map_Env_Test\\0\\Y9\\9YKQHKHAESRO69Q8CJAS8K.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/9/7S/1SJT54ZY0OJ1PL16EVQKBS",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_WaterWell\\9\\7S\\1SJT54ZY0OJ1PL16EVQKBS.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/7/YK/J2SQEBHKKTNPZ05E49Q2UX",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_WaterWell\\7\\YK\\J2SQEBHKKTNPZ05E49Q2UX.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/8/5T/UUCZDG0TNYO7IS5N67M2KW",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_WaterWell\\8\\5T\\UUCZDG0TNYO7IS5N67M2KW.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/TestCaseMap/L_HK_Map_Env_Test/7/5A/UAJWYQTQYJWAFDRO45NO7K",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\TestCaseMap\\L_HK_Map_Env_Test\\7\\5A\\UAJWYQTQYJWAFDRO45NO7K.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/2/IS/TUXLLSZNTOQKCT8IRNTK8X",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\2\\IS\\TUXLLSZNTOQKCT8IRNTK8X.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/7/6J/78MMM76KS89BECIJYBOANG",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\7\\6J\\78MMM76KS89BECIJYBOANG.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Environments/Prefabs/Buildings/Parkour/LI_Parkour_BG_Art/2/UZ/B61EMOMIMJHAB5C0QRTT0Q",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Environments\\Prefabs\\Buildings\\Parkour\\LI_Parkour_BG_Art\\2\\UZ\\B61EMOMIMJHAB5C0QRTT0Q.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Environments/Prefabs/Buildings/Parkour/LI_Parkour_BG_Art/A/LW/3MVTTFJ4DHEBOJ3IGNTV4X",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Environments\\Prefabs\\Buildings\\Parkour\\LI_Parkour_BG_Art\\A\\LW\\3MVTTFJ4DHEBOJ3IGNTV4X.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/Gameplay/Levelinstances/Level/Mission_PV/LI_LD_KwloonCity_MISSIONPV_0831/4/OD/O3TVHXOQY3JGNXISRNS4S8",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\Gameplay\\Levelinstances\\Level\\Mission_PV\\LI_LD_KwloonCity_MISSIONPV_0831\\4\\OD\\O3TVHXOQY3JGNXISRNS4S8.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/Gameplay/Levelinstances/Level/Mission_PV/LI_LD_KwloonCity_MISSIONPV_0831/B/50/0HULJOGYFK3YG3V0G3MKYE",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\Gameplay\\Levelinstances\\Level\\Mission_PV\\LI_LD_KwloonCity_MISSIONPV_0831\\B\\50\\0HULJOGYFK3YG3V0G3MKYE.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/Gameplay/Mission/VerticalSliceGym/LevelInstances/LI_LA_KWC_Art_MissionFlow/4/KF/D3S5PQP0Q26KLM41RDVG5T",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\Gameplay\\Mission\\VerticalSliceGym\\LevelInstances\\LI_LA_KWC_Art_MissionFlow\\4\\KF\\D3S5PQP0Q26KLM41RDVG5T.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/Gameplay/Mission/VerticalSliceGym/LevelInstances/LI_LA_KWC_Art_MissionFlow/7/58/BRCSMFWGM7E8LEXQTSZW9W",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\Gameplay\\Mission\\VerticalSliceGym\\LevelInstances\\LI_LA_KWC_Art_MissionFlow\\7\\58\\BRCSMFWGM7E8LEXQTSZW9W.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/Gameplay/Mission/VerticalSliceGym/LevelInstances/LI_LA_KWC_Art_MissionFlow/B/D2/WH7ZF97SH3TNNNDT6D8NH6",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\Gameplay\\Mission\\VerticalSliceGym\\LevelInstances\\LI_LA_KWC_Art_MissionFlow\\B\\D2\\WH7ZF97SH3TNNNDT6D8NH6.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/2/MU/FQ85MVS126I6EDNZ36564A",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\2\\MU\\FQ85MVS126I6EDNZ36564A.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/6/W6/9EKB4B7G5SK9WE0LZDFMOD",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\6\\W6\\9EKB4B7G5SK9WE0LZDFMOD.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/9/DD/1FWJVB852WS34GVTS44V26",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\9\\DD\\1FWJVB852WS34GVTS44V26.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/B/6C/8AF4OZU8LC5OMVRDDVUO2I",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\B\\6C\\8AF4OZU8LC5OMVRDDVUO2I.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/B/K1/MW67T7OYHEALC7612EP15F",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\B\\K1\\MW67T7OYHEALC7612EP15F.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/Gameplay/Levelinstances/Level/Mission_PV/LI_LD_KwloonCity_MISSIONPV_0831/5/S0/02UTQWKBDS4KSTEMD0Z2ZW",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\Gameplay\\Levelinstances\\Level\\Mission_PV\\LI_LD_KwloonCity_MISSIONPV_0831\\5\\S0\\02UTQWKBDS4KSTEMD0Z2ZW.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/Gameplay/Levelinstances/Level/Mission_PV/LI_LD_KwloonCity_MISSIONPV_0831/D/7R/RNETKM3AC7XONMMAUEP8OI",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\Gameplay\\Levelinstances\\Level\\Mission_PV\\LI_LD_KwloonCity_MISSIONPV_0831\\D\\7R\\RNETKM3AC7XONMMAUEP8OI.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/4/29/LV7CVB7AFK8KJT1CAMGP3I",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\4\\29\\LV7CVB7AFK8KJT1CAMGP3I.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/B/FW/LSU2DCHPS9T8NO9SX7NZVF",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\B\\FW\\LSU2DCHPS9T8NO9SX7NZVF.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/E/Y1/N2WP9L6H0PIW40NMZEPM9X",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\E\\Y1\\N2WP9L6H0PIW40NMZEPM9X.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/4/HK/A5VFCVZ59HOHMH38NW2WCF",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\4\\HK\\A5VFCVZ59HOHMH38NW2WCF.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/4/HP/ZRU5NZ40UJPP863CVVKGJY",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\4\\HP\\ZRU5NZ40UJPP863CVVKGJY.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/D/Y9/2O6EQAP5SSW8RURM5WUEUE",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\D\\Y9\\2O6EQAP5SSW8RURM5WUEUE.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/D/YU/E4BWCKZYWQ27OGZVJD3UEZ",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\D\\YU\\E4BWCKZYWQ27OGZVJD3UEZ.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/3/V2/DZZV0H35GVK38780ZBG2WH",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\3\\V2\\DZZV0H35GVK38780ZBG2WH.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/B/IU/U8ROGXCETRGEORHW20EYJ5",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\B\\IU\\U8ROGXCETRGEORHW20EYJ5.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/2/L3/IABJAYSPON2TC6FLNQGD5K",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\2\\L3\\IABJAYSPON2TC6FLNQGD5K.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/C/M1/WR8BZ7PELDA8RXT1U6K9HM",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\C\\M1\\WR8BZ7PELDA8RXT1U6K9HM.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Environments/Prefabs/Buildings/Parkour/LI_Parkour_BG_Art/6/7Q/2P9GYTL6CE0JPNDGSLV6BY",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Environments\\Prefabs\\Buildings\\Parkour\\LI_Parkour_BG_Art\\6\\7Q\\2P9GYTL6CE0JPNDGSLV6BY.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/0/CE/O7WLLOB734E3NHR587IUUP",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\0\\CE\\O7WLLOB734E3NHR587IUUP.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/6/UG/RXY1HGZM24J32ZR4F50V6B",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\6\\UG\\RXY1HGZM24J32ZR4F50V6B.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/7/8O/YB0ZVYLJ99CPENOP4PW4ZC",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\7\\8O\\YB0ZVYLJ99CPENOP4PW4ZC.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/9/DG/B56X0754O04BRB4X23WDXU",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_Atrium_01\\9\\DG\\B56X0754O04BRB4X23WDXU.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/9/QH/5W2U3ZLY4KA4PM11A6XSHJ",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_Atrium_01\\9\\QH\\5W2U3ZLY4KA4PM11A6XSHJ.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/C/MT/GXAKG7F4XXPMIOYHKFMZ75",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Levellnstance\\LI_LA_KWC_Atrium_01\\C\\MT\\GXAKG7F4XXPMIOYHKFMZ75.uasset"
+   },
+   {
+    "pkg": "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/E/I0/J8VDZPQ2GU2D7OXC69O8OF",
+    "cls": "StaticMeshActor",
+    "disk": "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\__ExternalActors__\\OG2\\IMMOArts\\Maps\\Parkour\\LevelInstance\\LI_Parkour_Art_Main\\E\\I0\\J8VDZPQ2GU2D7OXC69O8OF.uasset"
+   }
+  ]
+ },
+ "remote_success": true
+}

@@ -1,0 +1,1453 @@
+{
+ "ok": true,
+ "lines": [],
+ "world": "/Game/Developers/yydswang/Combet_Fight_CarRepairShops_LDtest_01_a.Combet_Fight_CarRepairShops_LDtest_01_a",
+ "seq": {
+  "path": "/Game/Developers/dannijia/previz/sc01_garage/Demo_garage_seq_raw_root.Demo_garage_seq_raw_root",
+  "display_rate": "<Struct 'FrameRate' (0x000001A58B572C80) {numerator: 30, denominator: 1}>",
+  "tick_rate": "<Struct 'FrameRate' (0x000001A58B572848) {numerator: 24000, denominator: 1}>",
+  "start": 0,
+  "end": 1875,
+  "tracks": [
+   {
+    "cls": "MovieSceneCinematicShotTrack",
+    "name": "Shots",
+    "sections": [
+     {
+      "cls": "MovieSceneCinematicShotSection",
+      "start": 0,
+      "end": 3750,
+      "sub": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw.Demo_garage_seq_raw",
+      "sub_info": {
+       "path": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw.Demo_garage_seq_raw",
+       "display_rate": "<Struct 'FrameRate' (0x000001A58B570810) {numerator: 30, denominator: 1}>",
+       "tick_rate": "<Struct 'FrameRate' (0x000001A58B57D190) {numerator: 24000, denominator: 1}>",
+       "start": 0,
+       "end": 1871,
+       "tracks": [
+        {
+         "cls": "MovieSceneSubTrack",
+         "name": "Subsequences",
+         "sections": [
+          {
+           "cls": "MovieSceneSubSection",
+           "start": 0,
+           "end": 3750,
+           "sub": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw_Animation.Demo_garage_seq_raw_Animation",
+           "sub_info": {
+            "path": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw_Animation.Demo_garage_seq_raw_Animation",
+            "display_rate": "<Struct 'FrameRate' (0x000001A58B57D078) {numerator: 60, denominator: 1}>",
+            "tick_rate": "<Struct 'FrameRate' (0x000001A58B578410) {numerator: 24000, denominator: 1}>",
+            "start": 0,
+            "end": 3750,
+            "tracks": [
+             {
+              "cls": "MovieSceneCameraCutTrack",
+              "name": "Camera Cuts",
+              "sections": [
+               {
+                "cls": "MovieSceneCameraCutSection",
+                "start": -7,
+                "end": 3741,
+                "camera_guid": "<Struct 'Guid' (0x000001ADB61F18C0) {}>"
+               }
+              ]
+             }
+            ],
+            "bindings": [
+             {
+              "name": "BP_Whole_001_test",
+              "cls": "/Game/OG2/IMMOArts/Characters/HighQ/SM_Whole_01_test/BP_Whole_001_test.BP_Whole_001_test_C",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "SM_Prop_Autorepair_Computer_001",
+              "cls": "/Script/Engine.StaticMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SKM_Prop_Wine_02_03",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "CineCameraActor",
+              "cls": "/Script/CinematicCamera.CineCameraActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneSpawnTrack"
+              ]
+             },
+             {
+              "name": "SK_Whole_001_Body",
+              "cls": "/Script/Engine.SkeletalMeshComponent",
+              "tracks": [
+               "MovieSceneSkeletalAnimationTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideB_001_e",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "demo_garage_1_SampleScen_Prop_Chopsticks_02",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideA_001_b",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SKM_HondaNSX_New_Colour",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideA_001_h",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideA_001_e",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SM_Props_AutoRepair_Pillar_4",
+              "cls": "/Script/Engine.StaticMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideB_001_c",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "demo_garage_3_Props_WrenchAjustable_01_New (2)",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideA_001_g",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "Actor2",
+              "cls": "/Script/Engine.Actor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "SM_Prop_AutoRepair_Cables_001",
+              "cls": "/Script/Engine.StaticMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideA_001_b",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideA_001_a",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SKM_Prop_Wine_02_02",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "demo_garage_1_Props_Tire_04",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "SKM_Prop_Wine_02_01",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "Groom",
+              "cls": "/Script/HairStrandsCore.GroomComponent",
+              "tracks": []
+             },
+             {
+              "name": "demo_garage_3_Props_WrenchAjustable_01_New",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack"
+              ]
+             },
+             {
+              "name": "CameraComponent",
+              "cls": "/Script/CinematicCamera.CineCameraComponent",
+              "tracks": [
+               "MovieSceneFloatTrack",
+               "MovieSceneFloatTrack",
+               "MovieSceneFloatTrack"
+              ]
+             },
+             {
+              "name": "CineCameraActor2",
+              "cls": "/Script/CinematicCamera.CineCameraActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneSpawnTrack"
+              ]
+             },
+             {
+              "name": "CameraComponent",
+              "cls": "/Script/CinematicCamera.CineCameraComponent",
+              "tracks": [
+               "MovieSceneFloatTrack",
+               "MovieSceneFloatTrack",
+               "MovieSceneFloatTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideA_001_d",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SKM_cabinet_01",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "SKM_Props_PipeWrench_01",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideB_001_a",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideA_001_j",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "ChaosCloth",
+              "cls": "/Script/ChaosClothAssetEngine.ChaosClothComponent",
+              "tracks": [
+               "MovieSceneObjectPropertyTrack"
+              ]
+             },
+             {
+              "name": "demo_garage_1_SKM_WIW_Props_ConeBucket_01",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "CharacterMesh0",
+              "cls": "/Script/Engine.SkeletalMeshComponent",
+              "tracks": [
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneEventTrack"
+              ]
+             },
+             {
+              "name": "BP_Interact_Car",
+              "cls": "/Game/OG2/Gameplay/Combat/Blueprint/Interaction/Car/BP_Interact_Car.BP_Interact_Car_C",
+              "tracks": [
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "banshou2",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "demo_garage_1_BMWm3",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "SKM_SampleScen_Prop_Chopsticks_02",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "demo_garage_1_Props_BoxTools_01",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideA_001_f",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "BP_Cutscene_Character_70005",
+              "cls": null,
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack",
+               "MovieScene3DAttachTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideA_001_i",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SM_Props_Tire_04",
+              "cls": "/Script/Engine.StaticMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             },
+             {
+              "name": "SK_SM_BloodTideA_001_c",
+              "cls": "/Script/Engine.SkeletalMeshActor",
+              "tracks": [
+               "MovieScene3DTransformTrack",
+               "MovieSceneSkeletalAnimationTrack",
+               "MovieSceneSpawnTrack",
+               "MovieScene3DAttachTrack",
+               "MovieSceneVisibilityTrack"
+              ]
+             }
+            ]
+           }
+          },
+          {
+           "cls": "MovieSceneSubSection",
+           "start": 0,
+           "end": 3750,
+           "sub": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw_Aud.Demo_garage_seq_raw_Aud",
+           "sub_info": {
+            "path": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw_Aud.Demo_garage_seq_raw_Aud",
+            "display_rate": "<Struct 'FrameRate' (0x000001A58B5743E0) {numerator: 30, denominator: 1}>",
+            "tick_rate": "<Struct 'FrameRate' (0x000001A58B57F130) {numerator: 24000, denominator: 1}>",
+            "start": 0,
+            "end": 3750,
+            "tracks": [],
+            "bindings": []
+           }
+          },
+          {
+           "cls": "MovieSceneSubSection",
+           "start": 0,
+           "end": 3750,
+           "sub": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw_Env.Demo_garage_seq_raw_Env",
+           "sub_info": {
+            "path": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw_Env.Demo_garage_seq_raw_Env",
+            "display_rate": "<Struct 'FrameRate' (0x000001A58B577D20) {numerator: 30, denominator: 1}>",
+            "tick_rate": "<Struct 'FrameRate' (0x000001A58B57FDB0) {numerator: 24000, denominator: 1}>",
+            "start": 0,
+            "end": 150,
+            "tracks": [],
+            "bindings": []
+           }
+          },
+          {
+           "cls": "MovieSceneSubSection",
+           "start": 0,
+           "end": 3750,
+           "sub": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw_Lighting.Demo_garage_seq_raw_Lighting",
+           "sub_info": {
+            "path": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw_Lighting.Demo_garage_seq_raw_Lighting",
+            "display_rate": "<Struct 'FrameRate' (0x000001A58B576558) {numerator: 30, denominator: 1}>",
+            "tick_rate": "<Struct 'FrameRate' (0x000001A58B57FD50) {numerator: 24000, denominator: 1}>",
+            "start": 0,
+            "end": 1969,
+            "tracks": [
+             {
+              "cls": "MovieSceneSubTrack",
+              "name": "Subsequences",
+              "sections": [
+               {
+                "cls": "MovieSceneSubSection",
+                "start": 0,
+                "end": 2775,
+                "sub": "/Game/Developers/hongczhu/Cinematic_Temp/LocalTemp/shot/LightingSetup.LightingSetup"
+               }
+              ]
+             }
+            ],
+            "bindings": []
+           }
+          },
+          {
+           "cls": "MovieSceneSubSection",
+           "start": 0,
+           "end": 3750,
+           "sub": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw_VFX.Demo_garage_seq_raw_VFX",
+           "sub_info": {
+            "path": "/Game/Developers/dannijia/previz/sc01_garage/shot/Demo_garage_seq_raw_VFX.Demo_garage_seq_raw_VFX",
+            "display_rate": "<Struct 'FrameRate' (0x000001A58B571B80) {numerator: 60, denominator: 1}>",
+            "tick_rate": "<Struct 'FrameRate' (0x000001A58B57AE78) {numerator: 24000, denominator: 1}>",
+            "start": 0,
+            "end": 3803,
+            "tracks": [],
+            "bindings": [
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_02  (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A15",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_CarGlass_Break",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_B",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A11",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A16",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Spark_Friction Light_01 (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A07",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Blood_A (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A08",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A07 (2) (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_02 ",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_B07",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A08",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_SmokeLoop_02",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Spark_Friction Light_01 (3)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A12 (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_C02",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_C02",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Impact_Glass",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Impact_Glass (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Blood_B (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_B02",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_B02 (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_B02 ",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_B06",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A10",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Blood_B",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A _03",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Spark_Friction Light_01",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A (3)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A12 (2) (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_C03",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A (3) (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Blood_A (2) (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A09",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_00_Loop",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A07 (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Blood_B (2) (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_SmokeLoop_02 (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A _01",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Blood_B (3)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Spark_Friction",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A06",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_B08",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Spark_Friction Light_01 (2) (2)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A12",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Blood_A",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_C01",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Chessboard_Wood",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A _04",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NS_Blood_B",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A12 (2) (3)",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A5",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             },
+             {
+              "name": "NiagaraComponent0",
+              "cls": "/Script/Niagara.NiagaraComponent",
+              "tracks": [
+               "MovieSceneNiagaraSystemTrack"
+              ]
+             },
+             {
+              "name": "NS_Short_Smoke_A07",
+              "cls": "/Script/Niagara.NiagaraActor",
+              "tracks": [
+               "MovieSceneSpawnTrack",
+               "MovieScene3DTransformTrack"
+              ]
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ],
+       "bindings": []
+      }
+     }
+    ]
+   }
+  ],
+  "bindings": []
+ },
+ "assets": {
+  "/Game/Developers/dannijia/previz/sc01_garage/Garage_RenderQueue_2k_30FPS": "not loadable",
+  "/Game/Developers/dannijia/previz/sc01_garage/shot/Pending_MoviePipelinePrimaryConfig": "not loadable"
+ },
+ "mrq_classes": [],
+ "remote_success": true
+}

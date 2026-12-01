@@ -4,7 +4,11 @@
 .env
 .env.*
 
-# Never commit company source code, configs, or binary/game assets
+# Large compiled Python/OpenCV binary libs (install locally via pip or copy per machine)
+_libs/
+*.pyd
+
+# Never commit game source code, configs, or binary/game assets
 *.uasset
 *.umap
 *.uproject
@@ -16,7 +20,6 @@
 *.cs
 *.ts
 *.tsx
-*.js
 *.ini
 *.fbx
 *.obj

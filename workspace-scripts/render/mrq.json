@@ -1,0 +1,34 @@
+{
+ "ok": true,
+ "lines": [],
+ "assets": {
+  "/Game/Developers/dannijia/previz/sc01_garage/Garage_RenderQueue_2k_30FPS": [],
+  "/Game/Developers/dannijia/previz/sc01_garage/shot/Pending_MoviePipelinePrimaryConfig": [
+   "<Struct 'TopLevelAssetPath' (0x000001B2D9D5CDBC) {package_name: \"/Script/MovieRenderPipelineCore\", asset_name: \"MoviePipelinePrimaryConfig\"}>"
+  ]
+ },
+ "has": {
+  "MoviePipelineQueueSubsystem": false,
+  "MoviePipelinePrimaryConfig": false,
+  "MoviePipelineMasterConfig": false,
+  "MoviePipelineQueue": false,
+  "MoviePipelinePIEExecutor": false,
+  "MoviePipelineDeferredPassBase": false,
+  "MoviePipelineImageSequenceOutput_PNG": false,
+  "MoviePipelineAppleProResOutput": false,
+  "MoviePipelineCommandLineEncoder": false
+ },
+ "mp_names": [],
+ "plugins": [
+  "RenderGraphInsights",
+  "RenderTraceInsights",
+  "RenderDocPlugin",
+  "SequencerAnimTools",
+  "AndroidMoviePlayer",
+  "AppleMoviePlayer",
+  "WebMMoviePlayer",
+  "WindowsMoviePlayer",
+  "SequencerScripting"
+ ],
+ "remote_success": true
+}

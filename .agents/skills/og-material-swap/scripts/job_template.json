@@ -1,0 +1,13 @@
+{
+ "data": "<subfolder with the job JSON, e.g. atrium>",
+ "map": "/Game/OG2/IMMOArts/Maps/Levellnstance/LI_<...>",
+ "anchor": "LI_<...>",
+ "sandbox": "/Game/Developers/hongczhu/<Job>",
+ "review_map": "/Game/Developers/hongczhu/<Job>/L_<Job>_Review",
+ "title": "<map> emissive swap",
+ "night": true,
+ "exposures": [[0.55, "ab"], [-3.95, "ab_ev5"]],
+ "new_master": "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Emissive_Lit_Simple",
+ "writeback_list": "",
+ "cl_desc": "[ENV] <map> emissive materials -> M_Emissive_Lit_Simple"
+}

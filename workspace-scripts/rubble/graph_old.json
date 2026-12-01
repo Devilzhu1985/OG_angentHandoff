@@ -1,0 +1,3342 @@
+{
+ "ok": true,
+ "lines": [],
+ "graphs": {
+  "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal.FlattenNormal": [
+   {
+    "id": "MaterialExpressionFunctionOutput_0",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionLinearInterpolate_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_2",
+    "cls": "FunctionInput",
+    "input_name": "Normal",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_VECTOR3: 2>",
+    "preview_value": "<Struct 'Vector4f' (0x0000015FCC050D30) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionLinearInterpolate_0",
+    "cls": "LinearInterpolate",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionFunctionInput_2",
+     "B": "MaterialExpressionConstant3Vector_0",
+     "Alpha": "MaterialExpressionFunctionInput_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant3Vector_0",
+    "cls": "Constant3Vector",
+    "constant": [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_3",
+    "cls": "FunctionInput",
+    "input_name": "Flatness",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x0000015FCC050EB0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   }
+  ],
+  "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialFunctions/MF_EV_Effects.MF_EV_Effects": [
+   {
+    "id": "MaterialExpressionFunctionOutput_0",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionSetMaterialAttributes_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_2",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA.DitherTemporalAA",
+    "in": {
+     "Alpha Threshold": "MaterialExpressionMaterialFunctionCall_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionShadowReplace_0",
+    "cls": "ShadowReplace",
+    "in": {
+     "Default": "MaterialExpressionMaterialFunctionCall_2",
+     "Shadow": "MaterialExpressionConstant_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant_0",
+    "cls": "Constant",
+    "r": 1.0,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_4",
+    "cls": "ScalarParameter",
+    "parameter_name": "CameraFadeOffset",
+    "default_value": 0.0,
+    "group": "Dither",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_3",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.RemapValueRange",
+    "in": {
+     "Input": "MaterialExpressionMaterialFunctionCall_5",
+     "Target Low": "MaterialExpressionScalarParameter_5"
+    }
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_5",
+    "cls": "ScalarParameter",
+    "parameter_name": "CameraFadeLowestOpacity",
+    "default_value": 0.009999999776482582,
+    "group": "Dither",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_0",
+    "cls": "ScalarParameter",
+    "parameter_name": "CameraFadeLength",
+    "default_value": 100.0,
+    "group": "Dither",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_0",
+    "cls": "FunctionInput",
+    "input_name": "In",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_MATERIAL_ATTRIBUTES: 9>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302853A30) {}>",
+    "use_preview_value_as_default": false,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_1",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionGetMaterialAttributes_0",
+     "B": "MaterialExpressionLinearInterpolate_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionLinearInterpolate_0",
+    "cls": "LinearInterpolate",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "B": "MaterialExpressionShadowReplace_0",
+     "Alpha": "MaterialExpressionCollectionParameter_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionGetMaterialAttributes_0",
+    "cls": "GetMaterialAttributes",
+    "in": {
+     "None": "MaterialExpressionFunctionInput_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionSetMaterialAttributes_0",
+    "cls": "SetMaterialAttributes",
+    "in": {
+     "MaterialAttributes": "MaterialExpressionGetMaterialAttributes_0",
+     "Opacity": "MaterialExpressionRayTracingQualitySwitch_0",
+     "OpacityMask": "MaterialExpressionRayTracingQualitySwitch_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_6",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionGetMaterialAttributes_0",
+     "B": "MaterialExpressionLinearInterpolate_7"
+    }
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_3",
+    "cls": "ScalarParameter",
+    "parameter_name": "CameraFadeOffset",
+    "default_value": 0.0,
+    "group": "Dither",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_10",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.RemapValueRange",
+    "in": {
+     "Input": "MaterialExpressionMaterialFunctionCall_6",
+     "Target Low": "MaterialExpressionScalarParameter_6"
+    }
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_6",
+    "cls": "ScalarParameter",
+    "parameter_name": "CameraFadeLowestOpacity",
+    "default_value": 0.009999999776482582,
+    "group": "Dither",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_8",
+    "cls": "ScalarParameter",
+    "parameter_name": "CameraFadeLength",
+    "default_value": 100.0,
+    "group": "Dither",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionLinearInterpolate_7",
+    "cls": "LinearInterpolate",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "B": "MaterialExpressionMaterialFunctionCall_10",
+     "Alpha": "MaterialExpressionCollectionParameter_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_5",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialFunctions/MF_CameraDepthFade.MF_CameraDepthFade",
+    "in": {
+     "Fade Length": "MaterialExpressionScalarParameter_0",
+     "Fade Offset": "MaterialExpressionScalarParameter_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_6",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialFunctions/MF_CameraDepthFade.MF_CameraDepthFade",
+    "in": {
+     "Fade Length": "MaterialExpressionScalarParameter_8",
+     "Fade Offset": "MaterialExpressionScalarParameter_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionCollectionParameter_0",
+    "cls": "CollectionParameter",
+    "parameter_name": "Dither",
+    "collection": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MPC/MPC_Dither.MPC_Dither",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionStaticSwitchParameter_0",
+    "cls": "StaticSwitchParameter",
+    "parameter_name": "UseDither",
+    "default_value": false,
+    "group": "Dither",
+    "in": {
+     "True": "MaterialExpressionMultiply_6",
+     "False": "MaterialExpressionGetMaterialAttributes_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticSwitchParameter_1",
+    "cls": "StaticSwitchParameter",
+    "parameter_name": "UseDither",
+    "default_value": false,
+    "group": "Dither",
+    "in": {
+     "True": "MaterialExpressionMultiply_1",
+     "False": "MaterialExpressionGetMaterialAttributes_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionRayTracingQualitySwitch_0",
+    "cls": "RayTracingQualitySwitch",
+    "in": {
+     "Normal": "MaterialExpressionStaticSwitchParameter_0",
+     "RayTraced": "MaterialExpressionGetMaterialAttributes_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionRayTracingQualitySwitch_1",
+    "cls": "RayTracingQualitySwitch",
+    "in": {
+     "Normal": "MaterialExpressionStaticSwitchParameter_1",
+     "RayTraced": "MaterialExpressionGetMaterialAttributes_0"
+    }
+   }
+  ],
+  "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA.DitherTemporalAA": [
+   {
+    "id": "MaterialExpressionFunctionOutput_0",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionAdd_6"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_2",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionScreenPosition_3",
+     "B": "MaterialExpressionAppendVector_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant2Vector_3",
+    "cls": "Constant2Vector",
+    "r": 64.0,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_24",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs.ScreenAlignedPixelToPixelUVs",
+    "in": {
+     "TextureResolution": "MaterialExpressionConstant2Vector_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionTextureSample_1",
+    "cls": "TextureSample",
+    "texture": "/Engine/EngineMaterials/Good64x64TilingNoiseHighFreq.Good64x64TilingNoiseHighFreq",
+    "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_LINEAR_GRAYSCALE: 7>",
+    "in": {
+     "UVs": "MaterialExpressionMaterialFunctionCall_24"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_3",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 0.0,
+    "in": {
+     "A": "MaterialExpressionCustom_3",
+     "B": "MaterialExpressionMultiply_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionCustom_3",
+    "cls": "Custom",
+    "code": "Mod( ((uint)(p.x) + 2 * (uint)(p.y)) , 5 )",
+    "output_type": "<CustomMaterialOutputType.CMOT_FLOAT1: 0>",
+    "description": "Custom",
+    "in": {
+     "p": "MaterialExpressionAdd_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_0",
+    "cls": "FunctionInput",
+    "input_name": "Alpha Threshold",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016318548530) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionAdd_6",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": -0.5,
+    "in": {
+     "A": "MaterialExpressionAdd_7"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_7",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 0.5,
+    "in": {
+     "A": "MaterialExpressionFunctionInput_0",
+     "B": "MaterialExpressionMultiply_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_2",
+    "cls": "FunctionInput",
+    "input_name": "Random",
+    "description": "0=no random 1:random(default)",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x00000163185486B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_1",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionTextureSample_1",
+     "B": "MaterialExpressionFunctionInput_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionViewProperty_0",
+    "cls": "ViewProperty",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionAppendVector_0",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionViewProperty_0",
+     "B": "MaterialExpressionViewProperty_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionScreenPosition_3",
+    "cls": "ScreenPosition",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_0",
+    "cls": "Multiply",
+    "desc": "Divide by 6 avoiding a precision problem where an Alpha Threshold of 0 still leaves some remaining pixels.",
+    "const_a": 0.0,
+    "const_b": 0.16664999723434448,
+    "in": {
+     "A": "MaterialExpressionAdd_3"
+    }
+   }
+  ],
+  "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs.ScreenAlignedPixelToPixelUVs": [
+   {
+    "id": "MaterialExpressionFunctionOutput_21",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionDivide_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionDivide_2",
+    "cls": "Divide",
+    "const_a": 1.0,
+    "const_b": 2.0,
+    "in": {
+     "A": "MaterialExpressionScreenPosition_3",
+     "B": "MaterialExpressionFunctionInput_18"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_18",
+    "cls": "FunctionInput",
+    "input_name": "TextureResolution",
+    "description": "Input the x and y dimensions of the texture you're referencing. ",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_VECTOR2: 1>",
+    "preview_value": "<Struct 'Vector4f' (0x00000163185483B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionScreenPosition_3",
+    "cls": "ScreenPosition",
+    "in": {}
+   }
+  ],
+  "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange.RemapValueRange": [
+   {
+    "id": "MaterialExpressionFunctionOutput_0",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionAdd_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_0",
+    "cls": "FunctionInput",
+    "input_name": "Input",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x000001630283FBB0) {}>",
+    "use_preview_value_as_default": false,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_1",
+    "cls": "FunctionInput",
+    "input_name": "Input Low",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x000001630283FEB0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_2",
+    "cls": "FunctionInput",
+    "input_name": "Input High",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302850130) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_3",
+    "cls": "FunctionInput",
+    "input_name": "Target Low",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x00000163028502B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_4",
+    "cls": "FunctionInput",
+    "input_name": "Target High",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302850430) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionSubtract_0",
+    "cls": "Subtract",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionFunctionInput_0",
+     "B": "MaterialExpressionFunctionInput_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionDivide_0",
+    "cls": "Divide",
+    "const_a": 1.0,
+    "const_b": 2.0,
+    "in": {
+     "A": "MaterialExpressionSubtract_0",
+     "B": "MaterialExpressionSubtract_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionSubtract_1",
+    "cls": "Subtract",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionFunctionInput_2",
+     "B": "MaterialExpressionFunctionInput_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_0",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionDivide_0",
+     "B": "MaterialExpressionSubtract_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionSubtract_2",
+    "cls": "Subtract",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionFunctionInput_4",
+     "B": "MaterialExpressionFunctionInput_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_0",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_0",
+     "B": "MaterialExpressionFunctionInput_3"
+    }
+   }
+  ],
+  "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialFunctions/MF_CameraDepthFade.MF_CameraDepthFade": [
+   {
+    "id": "MaterialExpressionFunctionOutput_1",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionClamp_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionWorldPosition_0",
+    "cls": "WorldPosition",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionCameraPositionWS_0",
+    "cls": "CameraPositionWS",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionPixelDepth_0",
+    "cls": "PixelDepth",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionSubtract_3",
+    "cls": "Subtract",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionPixelDepth_0",
+     "B": "MaterialExpressionFunctionInput_5"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_2",
+    "cls": "FunctionInput",
+    "input_name": "Fade Length",
+    "description": "How many units it takes to fade from 0 to 1",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x00000163028508B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_5",
+    "cls": "FunctionInput",
+    "input_name": "Fade Offset",
+    "description": "Offsets the fade",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302850A30) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionDivide_2",
+    "cls": "Divide",
+    "const_a": 1.0,
+    "const_b": 2.0,
+    "in": {
+     "A": "MaterialExpressionSubtract_3",
+     "B": "MaterialExpressionFunctionInput_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionClamp_1",
+    "cls": "Clamp",
+    "in": {
+     "None": "MaterialExpressionStaticSwitch_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionSubtract_1",
+    "cls": "Subtract",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionCameraPositionWS_0",
+     "B": "MaterialExpressionWorldPosition_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionSubtract_4",
+    "cls": "Subtract",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_0",
+     "B": "MaterialExpressionFunctionInput_5"
+    }
+   },
+   {
+    "id": "MaterialExpressionDivide_3",
+    "cls": "Divide",
+    "const_a": 1.0,
+    "const_b": 2.0,
+    "in": {
+     "A": "MaterialExpressionSubtract_4",
+     "B": "MaterialExpressionFunctionInput_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionCustom_0",
+    "cls": "Custom",
+    "code": "length(x)",
+    "output_type": "<CustomMaterialOutputType.CMOT_FLOAT3: 2>",
+    "description": "Custom",
+    "in": {
+     "x": "MaterialExpressionSubtract_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticSwitch_0",
+    "cls": "StaticSwitch",
+    "default_value": false,
+    "in": {
+     "True": "MaterialExpressionDivide_3",
+     "False": "MaterialExpressionDivide_2",
+     "Value": "MaterialExpressionFunctionInput_6"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_6",
+    "cls": "FunctionInput",
+    "input_name": "For Vertex Shader",
+    "description": "Default = False. Computes depth using CameraPos instead of PixelDepth so that it is usable with WorldPositionOffset shaders",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_STATIC_BOOL: 8>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302850BB0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionStaticBool_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticBool_1",
+    "cls": "StaticBool",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionNormalize_1",
+    "cls": "Normalize",
+    "in": {
+     "VectorInput": "MaterialExpressionSubtract_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant3Vector_2",
+    "cls": "Constant3Vector",
+    "constant": [
+     0.0,
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionTransform_2",
+    "cls": "Transform",
+    "in": {
+     "None": "MaterialExpressionConstant3Vector_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionDotProduct_1",
+    "cls": "DotProduct",
+    "in": {
+     "A": "MaterialExpressionNormalize_1",
+     "B": "MaterialExpressionTransform_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_0",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionCustom_0",
+     "B": "MaterialExpressionDotProduct_1"
+    }
+   }
+  ],
+  "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialFunctions/MF_EV_TextureCellBombing1.MF_EV_TextureCellBombing1": [
+   {
+    "id": "MaterialExpressionMultiply_6",
+    "cls": "Multiply",
+    "desc": "pattern uv",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionFunctionInput_13",
+     "B": "MaterialExpressionStaticSwitch_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_13",
+    "cls": "FunctionInput",
+    "input_name": "ScalePattern",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x000001614EC6B830) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionConstant_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant_1",
+    "cls": "Constant",
+    "r": 2.0,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionTextureObject_1",
+    "cls": "TextureObject",
+    "texture": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/DefaultResources/Textures/T_UVCheck.T_UVCheck",
+    "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_14",
+    "cls": "FunctionInput",
+    "input_name": "Pattern",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_TEXTURE2D: 4>",
+    "preview_value": "<Struct 'Vector4f' (0x000001614EC6BE30) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionTextureObject_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_6",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionTextureSample_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionTextureSample_0",
+    "cls": "TextureSample",
+    "desc": "Original Pattern for\r\ncell edges / debug ",
+    "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+    "in": {
+     "UVs": "MaterialExpressionMultiply_6",
+     "Tex": "MaterialExpressionFunctionInput_14"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_7",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionLinearInterpolate_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_15",
+    "cls": "FunctionInput",
+    "input_name": "ScaleCell",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x000001614EC6BCB0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionConstant_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_8",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionStaticSwitch_0",
+     "B": "MaterialExpressionFunctionInput_15"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant_2",
+    "cls": "Constant",
+    "r": 0.10000000149011612,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionTextureSample_2",
+    "cls": "TextureSample",
+    "desc": "RGB: Cell Color\r\nA: Cell Edge Mask",
+    "texture": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/DefaultResources/Textures/T_Voronoi_Perturbed_2k_RGBA8_nonVT.T_Voronoi_Perturbed_2k_RGBA8_nonVT",
+    "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_LINEAR_COLOR: 6>",
+    "in": {
+     "UVs": "MaterialExpressionMultiply_8"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_16",
+    "cls": "FunctionInput",
+    "input_name": "RandomScaleMin",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x000001614EC6BB30) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionConstant_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_17",
+    "cls": "FunctionInput",
+    "input_name": "RandomScaleMax",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x000001614EC6B9B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionConstant_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionLinearInterpolate_2",
+    "cls": "LinearInterpolate",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionFunctionInput_17",
+     "B": "MaterialExpressionFunctionInput_16",
+     "Alpha": "MaterialExpressionReroute_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_12",
+    "cls": "Multiply",
+    "desc": "Scaled\r\nBombed UVs",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionReroute_0",
+     "B": "MaterialExpressionLinearInterpolate_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_0",
+    "cls": "Reroute",
+    "desc": "Bombed UVs",
+    "in": {
+     "None": "MaterialExpressionMultiply_6"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_3",
+    "cls": "Reroute",
+    "desc": "Random Fraction",
+    "in": {
+     "None": "MaterialExpressionTextureSample_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant_3",
+    "cls": "Constant",
+    "r": 1.0,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionConstant_4",
+    "cls": "Constant",
+    "r": 0.30000001192092896,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionTextureSample_5",
+    "cls": "TextureSample",
+    "desc": "Original Pattern for\r\ncell edges / debug ",
+    "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+    "in": {
+     "UVs": "MaterialExpressionMultiply_12",
+     "Tex": "MaterialExpressionFunctionInput_14"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_8",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionTextureSample_5"
+    }
+   },
+   {
+    "id": "MaterialExpressionLinearInterpolate_3",
+    "cls": "LinearInterpolate",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionTextureSample_0",
+     "B": "MaterialExpressionTextureSample_5",
+     "Alpha": "MaterialExpressionTextureSample_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticBool_3",
+    "cls": "StaticBool",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_18",
+    "cls": "FunctionInput",
+    "input_name": "UV  Scale",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x000001614EC6C430) {}>",
+    "use_preview_value_as_default": false,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionDDX_1",
+    "cls": "DDX",
+    "in": {
+     "Value": "MaterialExpressionReroute_20"
+    }
+   },
+   {
+    "id": "MaterialExpressionDDY_1",
+    "cls": "DDY",
+    "in": {
+     "Value": "MaterialExpressionReroute_20"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_13",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionReroute_4",
+     "B": "MaterialExpressionDDX_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_14",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionReroute_4",
+     "B": "MaterialExpressionDDY_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant_7",
+    "cls": "Constant",
+    "r": 2.0,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_19",
+    "cls": "FunctionInput",
+    "input_name": "MipBias",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x000001614EC6C5B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionConstant_8"
+    }
+   },
+   {
+    "id": "MaterialExpressionPower_1",
+    "cls": "Power",
+    "in": {
+     "Base": "MaterialExpressionConstant_7",
+     "Exp": "MaterialExpressionFunctionInput_19"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant_8",
+    "cls": "Constant",
+    "r": 0.0,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_9",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionMultiply_13"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_10",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionMultiply_14"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_4",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionPower_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_13",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionMultiply_6"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_20",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_13"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_11",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionMaterialFunctionCall_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_12",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionMaterialFunctionCall_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_0",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Game/OG2/IMMOArts/MaterialLibrary/MaterialFunctions/UV/MF_Triplanar_UVs.MF_Triplanar_UVs",
+    "in": {
+     "Use UV adjust": "MaterialExpressionStaticBool_3",
+     "Tile U": "MaterialExpressionFunctionInput_18",
+     "Tile V": "MaterialExpressionFunctionInput_18"
+    }
+   },
+   {
+    "id": "MaterialExpressionTextureCoordinate_0",
+    "cls": "TextureCoordinate",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_0",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionTextureCoordinate_0",
+     "B": "MaterialExpressionFunctionInput_18"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticSwitch_0",
+    "cls": "StaticSwitch",
+    "default_value": false,
+    "in": {
+     "True": "MaterialExpressionMultiply_0",
+     "False": "MaterialExpressionMaterialFunctionCall_0",
+     "Value": "MaterialExpressionFunctionInput_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_1",
+    "cls": "FunctionInput",
+    "input_name": "CellBomb Use UV",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_STATIC_BOOL: 8>",
+    "preview_value": "<Struct 'Vector4f' (0x000001614EC6B6B0) {}>",
+    "use_preview_value_as_default": false,
+    "in": {}
+   }
+  ],
+  "/Game/OG2/IMMOArts/MaterialLibrary/MaterialFunctions/UV/MF_Triplanar_UVs.MF_Triplanar_UVs": [
+   {
+    "id": "MaterialExpressionFunctionOutput_0",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionStaticSwitch_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_7",
+    "cls": "Multiply",
+    "desc": "Z axis proj",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionAppendVector_3",
+     "B": "MaterialExpressionComponentMask_7"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_8",
+    "cls": "Multiply",
+    "desc": "X axis proj",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_1",
+     "B": "MaterialExpressionComponentMask_5"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_9",
+    "cls": "Multiply",
+    "desc": "Y Axis proj",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionAppendVector_1",
+     "B": "MaterialExpressionComponentMask_6"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_1",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_8",
+     "B": "MaterialExpressionMultiply_9"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_2",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_7",
+     "B": "MaterialExpressionAdd_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_17",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components.BreakOutFloat2Components",
+    "in": {
+     "Float2": "MaterialExpressionReroute_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_6",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_10",
+     "B": "MaterialExpressionFunctionInput_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_7",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_11",
+     "B": "MaterialExpressionFunctionInput_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_2",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionAdd_6",
+     "B": "MaterialExpressionAdd_7"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_0",
+    "cls": "FunctionInput",
+    "input_name": "Tile U",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302851C30) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_2",
+    "cls": "FunctionInput",
+    "input_name": "Offset U",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x00000163028514B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_3",
+    "cls": "FunctionInput",
+    "input_name": "Tile V",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302851F30) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_4",
+    "cls": "FunctionInput",
+    "input_name": "Offset V",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x00000163028520B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_10",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMaterialFunctionCall_17",
+     "B": "MaterialExpressionFunctionInput_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_11",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMaterialFunctionCall_17",
+     "B": "MaterialExpressionFunctionInput_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionDivide_2",
+    "cls": "Divide",
+    "desc": "Default constant 2m mapping.\r\nThis is taken from Quixel's material\r\nscanning standard of 2x2m physical\r\ncoverage area.",
+    "const_a": 1.0,
+    "const_b": 200.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_10",
+    "cls": "MaterialFunctionCall",
+    "desc": "This is an expensive node :(\r\nShould probably make this\r\nsome other way",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale.ObjectScale",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_3",
+    "cls": "Multiply",
+    "desc": "Maintain mapping with\r\nobject scaling",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionTransformPosition_0",
+     "B": "MaterialExpressionMaterialFunctionCall_10"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_1",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionReroute_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionVertexNormalWS_0",
+    "cls": "VertexNormalWS",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionTransform_0",
+    "cls": "Transform",
+    "desc": "Obj Space Normals",
+    "in": {
+     "None": "MaterialExpressionVertexNormalWS_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionWorldPosition_0",
+    "cls": "WorldPosition",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionTransformPosition_0",
+    "cls": "TransformPosition",
+    "desc": "ObjSpace Pos",
+    "in": {
+     "None": "MaterialExpressionWorldPosition_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionSubtract_0",
+    "cls": "Subtract",
+    "desc": "Center to Rot Pivot",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionStaticSwitch_1",
+     "B": "MaterialExpressionFunctionInput_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_1",
+    "cls": "FunctionInput",
+    "input_name": "TPPivot",
+    "description": "TriPlanar Pivot",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_VECTOR3: 2>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302851DB0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_5",
+    "cls": "FunctionInput",
+    "input_name": "TPRotation",
+    "description": "TriPlanar Pivot",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_VECTOR3: 2>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302852230) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionAppendVector_1",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionComponentMask_0",
+     "B": "MaterialExpressionMultiply_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_0",
+    "cls": "MaterialFunctionCall",
+    "desc": "Generate TriPlane Masks from\r\nNormals",
+    "material_function": "/Game/OG2/IMMOArts/MaterialLibrary/MaterialFunctions/UV/MF_Triplanar_Mask.MF_Triplanar_Mask",
+    "in": {
+     "Normal": "MaterialExpressionReroute_13",
+     "DitherBlend": "MaterialExpressionFunctionInput_6",
+     "DitherBlend SmoothMin": "MaterialExpressionFunctionInput_7",
+     "DitherBlend SmoothMax": "MaterialExpressionFunctionInput_8"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_0",
+    "cls": "Multiply",
+    "desc": "Flip Y on negative Axis",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionAdd_2",
+     "B": "MaterialExpressionAppendVector_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_0",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionConstant_0",
+     "B": "MaterialExpressionAdd_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant_0",
+    "cls": "Constant",
+    "r": 1.0,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionAdd_0",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 0.0,
+    "in": {
+     "A": "MaterialExpressionComponentMask_5",
+     "B": "MaterialExpressionComponentMask_6"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_3",
+    "cls": "Add",
+    "desc": "Sign Mask",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionAdd_0",
+     "B": "MaterialExpressionReroute_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_0",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionComponentMask_7"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_0",
+    "cls": "ComponentMask",
+    "r": true,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionSubtract_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_1",
+    "cls": "ComponentMask",
+    "r": false,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionSubtract_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_2",
+    "cls": "ComponentMask",
+    "r": false,
+    "a": false,
+    "b": true,
+    "in": {
+     "None": "MaterialExpressionSubtract_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_3",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionComponentMask_0",
+     "B": "MaterialExpressionComponentMask_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_4",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionComponentMask_1",
+     "B": "MaterialExpressionComponentMask_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_1",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": -1.0,
+    "in": {
+     "A": "MaterialExpressionAppendVector_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_2",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": -1.0,
+    "in": {
+     "A": "MaterialExpressionComponentMask_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_5",
+    "cls": "ComponentMask",
+    "r": true,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionMaterialFunctionCall_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_6",
+    "cls": "ComponentMask",
+    "r": false,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionMaterialFunctionCall_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_7",
+    "cls": "ComponentMask",
+    "r": false,
+    "a": false,
+    "b": true,
+    "in": {
+     "None": "MaterialExpressionMaterialFunctionCall_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_1",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionMultiply_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_2",
+    "cls": "FunctionOutput",
+    "description": "Worldspace TriPlanar Tangent",
+    "in": {
+     "None": "MaterialExpressionNormalize_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_3",
+    "cls": "FunctionOutput",
+    "description": "Worldspace TriPlanar BiTangent",
+    "in": {
+     "None": "MaterialExpressionNormalize_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionCustom_2",
+    "cls": "Custom",
+    "desc": "Build TP Rotation Matrix",
+    "code": "//degrees to radians\r\nRV = radians(RV);\r\n\r\n//Build LHR euleur rotation matrices\r\nfloat3x3 RMX = {\r\n    1, 0, 0,\r\n    0, cos(RV.x), sin(RV.x),\r\n    0, -sin(RV.x), cos(RV.x)\r\n};\r\n\r\nfloat3x3 RMY = {\r\n    cos(RV.y), 0, -sin(RV.y),\r\n    0, 1, 0,\r\n    sin(RV.y), 0, cos(RV.y)\r\n};\r\n\r\nfloat3x3 RMZ = {\r\n    cos(RV.z), -sin(RV.z), 0,\r\n    sin(RV.z), cos(RV.z), 0,\r\n    0, 0, 1\r\n};\r\n\r\n//combine rotations\r\nfloat3x3 RMXYZ = mul(mul(RMZ,RMY),RMX);\r\n\r\nRMx = RMXYZ[0];\r\nRMy = RMXYZ[1];\r\nRMz = RMXYZ[2];\r\n\r\nreturn 0;",
+    "output_type": "<CustomMaterialOutputType.CMOT_FLOAT1: 0>",
+    "description": "Calc RotMatrix",
+    "in": {
+     "RV": "MaterialExpressionFunctionInput_5"
+    }
+   },
+   {
+    "id": "MaterialExpressionCustom_3",
+    "cls": "Custom",
+    "desc": "TP ObjSpace Rotation",
+    "code": "float3x3 RM = { RMx,\r\n                RMy,\r\n                RMz };\r\n\r\nreturn mul(inVec,RM);",
+    "output_type": "<CustomMaterialOutputType.CMOT_FLOAT3: 2>",
+    "description": "RotVec",
+    "in": {
+     "inVec": "MaterialExpressionDivide_2",
+     "RMx": "MaterialExpressionReroute_6",
+     "RMy": "MaterialExpressionReroute_7",
+     "RMz": "MaterialExpressionReroute_8"
+    }
+   },
+   {
+    "id": "MaterialExpressionCustom_4",
+    "cls": "Custom",
+    "desc": "TP ObjSpace Rotation",
+    "code": "float3x3 RM = { RMx,\r\n                RMy,\r\n                RMz };\r\n\r\nreturn mul(inVec,RM);",
+    "output_type": "<CustomMaterialOutputType.CMOT_FLOAT3: 2>",
+    "description": "RotVec",
+    "in": {
+     "inVec": "MaterialExpressionReroute_5",
+     "RMx": "MaterialExpressionReroute_6",
+     "RMy": "MaterialExpressionReroute_7",
+     "RMz": "MaterialExpressionReroute_8"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_6",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionCustom_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_7",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionCustom_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_8",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionCustom_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_22",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionMaterialFunctionCall_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_5",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionTransform_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_13",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionStaticSwitch_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_5",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionReroute_29",
+     "B": "MaterialExpressionComponentMask_11"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_13",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionReroute_30",
+     "B": "MaterialExpressionComponentMask_9"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_14",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionReroute_29",
+     "B": "MaterialExpressionComponentMask_10"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_4",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_5",
+     "B": "MaterialExpressionMultiply_13"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_5",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionAdd_4",
+     "B": "MaterialExpressionMultiply_14"
+    }
+   },
+   {
+    "id": "MaterialExpressionVertexNormalWS_1",
+    "cls": "VertexNormalWS",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionDotProduct_1",
+    "cls": "DotProduct",
+    "in": {
+     "A": "MaterialExpressionAdd_5",
+     "B": "MaterialExpressionVertexNormalWS_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_26",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionVertexNormalWS_1",
+     "B": "MaterialExpressionMultiply_27"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_27",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": -1.0,
+    "in": {
+     "A": "MaterialExpressionDotProduct_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_8",
+    "cls": "Add",
+    "desc": "Project TanDir to Surface",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionAdd_5",
+     "B": "MaterialExpressionMultiply_26"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant3Vector_1",
+    "cls": "Constant3Vector",
+    "desc": "ZY axis TanDir",
+    "constant": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionConstant3Vector_2",
+    "cls": "Constant3Vector",
+    "desc": "X axis TanDir",
+    "constant": [
+     0.0,
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionNormalize_4",
+    "cls": "Normalize",
+    "in": {
+     "VectorInput": "MaterialExpressionAdd_8"
+    }
+   },
+   {
+    "id": "MaterialExpressionCrossProduct_0",
+    "cls": "CrossProduct",
+    "in": {
+     "A": "MaterialExpressionReroute_28",
+     "B": "MaterialExpressionNormalize_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_27",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionVertexNormalWS_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_28",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_27"
+    }
+   },
+   {
+    "id": "MaterialExpressionNormalize_1",
+    "cls": "Normalize",
+    "in": {
+     "VectorInput": "MaterialExpressionCrossProduct_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_29",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionTransform_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_30",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionTransform_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionCustom_5",
+    "cls": "Custom",
+    "desc": "TP ObjSpace Rotation - Inv",
+    "code": "float3x3 RM = { RMx,\r\n                RMy,\r\n                RMz };\r\n\r\nreturn mul(RM,inVec);",
+    "output_type": "<CustomMaterialOutputType.CMOT_FLOAT3: 2>",
+    "description": "RotVec",
+    "in": {
+     "inVec": "MaterialExpressionConstant3Vector_2",
+     "RMx": "MaterialExpressionReroute_36",
+     "RMy": "MaterialExpressionReroute_35",
+     "RMz": "MaterialExpressionReroute_34"
+    }
+   },
+   {
+    "id": "MaterialExpressionCustom_6",
+    "cls": "Custom",
+    "desc": "TP ObjSpace Rotation - Inv",
+    "code": "float3x3 RM = { RMx,\r\n                RMy,\r\n                RMz };\r\n\r\nreturn mul(RM,inVec);",
+    "output_type": "<CustomMaterialOutputType.CMOT_FLOAT3: 2>",
+    "description": "RotVec",
+    "in": {
+     "inVec": "MaterialExpressionConstant3Vector_1",
+     "RMx": "MaterialExpressionReroute_33",
+     "RMy": "MaterialExpressionReroute_32",
+     "RMz": "MaterialExpressionReroute_31"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_31",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_41"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_32",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_40"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_33",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_39"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_34",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_41"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_35",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_40"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_36",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_39"
+    }
+   },
+   {
+    "id": "MaterialExpressionTransform_3",
+    "cls": "Transform",
+    "desc": "To World",
+    "in": {
+     "None": "MaterialExpressionStaticSwitch_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionTransform_4",
+    "cls": "Transform",
+    "desc": "To World",
+    "in": {
+     "None": "MaterialExpressionStaticSwitch_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_39",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionCustom_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_40",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionCustom_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_41",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionCustom_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_9",
+    "cls": "ComponentMask",
+    "r": true,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionReroute_42"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_10",
+    "cls": "ComponentMask",
+    "r": false,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionReroute_42"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_11",
+    "cls": "ComponentMask",
+    "r": false,
+    "a": false,
+    "b": true,
+    "in": {
+     "None": "MaterialExpressionReroute_42"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_42",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_22"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_4",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionAbs_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionAbs_0",
+    "cls": "Abs",
+    "in": {
+     "None": "MaterialExpressionAdd_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_5",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionComponentMask_7"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_6",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionStaticSwitch_5"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_7",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionStaticSwitch_6"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_6",
+    "cls": "FunctionInput",
+    "input_name": "DitherBlend",
+    "description": "TriPlanar Pivot",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_STATIC_BOOL: 8>",
+    "preview_value": "<Struct 'Vector4f' (0x00000163028523B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionStaticBool_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticBool_2",
+    "cls": "StaticBool",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_7",
+    "cls": "FunctionInput",
+    "input_name": "DitherBlend_SmoothMin",
+    "description": "TriPlanar Pivot",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302852530) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_8",
+    "cls": "FunctionInput",
+    "input_name": "DitherBlend_SmoothMax",
+    "description": "TriPlanar Pivot",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x00000163028526B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionStaticSwitch_0",
+    "cls": "StaticSwitch",
+    "default_value": false,
+    "in": {
+     "True": "MaterialExpressionCustom_4",
+     "False": "MaterialExpressionTransform_0",
+     "Value": "MaterialExpressionFunctionInput_9"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticSwitch_1",
+    "cls": "StaticSwitch",
+    "default_value": false,
+    "in": {
+     "True": "MaterialExpressionCustom_3",
+     "False": "MaterialExpressionDivide_2",
+     "Value": "MaterialExpressionFunctionInput_9"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticSwitch_2",
+    "cls": "StaticSwitch",
+    "default_value": false,
+    "in": {
+     "True": "MaterialExpressionCustom_6",
+     "False": "MaterialExpressionConstant3Vector_1",
+     "Value": "MaterialExpressionFunctionInput_9"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticSwitch_3",
+    "cls": "StaticSwitch",
+    "default_value": false,
+    "in": {
+     "True": "MaterialExpressionCustom_5",
+     "False": "MaterialExpressionConstant3Vector_2",
+     "Value": "MaterialExpressionFunctionInput_9"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticBool_0",
+    "cls": "StaticBool",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_9",
+    "cls": "FunctionInput",
+    "input_name": "UseRotation",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_STATIC_BOOL: 8>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302852830) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionStaticBool_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticSwitch_4",
+    "cls": "StaticSwitch",
+    "default_value": false,
+    "in": {
+     "True": "MaterialExpressionAppendVector_2",
+     "False": "MaterialExpressionReroute_4",
+     "Value": "MaterialExpressionFunctionInput_10"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_2",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_3",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_4",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_10",
+    "cls": "FunctionInput",
+    "input_name": "Use UV adjust",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_STATIC_BOOL: 8>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302851930) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionStaticBool_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticBool_1",
+    "cls": "StaticBool",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_1",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components.BreakOutFloat2Components",
+    "in": {
+     "Float2": "MaterialExpressionReroute_9"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_4",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMaterialFunctionCall_1",
+     "B": "MaterialExpressionFunctionInput_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_6",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMaterialFunctionCall_1",
+     "B": "MaterialExpressionFunctionInput_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_9",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_4",
+     "B": "MaterialExpressionFunctionInput_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_10",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_6",
+     "B": "MaterialExpressionFunctionInput_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_5",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionAdd_9",
+     "B": "MaterialExpressionAdd_10"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticSwitch_5",
+    "cls": "StaticSwitch",
+    "default_value": false,
+    "in": {
+     "True": "MaterialExpressionAppendVector_5",
+     "False": "MaterialExpressionReroute_10",
+     "Value": "MaterialExpressionReroute_16"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_9",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_11"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_10",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_9"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_11",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionAdd_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_2",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components.BreakOutFloat2Components",
+    "in": {
+     "Float2": "MaterialExpressionReroute_14"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_12",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMaterialFunctionCall_2",
+     "B": "MaterialExpressionFunctionInput_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_15",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMaterialFunctionCall_2",
+     "B": "MaterialExpressionFunctionInput_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_11",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_12",
+     "B": "MaterialExpressionFunctionInput_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_12",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_15",
+     "B": "MaterialExpressionFunctionInput_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_6",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionAdd_11",
+     "B": "MaterialExpressionAdd_12"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticSwitch_6",
+    "cls": "StaticSwitch",
+    "default_value": false,
+    "in": {
+     "True": "MaterialExpressionAppendVector_6",
+     "False": "MaterialExpressionReroute_15",
+     "Value": "MaterialExpressionFunctionInput_10"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_12",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionMultiply_7"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_14",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_12"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_15",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_14"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_16",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionFunctionInput_10"
+    }
+   }
+  ],
+  "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components.BreakOutFloat2Components": [
+   {
+    "id": "MaterialExpressionFunctionOutput_0",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionComponentMask_42"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_11",
+    "cls": "FunctionInput",
+    "input_name": "Float2",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_VECTOR2: 1>",
+    "preview_value": "<Struct 'Vector4f' (0x0000015ED2CA3D30) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionComponentMask_42",
+    "cls": "ComponentMask",
+    "r": true,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionFunctionInput_11"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_43",
+    "cls": "ComponentMask",
+    "r": false,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionFunctionInput_11"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_2",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionComponentMask_43"
+    }
+   }
+  ],
+  "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale.ObjectScale": [
+   {
+    "id": "MaterialExpressionFunctionOutput_2",
+    "cls": "FunctionOutput",
+    "description": "Returns a scalar value that is equal to the object's Z-scale. This is not compatible with the pixel shader.",
+    "in": {
+     "None": "MaterialExpressionMaterialFunctionCall_14"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_3",
+    "cls": "FunctionOutput",
+    "description": "Returns a scalar value that is equal to the object's X-scale. This is not compatible with the pixel shader.",
+    "in": {
+     "None": "MaterialExpressionMaterialFunctionCall_12"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_5",
+    "cls": "FunctionOutput",
+    "description": "Returns a scalar value that is equal to the object's Y-scale. This is not compatible with the pixel shader.",
+    "in": {
+     "None": "MaterialExpressionMaterialFunctionCall_13"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_7",
+    "cls": "FunctionOutput",
+    "desc": "returns 1,1,1 if the objects scale is 1,1,1.",
+    "description": "Returns a float3 value that is equal to the objects XYZ scale. This is not compatible with the pixel shader.",
+    "in": {
+     "None": "MaterialExpressionAppendVector_9"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant3Vector_15",
+    "cls": "Constant3Vector",
+    "constant": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionConstant3Vector_16",
+    "cls": "Constant3Vector",
+    "constant": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionConstant3Vector_17",
+    "cls": "Constant3Vector",
+    "constant": [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionTransform_12",
+    "cls": "Transform",
+    "in": {
+     "None": "MaterialExpressionConstant3Vector_15"
+    }
+   },
+   {
+    "id": "MaterialExpressionTransform_13",
+    "cls": "Transform",
+    "in": {
+     "None": "MaterialExpressionConstant3Vector_16"
+    }
+   },
+   {
+    "id": "MaterialExpressionTransform_14",
+    "cls": "Transform",
+    "in": {
+     "None": "MaterialExpressionConstant3Vector_17"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_12",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength.VectorLength",
+    "in": {
+     "Vector 3": "MaterialExpressionTransform_12"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_13",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength.VectorLength",
+    "in": {
+     "Vector 3": "MaterialExpressionTransform_13"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_14",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength.VectorLength",
+    "in": {
+     "Vector 3": "MaterialExpressionTransform_14"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_8",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionMaterialFunctionCall_12",
+     "B": "MaterialExpressionMaterialFunctionCall_13"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_9",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionAppendVector_8",
+     "B": "MaterialExpressionMaterialFunctionCall_14"
+    }
+   }
+  ],
+  "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength.VectorLength": [
+   {
+    "id": "MaterialExpressionFunctionOutput_2",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionDistance_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionDistance_4",
+    "cls": "Distance",
+    "in": {
+     "A": "MaterialExpressionConstant_49",
+     "B": "MaterialExpressionFunctionInput_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant_49",
+    "cls": "Constant",
+    "r": 0.0,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_2",
+    "cls": "FunctionInput",
+    "input_name": "Vector 3",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_VECTOR3: 2>",
+    "preview_value": "<Struct 'Vector4f' (0x0000015EF653F8B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionDistance_5",
+    "cls": "Distance",
+    "in": {
+     "A": "MaterialExpressionFunctionInput_3",
+     "B": "MaterialExpressionConstant_49"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_3",
+    "cls": "FunctionInput",
+    "input_name": "Vector 2",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_VECTOR2: 1>",
+    "preview_value": "<Struct 'Vector4f' (0x0000015EF653F430) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_3",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionDistance_5"
+    }
+   }
+  ],
+  "/Game/OG2/IMMOArts/MaterialLibrary/MaterialFunctions/UV/MF_Triplanar_Mask.MF_Triplanar_Mask": [
+   {
+    "id": "MaterialExpressionFunctionOutput_0",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionMax_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_6",
+    "cls": "AppendVector",
+    "desc": "XYZ Face Masks",
+    "in": {
+     "A": "MaterialExpressionAppendVector_5",
+     "B": "MaterialExpressionSubtract_10"
+    }
+   },
+   {
+    "id": "MaterialExpressionAbs_0",
+    "cls": "Abs",
+    "desc": "Abs Local Normal",
+    "in": {
+     "None": "MaterialExpressionReroute_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_1",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionComponentMask_1",
+     "B": "MaterialExpressionComponentMask_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_0",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionAppendVector_1",
+     "B": "MaterialExpressionComponentMask_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionSubtract_6",
+    "cls": "Subtract",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionReroute_3",
+     "B": "MaterialExpressionAdd_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionSubtract_8",
+    "cls": "Subtract",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionComponentMask_3",
+     "B": "MaterialExpressionComponentMask_5"
+    }
+   },
+   {
+    "id": "MaterialExpressionSubtract_9",
+    "cls": "Subtract",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionComponentMask_4",
+     "B": "MaterialExpressionComponentMask_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionSubtract_10",
+    "cls": "Subtract",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionComponentMask_5",
+     "B": "MaterialExpressionComponentMask_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionAppendVector_5",
+    "cls": "AppendVector",
+    "in": {
+     "A": "MaterialExpressionSubtract_8",
+     "B": "MaterialExpressionSubtract_9"
+    }
+   },
+   {
+    "id": "MaterialExpressionVertexNormalWS_0",
+    "cls": "VertexNormalWS",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionTransform_0",
+    "cls": "Transform",
+    "in": {
+     "None": "MaterialExpressionVertexNormalWS_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionCeil_0",
+    "cls": "Ceil",
+    "in": {
+     "None": "MaterialExpressionSubtract_6"
+    }
+   },
+   {
+    "id": "MaterialExpressionSaturate_0",
+    "cls": "Saturate",
+    "in": {
+     "None": "MaterialExpressionCeil_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_0",
+    "cls": "FunctionInput",
+    "input_name": "Normal",
+    "description": "Normal for use in generating TP mask. Defaults to object space normal",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_VECTOR3: 2>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302850EB0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionTransform_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionAdd_0",
+    "cls": "Add",
+    "desc": "Fix for UEENT-3557",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionAppendVector_0",
+     "B": "MaterialExpressionConstant3Vector_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant3Vector_1",
+    "cls": "Constant3Vector",
+    "desc": "Fix for UEENT-3557 :\r\nWhen normal is perfectly aligned to 1,1,1\r\nNo axis is dominant and the subtraction\r\nprocess results in zero.\r\nAdding a slight difference fixes this. The\r\nsmaller value will be the dominant axis.",
+    "constant": [
+     0.0,
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMax_1",
+    "cls": "Max",
+    "const_a": 0.0,
+    "const_b": 0.0,
+    "in": {
+     "A": "MaterialExpressionAppendVector_6"
+    }
+   },
+   {
+    "id": "MaterialExpressionSign_1",
+    "cls": "Sign",
+    "in": {
+     "None": "MaterialExpressionReroute_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_0",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionSign_1",
+     "B": "MaterialExpressionMax_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionOutput_1",
+    "cls": "FunctionOutput",
+    "in": {
+     "None": "MaterialExpressionMultiply_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_0",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_0",
+    "cls": "ComponentMask",
+    "r": true,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionReroute_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_1",
+    "cls": "ComponentMask",
+    "r": false,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionReroute_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_2",
+    "cls": "ComponentMask",
+    "r": false,
+    "a": false,
+    "b": true,
+    "in": {
+     "None": "MaterialExpressionReroute_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_1",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionReroute_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_3",
+    "cls": "ComponentMask",
+    "r": true,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionSaturate_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_4",
+    "cls": "ComponentMask",
+    "r": false,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionSaturate_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_5",
+    "cls": "ComponentMask",
+    "r": false,
+    "a": false,
+    "b": true,
+    "in": {
+     "None": "MaterialExpressionSaturate_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_2",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionFunctionInput_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionReroute_3",
+    "cls": "Reroute",
+    "in": {
+     "None": "MaterialExpressionStaticSwitch_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_1",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA.DitherTemporalAA",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionSmoothStep_0",
+    "cls": "SmoothStep",
+    "in": {
+     "Min": "MaterialExpressionFunctionInput_2",
+     "Max": "MaterialExpressionFunctionInput_3",
+     "Value": "MaterialExpressionAbs_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionStep_0",
+    "cls": "Step",
+    "in": {
+     "Y": "MaterialExpressionMaterialFunctionCall_1",
+     "X": "MaterialExpressionSmoothStep_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticSwitch_0",
+    "cls": "StaticSwitch",
+    "default_value": false,
+    "in": {
+     "True": "MaterialExpressionStep_0",
+     "False": "MaterialExpressionAbs_0",
+     "Value": "MaterialExpressionFunctionInput_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_1",
+    "cls": "FunctionInput",
+    "input_name": "DitherBlend",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_STATIC_BOOL: 8>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302851030) {}>",
+    "use_preview_value_as_default": true,
+    "in": {
+     "Preview": "MaterialExpressionStaticBool_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticBool_0",
+    "cls": "StaticBool",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_2",
+    "cls": "FunctionInput",
+    "input_name": "DitherBlend SmoothMin",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x00000163028511B0) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionFunctionInput_3",
+    "cls": "FunctionInput",
+    "input_name": "DitherBlend SmoothMax",
+    "input_type": "<FunctionInputType.FUNCTION_INPUT_SCALAR: 0>",
+    "preview_value": "<Struct 'Vector4f' (0x0000016302851330) {}>",
+    "use_preview_value_as_default": true,
+    "in": {}
+   }
+  ],
+  "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialMasters/M_EV_Scene_Basic_Cutout": [
+   {
+    "id": "MaterialExpressionMultiply_2",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_3",
+     "B": "MaterialExpressionScalarParameter_2"
+    }
+   },
+   {
+    "id": "MaterialExpressionTextureSampleParameter2D_1",
+    "cls": "TextureSampleParameter2D",
+    "parameter_name": "MRO",
+    "group": "1 -Base Layer",
+    "texture": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/DefaultResources/Textures/T_Simple_M.T_Simple_M",
+    "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_MASKS: 4>",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_4",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionTextureSampleParameter2D_1",
+     "B": "MaterialExpressionScalarParameter_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_0",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal.FlattenNormal",
+    "in": {
+     "Normal": "MaterialExpressionTextureSampleParameter2D_3",
+     "Flatness": "MaterialExpressionOneMinus_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_6",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_10",
+     "B": "MaterialExpressionScalarParameter_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionStaticSwitchParameter_0",
+    "cls": "StaticSwitchParameter",
+    "parameter_name": "WS Opacity Breakup",
+    "default_value": false,
+    "group": "06a - WS Opacity Breakup",
+    "in": {
+     "True": "MaterialExpressionMultiply_0",
+     "False": "MaterialExpressionMultiply_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_1",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialFunctions/MF_EV_Effects.MF_EV_Effects",
+    "in": {
+     "In": "MaterialExpressionMakeMaterialAttributes_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_3",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionTextureSampleParameter2D_0",
+     "B": "MaterialExpressionVectorParameter_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionTextureSampleParameter2D_0",
+    "cls": "TextureSampleParameter2D",
+    "parameter_name": "BaseColor",
+    "group": "1 -Base Layer",
+    "texture": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/DefaultResources/Textures/T_Simple_D.T_Simple_D",
+    "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_0",
+    "cls": "ScalarParameter",
+    "parameter_name": "Roughness",
+    "default_value": 1.0,
+    "group": "2 -PBR Layer",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionVectorParameter_0",
+    "cls": "VectorParameter",
+    "parameter_name": "BaseColor",
+    "default_value": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "group": "1 -Base Layer",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_3",
+    "cls": "ScalarParameter",
+    "parameter_name": "NormalStrength",
+    "default_value": 1.0,
+    "group": "1 -Base Layer",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionTextureSampleParameter2D_3",
+    "cls": "TextureSampleParameter2D",
+    "parameter_name": "Normal",
+    "group": "1 -Base Layer",
+    "texture": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/DefaultResources/Textures/T_Simple_N.T_Simple_N",
+    "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_NORMAL: 3>",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionOneMinus_1",
+    "cls": "OneMinus",
+    "in": {
+     "None": "MaterialExpressionScalarParameter_3"
+    }
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_11",
+    "cls": "ScalarParameter",
+    "parameter_name": "Mask Mult 06a",
+    "default_value": 1.0,
+    "group": "06a - WS Opacity Breakup",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_5",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionComponentMask_2",
+     "B": "MaterialExpressionScalarParameter_11"
+    }
+   },
+   {
+    "id": "MaterialExpressionPower_0",
+    "cls": "Power",
+    "in": {
+     "Base": "MaterialExpressionMultiply_5",
+     "Exp": "MaterialExpressionScalarParameter_12"
+    }
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_12",
+    "cls": "ScalarParameter",
+    "parameter_name": "Mask Power 06a",
+    "default_value": 1.0,
+    "group": "06a - WS Opacity Breakup",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionTextureObjectParameter_2",
+    "cls": "TextureObjectParameter",
+    "parameter_name": "Mask 06a",
+    "group": "06a - WS Opacity Breakup",
+    "texture": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/DefaultResources/Textures/Damaged_Wall_Plaster_00_Albedo.Damaged_Wall_Plaster_00_Albedo",
+    "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionSubtract_0",
+    "cls": "Subtract",
+    "const_a": 1.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionAdd_3",
+     "B": "MaterialExpressionScalarParameter_14"
+    }
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_14",
+    "cls": "ScalarParameter",
+    "parameter_name": "Threshold 06a",
+    "default_value": 0.0,
+    "group": "06a - WS Opacity Breakup",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionSmoothStep_0",
+    "cls": "SmoothStep",
+    "in": {
+     "Min": "MaterialExpressionConstant_3",
+     "Max": "MaterialExpressionConstant_4",
+     "Value": "MaterialExpressionSubtract_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant_3",
+    "cls": "Constant",
+    "r": 0.0,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionConstant_4",
+    "cls": "Constant",
+    "r": 0.10000000149011612,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_15",
+    "cls": "ScalarParameter",
+    "parameter_name": "TCB ScaleGlobal 06a",
+    "default_value": 0.032999999821186066,
+    "group": "06a - WS Opacity Breakup",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionComponentMask_2",
+    "cls": "ComponentMask",
+    "r": true,
+    "a": false,
+    "b": false,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionAdd_3",
+    "cls": "Add",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionPower_0",
+     "B": "MaterialExpressionMultiply_9"
+    }
+   },
+   {
+    "id": "MaterialExpressionTextureSampleParameter2D_4",
+    "cls": "TextureSampleParameter2D",
+    "parameter_name": "Mask Variation 06a",
+    "group": "06a - WS Opacity Breakup",
+    "texture": "/Engine/MapTemplates/TilingNoise05.TilingNoise05",
+    "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+    "in": {
+     "UVs": "MaterialExpressionComponentMask_4"
+    }
+   },
+   {
+    "id": "MaterialExpressionWorldPosition_1",
+    "cls": "WorldPosition",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_7",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionWorldPosition_1",
+     "B": "MaterialExpressionMultiply_8"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_8",
+    "cls": "Multiply",
+    "desc": "Variation scale 100x\r\nBreakup scale",
+    "const_a": 0.0,
+    "const_b": 0.009999999776482582,
+    "in": {
+     "A": "MaterialExpressionScalarParameter_15"
+    }
+   },
+   {
+    "id": "MaterialExpressionComponentMask_4",
+    "cls": "ComponentMask",
+    "r": true,
+    "a": false,
+    "b": false,
+    "in": {
+     "None": "MaterialExpressionMultiply_7"
+    }
+   },
+   {
+    "id": "MaterialExpressionConstant_10",
+    "cls": "Constant",
+    "r": 0.5,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionConstant_11",
+    "cls": "Constant",
+    "r": 1.5,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_9",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionTextureSampleParameter2D_4",
+     "B": "MaterialExpressionScalarParameter_16"
+    }
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_16",
+    "cls": "ScalarParameter",
+    "parameter_name": "Mask Variation Mult 06a",
+    "default_value": 0.5,
+    "group": "06a - WS Opacity Breakup",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionSaturate_0",
+    "cls": "Saturate",
+    "in": {
+     "None": "MaterialExpressionSmoothStep_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_0",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionTextureSampleParameter2D_0",
+     "B": "MaterialExpressionSaturate_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionMultiply_1",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionTextureSampleParameter2D_0",
+     "B": "MaterialExpressionScalarParameter_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_1",
+    "cls": "ScalarParameter",
+    "parameter_name": "Opacity",
+    "default_value": 1.0,
+    "group": "Base",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_2",
+    "cls": "ScalarParameter",
+    "parameter_name": "BaseColorIntensity",
+    "default_value": 1.0,
+    "group": "1 -Base Layer",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionTextureSampleParameter2D_2",
+    "cls": "TextureSampleParameter2D",
+    "parameter_name": "EmissiveMask",
+    "group": "3 -Emissive Layer",
+    "texture": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/DefaultResources/Textures/T_Simple_E.T_Simple_E",
+    "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_MASKS: 4>",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_10",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionMultiply_11",
+     "B": "MaterialExpressionVectorParameter_1"
+    }
+   },
+   {
+    "id": "MaterialExpressionVectorParameter_1",
+    "cls": "VectorParameter",
+    "parameter_name": "EmissiveColor",
+    "default_value": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "group": "3 -Emissive Layer",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_4",
+    "cls": "ScalarParameter",
+    "parameter_name": "EmissiveBrightness",
+    "default_value": 1.0,
+    "group": "3 -Emissive Layer",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMaterialFunctionCall_2",
+    "cls": "MaterialFunctionCall",
+    "material_function": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialFunctions/MF_EV_TextureCellBombing1.MF_EV_TextureCellBombing1",
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionMultiply_11",
+    "cls": "Multiply",
+    "const_a": 0.0,
+    "const_b": 1.0,
+    "in": {
+     "A": "MaterialExpressionTextureSampleParameter2D_2",
+     "B": "MaterialExpressionOneMinus_0"
+    }
+   },
+   {
+    "id": "MaterialExpressionScalarParameter_5",
+    "cls": "ScalarParameter",
+    "parameter_name": "TurnOffLight",
+    "default_value": 0.0,
+    "in": {}
+   },
+   {
+    "id": "MaterialExpressionOneMinus_0",
+    "cls": "OneMinus",
+    "in": {
+     "None": "MaterialExpressionScalarParameter_5"
+    }
+   },
+   {
+    "id": "MaterialExpressionMakeMaterialAttributes_0",
+    "cls": "MakeMaterialAttributes",
+    "in": {
+     "BaseColor": "MaterialExpressionMultiply_2",
+     "Metallic": "MaterialExpressionTextureSampleParameter2D_1",
+     "Roughness": "MaterialExpressionMultiply_4",
+     "EmissiveColor": "MaterialExpressionMultiply_6",
+     "OpacityMask": "MaterialExpressionStaticSwitchParameter_0",
+     "Normal": "MaterialExpressionMaterialFunctionCall_0",
+     "AmbientOcclusion": "MaterialExpressionTextureSampleParameter2D_1"
+    }
+   }
+  ]
+ },
+ "outputs": {
+  "MP_EMISSIVE_COLOR": [
+   "MaterialExpressionMultiply_6",
+   ""
+  ],
+  "MP_BASE_COLOR": [
+   "MaterialExpressionMultiply_2",
+   ""
+  ],
+  "MP_MATERIAL_ATTRIBUTES": [
+   "MaterialExpressionMaterialFunctionCall_1",
+   "Result"
+  ]
+ },
+ "src_EmissiveCategory": "cannot unpack non-iterable NoneType object",
+ "src_EmissiveIntensity": "cannot unpack non-iterable NoneType object",
+ "src_EmissiveSwitch": "cannot unpack non-iterable NoneType object",
+ "remote_success": true
+}

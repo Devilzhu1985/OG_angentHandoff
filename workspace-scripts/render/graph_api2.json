@@ -1,0 +1,60 @@
+{
+ "ok": true,
+ "lines": [],
+ "branches": {
+  "Globals": [
+   {
+    "cls": "MovieGraphGlobalOutputSettingNode",
+    "output_directory": "<Struct 'DirectoryPath' (0x000001C14013A2E8) {path: \"D:/WorkFiles/OG/Renders/Sequence/DemoGarage_Fight\"}>",
+    "output_resolution": "<Struct 'MovieGraphNamedResolution' (0x000001C14013A2F8) {profile_name: \"1440p (QHD)\", resolution: {x: 2560, y: 1440}, description: \"Quad high definition\"}>",
+    "output_frame_rate": "<Struct 'FrameRate' (0x000001C14013A324) {numerator: 30, denominator: 1}>",
+    "override_output_directory": "True",
+    "override_output_resolution": "True",
+    "override_output_frame_rate": "True"
+   },
+   {
+    "cls": "MovieGraphGlobalGameOverridesNode",
+    "override_scalability_quality_level": "True",
+    "scalability_quality_level": "<MovieGraphScalabilityQualityLevel.CINEMATIC: 4>"
+   },
+   {
+    "cls": "MovieGraphWarmUpSettingNode",
+    "num_warm_up_frames": "64",
+    "override_num_warm_up_frames": "True"
+   },
+   {
+    "cls": "MovieGraphCameraSettingNode",
+    "shutter_timing": "<MoviePipelineShutterTiming.FRAME_OPEN: 0>"
+   },
+   {
+    "cls": "MovieGraphSamplingMethodNode",
+    "temporal_sample_count": "8",
+    "override_temporal_sample_count": "True"
+   }
+  ],
+  "DefaultLayer": [
+   {
+    "cls": "MovieGraphRenderLayerNode",
+    "layer_name": "Layer1",
+    "override_layer_name": "True"
+   },
+   {
+    "cls": "MovieGraphImageSequenceOutputNode_PNG",
+    "file_name_format": "{sequence_name}.{layer_name}.{frame_number}",
+    "override_file_name_format": "True"
+   },
+   {
+    "cls": "MovieGraphDeferredRenderPassNode",
+    "spatial_sample_count": "1"
+   }
+  ]
+ },
+ "sig": "x.get_nodes_for_branch(class_, branch_name, exact_match=False) -> Array[MovieGraphNode]\r\nFinds all nodes (by type) for the given branch name (see GetBranchNames()). Returns all results of that type\nfollowing traversal order (ie: right to left).\nTo prevent accidentally editing unrelated assets, does not dive into sub-graphs (but can continue\ntraversal beyond them), so returned results should only exist in current asset.\nDoes not contain the Input or Output nodes, see GetInputNode() and GetOutputNode().\r\n\r\nArgs:\r\n    class_ (type(Class)): The node class type to search for. Use UMovieGraphSetting",
+ "out_pins": [],
+ "pins_err": "MovieGraphOutputNode: Failed to find property 'input_pins' for attribute 'input_pins' on 'MovieGraphOutputNode'",
+ "branch_names": [
+  "Globals",
+  "DefaultLayer"
+ ],
+ "remote_success": true
+}

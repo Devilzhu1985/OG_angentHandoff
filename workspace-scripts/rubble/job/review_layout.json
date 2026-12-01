@@ -1,0 +1,158 @@
+[
+ {
+  "id": "R01",
+  "group": "A",
+  "group_desc": "RubbleA -> M_Variation_Simple",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA.MI_RubbleA"
+  ],
+  "mats_conv": [
+   "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA.MI_RubbleA"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_RubbleA"
+  ],
+  "note": "old: M_EV_Scene_Basic_Cutout",
+  "conv_target": "M_Variation_Simple",
+  "conv_info": [
+   {
+    "slot_mi": "MI_RubbleA",
+    "text": "MI_RubbleA: M_EV_Scene_Basic_Cutout -> tint (1.000 1.000 1.000) rough (0-1.000) spec 0.5",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "id": "R02",
+  "group": "A",
+  "group_desc": "RubbleA -> M_Variation_Simple",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_Dark.MI_RubbleA_Dark"
+  ],
+  "mats_conv": [
+   "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_Dark.MI_RubbleA_Dark"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_RubbleA_Dark"
+  ],
+  "note": "old: M_Env_Building",
+  "conv_target": "M_Variation_Simple",
+  "conv_info": [
+   {
+    "slot_mi": "MI_RubbleA_Dark",
+    "text": "MI_RubbleA_Dark: M_Env_Building -> tint (0.260 0.306 0.380) rough (0-1.000) spec 0.5 normal 1.101",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "id": "R03",
+  "group": "A",
+  "group_desc": "RubbleA -> M_Variation_Simple",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet.MI_RubbleA_DarknWet"
+  ],
+  "mats_conv": [
+   "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet.MI_RubbleA_DarknWet"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_RubbleA_DarknWet"
+  ],
+  "note": "old: M_Env_Building",
+  "conv_target": "M_Variation_Simple",
+  "conv_info": [
+   {
+    "slot_mi": "MI_RubbleA_DarknWet",
+    "text": "MI_RubbleA_DarknWet: M_Env_Building -> tint (0.376 0.376 0.376) rough (0-0.525) spec 0.5 desat 0.400",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "id": "R04",
+  "group": "A",
+  "group_desc": "RubbleA -> M_Variation_Simple",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet1.MI_RubbleA_DarknWet1"
+  ],
+  "mats_conv": [
+   "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet1.MI_RubbleA_DarknWet1"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_RubbleA_DarknWet1"
+  ],
+  "note": "old: M_Env_Building",
+  "conv_target": "M_Variation_Simple",
+  "conv_info": [
+   {
+    "slot_mi": "MI_RubbleA_DarknWet1",
+    "text": "MI_RubbleA_DarknWet1: M_Env_Building -> tint (0.539 0.627 0.669) rough (0-0.525) spec 0.5 desat 0.056",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "id": "R05",
+  "group": "B",
+  "group_desc": "RubbleA POM test -> M_Masked_Simple_POM",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA.MI_RubbleA"
+  ],
+  "mats_conv": [
+   "/Game/Developers/hongczhu/RubbleA/POMTest/MI_RubbleA_POM04.MI_RubbleA_POM04"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_RubbleA"
+  ],
+  "note": "POM test",
+  "conv_target": "M_Masked_Simple_POM (UsePOM UV on)",
+  "conv_info": [
+   {
+    "slot_mi": "MI_RubbleA_POM04",
+    "text": "POM height T_RubbleA_H, intensity 0.04, 16 steps, ref plane 0.5",
+    "flags": []
+   }
+  ]
+ },
+ {
+  "id": "R06",
+  "group": "B",
+  "group_desc": "RubbleA POM test -> M_Masked_Simple_POM",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA.MI_RubbleA"
+  ],
+  "mats_conv": [
+   "/Game/Developers/hongczhu/RubbleA/POMTest/MI_RubbleA_POM08.MI_RubbleA_POM08"
+  ],
+  "count": 1,
+  "emissive": [
+   "MI_RubbleA"
+  ],
+  "note": "POM test",
+  "conv_target": "M_Masked_Simple_POM (UsePOM UV on)",
+  "conv_info": [
+   {
+    "slot_mi": "MI_RubbleA_POM08",
+    "text": "POM height T_RubbleA_H, intensity 0.08, 16 steps, ref plane 0.5",
+    "flags": []
+   }
+  ]
+ }
+]

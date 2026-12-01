@@ -1,0 +1,24 @@
+{
+ "status": "PROPOSAL - not applied, waiting for Hong",
+ "target": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA",
+ "old_parent": "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialMasters/M_EV_Scene_Basic_Cutout",
+ "new_parent": "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Masked_Simple_POM",
+ "textures": {
+  "BaseColor Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_D",
+  "Normal Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_N",
+  "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_MRO",
+  "Opacity Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_D"
+ },
+ "vectors": {
+  "OpacityMapChannel": [0.0, 0.0, 0.0, 1.0],
+  "Specular Control": [0.5, 0.5, 1.0, 0.0]
+ },
+ "scalars": {},
+ "switches": {"UsePOM UV": false},
+ "notes": [
+  "old opacity = BaseColor alpha x Opacity(1); clip 0.3333 on both roots; both masked, default lit, one-sided, nanite",
+  "old MRO.R is metallic and old root has no specular input (=0.5); new root reads R as spec -> force spec 0.5 via Specular Control min=max=0.5",
+  "Roughness Control default (0.008,1,1) ~ old Roughness x1; NormalIntensity 1 = old NormalStrength 1; BaseColorTint white = old BaseColor x1",
+  "precedent: MI_Props_Common_MeshDecal_Atlas01 uses _D as Opacity Map with channel (0,0,0,1)"
+ ]
+}

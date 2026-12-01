@@ -1,0 +1,255 @@
+{
+ "ok": true,
+ "lines": [
+  "removed 17 previous review actors",
+  "spawned 6 review objects",
+  "saved level: True"
+ ],
+ "assets": [],
+ "unexpected_add": [],
+ "n_places": 6,
+ "world": "/Game/Developers/hongczhu/RubbleA/L_RubbleA_Review.L_RubbleA_Review",
+ "manifest": [
+  {
+   "id": "R01",
+   "group": "A",
+   "actor": "R01_ORIG_SM_RubbleA",
+   "actor_conv": "R01_CONV_SM_RubbleA",
+   "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+   "mats": [
+    "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA.MI_RubbleA"
+   ],
+   "mats_conv": [
+    "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA.MI_RubbleA"
+   ],
+   "emissive": [
+    "MI_RubbleA"
+   ],
+   "cell": 250.0,
+   "center": [
+    -125.0,
+    125.0
+   ],
+   "origin": [
+    -0.804412841796875,
+    0.5069065093994141,
+    4.318215161561966
+   ],
+   "extent": [
+    51.5,
+    40.07953071594238,
+    5.030974596738815
+   ],
+   "radius": 55.50431676553871,
+   "kind": "mesh",
+   "conv_info": [
+    {
+     "slot_mi": "MI_RubbleA",
+     "text": "MI_RubbleA: M_EV_Scene_Basic_Cutout -> tint (1.000 1.000 1.000) rough (0-1.000) spec 0.5",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "R02",
+   "group": "A",
+   "actor": "R02_ORIG_SM_RubbleA",
+   "actor_conv": "R02_CONV_SM_RubbleA",
+   "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+   "mats": [
+    "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_Dark.MI_RubbleA_Dark"
+   ],
+   "mats_conv": [
+    "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_Dark.MI_RubbleA_Dark"
+   ],
+   "emissive": [
+    "MI_RubbleA_Dark"
+   ],
+   "cell": 250.0,
+   "center": [
+    -125.0,
+    625.0
+   ],
+   "origin": [
+    -0.804412841796875,
+    0.5069065093994141,
+    4.318215161561966
+   ],
+   "extent": [
+    51.5,
+    40.07953071594238,
+    5.030974596738815
+   ],
+   "radius": 55.50431676553871,
+   "kind": "mesh",
+   "conv_info": [
+    {
+     "slot_mi": "MI_RubbleA_Dark",
+     "text": "MI_RubbleA_Dark: M_Env_Building -> tint (0.260 0.306 0.380) rough (0-1.000) spec 0.5 normal 1.101",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "R03",
+   "group": "A",
+   "actor": "R03_ORIG_SM_RubbleA",
+   "actor_conv": "R03_CONV_SM_RubbleA",
+   "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+   "mats": [
+    "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet.MI_RubbleA_DarknWet"
+   ],
+   "mats_conv": [
+    "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet.MI_RubbleA_DarknWet"
+   ],
+   "emissive": [
+    "MI_RubbleA_DarknWet"
+   ],
+   "cell": 250.0,
+   "center": [
+    -125.0,
+    1125.0
+   ],
+   "origin": [
+    -0.804412841796875,
+    0.5069065093994141,
+    4.318215161561966
+   ],
+   "extent": [
+    51.5,
+    40.07953071594238,
+    5.030974596738815
+   ],
+   "radius": 55.50431676553871,
+   "kind": "mesh",
+   "conv_info": [
+    {
+     "slot_mi": "MI_RubbleA_DarknWet",
+     "text": "MI_RubbleA_DarknWet: M_Env_Building -> tint (0.376 0.376 0.376) rough (0-0.525) spec 0.5 desat 0.400",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "R04",
+   "group": "A",
+   "actor": "R04_ORIG_SM_RubbleA",
+   "actor_conv": "R04_CONV_SM_RubbleA",
+   "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+   "mats": [
+    "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet1.MI_RubbleA_DarknWet1"
+   ],
+   "mats_conv": [
+    "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet1.MI_RubbleA_DarknWet1"
+   ],
+   "emissive": [
+    "MI_RubbleA_DarknWet1"
+   ],
+   "cell": 250.0,
+   "center": [
+    -125.0,
+    1625.0
+   ],
+   "origin": [
+    -0.804412841796875,
+    0.5069065093994141,
+    4.318215161561966
+   ],
+   "extent": [
+    51.5,
+    40.07953071594238,
+    5.030974596738815
+   ],
+   "radius": 55.50431676553871,
+   "kind": "mesh",
+   "conv_info": [
+    {
+     "slot_mi": "MI_RubbleA_DarknWet1",
+     "text": "MI_RubbleA_DarknWet1: M_Env_Building -> tint (0.539 0.627 0.669) rough (0-0.525) spec 0.5 desat 0.056",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "R05",
+   "group": "B",
+   "actor": "R05_ORIG_SM_RubbleA",
+   "actor_conv": "R05_CONV_SM_RubbleA",
+   "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+   "mats": [
+    "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA.MI_RubbleA"
+   ],
+   "mats_conv": [
+    "/Game/Developers/hongczhu/RubbleA/POMTest/MI_RubbleA_POM04.MI_RubbleA_POM04"
+   ],
+   "emissive": [
+    "MI_RubbleA"
+   ],
+   "cell": 250.0,
+   "center": [
+    -1275.0,
+    125.0
+   ],
+   "origin": [
+    -0.804412841796875,
+    0.5069065093994141,
+    4.318215161561966
+   ],
+   "extent": [
+    51.5,
+    40.07953071594238,
+    5.030974596738815
+   ],
+   "radius": 55.50431676553871,
+   "kind": "mesh",
+   "conv_info": [
+    {
+     "slot_mi": "MI_RubbleA_POM04",
+     "text": "POM height T_RubbleA_H, intensity 0.04, 16 steps, ref plane 0.5",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "R06",
+   "group": "B",
+   "actor": "R06_ORIG_SM_RubbleA",
+   "actor_conv": "R06_CONV_SM_RubbleA",
+   "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/SM_RubbleA.SM_RubbleA",
+   "mats": [
+    "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA.MI_RubbleA"
+   ],
+   "mats_conv": [
+    "/Game/Developers/hongczhu/RubbleA/POMTest/MI_RubbleA_POM08.MI_RubbleA_POM08"
+   ],
+   "emissive": [
+    "MI_RubbleA"
+   ],
+   "cell": 250.0,
+   "center": [
+    -1275.0,
+    625.0
+   ],
+   "origin": [
+    -0.804412841796875,
+    0.5069065093994141,
+    4.318215161561966
+   ],
+   "extent": [
+    51.5,
+    40.07953071594238,
+    5.030974596738815
+   ],
+   "radius": 55.50431676553871,
+   "kind": "mesh",
+   "conv_info": [
+    {
+     "slot_mi": "MI_RubbleA_POM08",
+     "text": "POM height T_RubbleA_H, intensity 0.08, 16 steps, ref plane 0.5",
+     "flags": []
+    }
+   ]
+  }
+ ],
+ "remote_success": true
+}

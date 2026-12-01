@@ -1,0 +1,95 @@
+{
+ "ok": true,
+ "lines": [
+  "removed 0 previous review actors",
+  "spawned 2 review objects",
+  "saved level: True"
+ ],
+ "assets": [],
+ "unexpected_add": [],
+ "n_places": 2,
+ "world": "/Game/Developers/hongczhu/Ground2/L_PebbleMesh_Review.L_PebbleMesh_Review",
+ "manifest": [
+  {
+   "id": "M01",
+   "group": "A",
+   "actor": "M01_ORIG_SM_GroundPebble_A",
+   "actor_conv": "M01_CONV_SM_GroundPebble_A",
+   "mesh": "/Game/Developers/hongczhu/_wb_probe_tmp/rev4/SM_GroundPebble_A.SM_GroundPebble_A",
+   "mats": [
+    "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+   ],
+   "mats_conv": [
+    "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+   ],
+   "emissive": [
+    "MI_Common_concrete_07_a (Atrium override)"
+   ],
+   "cell": 250.0,
+   "center": [
+    -125.0,
+    125.0
+   ],
+   "origin": [
+    0.865264892578125,
+    7.493555068969727,
+    1.6974961534142494
+   ],
+   "extent": [
+    69.0,
+    67.5695629119873,
+    1.8702602609992027
+   ],
+   "radius": 86.35034969524655,
+   "kind": "mesh",
+   "conv_info": [
+    {
+     "slot_mi": "MI_Common_concrete_07_a (Atrium override)",
+     "text": "same material, mesh #3: 15312 tris / Nanite keep 50%",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "M02",
+   "group": "A",
+   "actor": "M02_ORIG_SM_GroundPebble_A",
+   "actor_conv": "M02_CONV_SM_GroundPebble_A",
+   "mesh": "/Game/Developers/hongczhu/_wb_probe_tmp/rev4/SM_GroundPebble_A.SM_GroundPebble_A",
+   "mats": [
+    "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A.MI_GroundPebble_A"
+   ],
+   "mats_conv": [
+    "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A.MI_GroundPebble_A"
+   ],
+   "emissive": [
+    "MI_GroundPebble_A (mesh default)"
+   ],
+   "cell": 250.0,
+   "center": [
+    -125.0,
+    625.0
+   ],
+   "origin": [
+    0.865264892578125,
+    7.493555068969727,
+    1.6974961534142494
+   ],
+   "extent": [
+    69.0,
+    67.5695629119873,
+    1.8702602609992027
+   ],
+   "radius": 86.35034969524655,
+   "kind": "mesh",
+   "conv_info": [
+    {
+     "slot_mi": "MI_GroundPebble_A (mesh default)",
+     "text": "same material, mesh #3: 15312 tris / Nanite keep 50%",
+     "flags": []
+    }
+   ]
+  }
+ ],
+ "remote_success": true
+}

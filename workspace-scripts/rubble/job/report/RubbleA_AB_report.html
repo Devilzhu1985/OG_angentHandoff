@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RubbleA material swap A/B</title><style>
+body{font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;background:#f6f7f9;color:#1d2330;margin:0;padding:16px;max-width:1400px;margin:auto}
+h1{font-size:20px;margin:4px 0} .note{color:#555;font-size:13px;line-height:1.6;background:#fff;border:1px solid #e3e6ea;border-radius:8px;padding:10px 14px}
+.card{background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:12px;margin:14px 0}
+.hd{display:flex;justify-content:space-between;align-items:center;font-size:16px} .sub{color:#666;font-size:12.5px;margin-top:4px}
+.m{font-size:13.5px;margin-top:6px} img{width:100%;margin-top:8px;border-radius:6px} .cap{color:#888;font-size:12px}
+.st{padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600} .OK{background:#e3f6e8;color:#1b7a35} .CHECK{background:#fff4d6;color:#8a6200} .BIG{background:#fde3e3;color:#a12020}
+</style></head><body><h1>RubbleA material swap: A/B check</h1>
+<div class="note">Map: /Game/Developers/hongczhu/RubbleA/L_RubbleA_Review · standard lighting (1 sun 10 lux, atmosphere, height fog, sky light, 1 PPV) · manual exposure bias −11.5 · Nanite on (main renderer)<br>
+Metrics use only object pixels (each view has an empty background plate as the mask). OK = worst view |ΔEV| &lt; 0.25 and ΔE &lt; 4.<br>
+Unchanged: all 4 material instances keep their path, so meshes and actors need no edits. Old cutout: the D alpha is 255 everywhere, so it never cut anything. Old displacement: tessellation was off, so it never had any effect. MRO R = 0, so specular is forced to 0.5 and no metal is lost.</div>
+<div class="card"><div class="hd"><b>MI_RubbleA</b><span class="st OK">OK</span></div>
+<div class="sub">M_EV_Scene_Basic_Cutout → M_Variation_Simple</div>
+<div class="m">ΔEV mean -0.000 · worst view 0.001 · ΔE 0.65</div>
+<div class="sub">Tint 1.000 / 1.000 / 1.000 · Roughness 0–1.000 · Spec 0.5</div>
+<img src="R01_sheet.jpg" alt="MI_RubbleA"><div class="cap">Top: original · Bottom: converted · 4 × 40° oblique + top-down</div></div><div class="card"><div class="hd"><b>MI_RubbleA_Dark</b><span class="st OK">OK</span></div>
+<div class="sub">M_Env_Building → M_Variation_Simple</div>
+<div class="m">ΔEV mean -0.006 · worst view 0.013 · ΔE 1.74</div>
+<div class="sub">Tint 0.260 / 0.306 / 0.380 · Roughness 0–1.000 · Spec 0.5 · Normal 1.101</div>
+<img src="R02_sheet.jpg" alt="MI_RubbleA_Dark"><div class="cap">Top: original · Bottom: converted · 4 × 40° oblique + top-down</div></div><div class="card"><div class="hd"><b>MI_RubbleA_DarknWet</b><span class="st OK">OK</span></div>
+<div class="sub">M_Env_Building → M_Variation_Simple</div>
+<div class="m">ΔEV mean +0.023 · worst view 0.033 · ΔE 1.88</div>
+<div class="sub">Tint 0.376 / 0.376 / 0.376 · Roughness 0–0.525 · Spec 0.5 · Desat 0.400</div>
+<img src="R03_sheet.jpg" alt="MI_RubbleA_DarknWet"><div class="cap">Top: original · Bottom: converted · 4 × 40° oblique + top-down</div></div><div class="card"><div class="hd"><b>MI_RubbleA_DarknWet1</b><span class="st OK">OK</span></div>
+<div class="sub">M_Env_Building → M_Variation_Simple</div>
+<div class="m">ΔEV mean +0.008 · worst view 0.013 · ΔE 1.46</div>
+<div class="sub">Tint 0.539 / 0.627 / 0.669 · Roughness 0–0.525 · Spec 0.5 · Desat 0.056</div>
+<img src="R04_sheet.jpg" alt="MI_RubbleA_DarknWet1"><div class="cap">Top: original · Bottom: converted · 4 × 40° oblique + top-down</div></div><h1 style="margin-top:28px">POM option check (Masked_Simple_POM)</h1>
+<div class="note">I checked all 162 templates in 03_MaterialTemplates and every master in 02_MasterMaterials. POM exists only in <b>M_Masked_Simple_POM / _L / _VT(WIP)</b> (masked, single layer), <b>M_BlendVertexLayers_Middle_POM / Advance_POM</b> (opaque, 2–3 layer vertex blend, 803/970 PS instructions) and <b>M_Brick_Middle</b> (brick only). There is no opaque single-layer POM master. All ground templates (Gravel, Sand_Rocky, Dirt_SoilGravel, Sand_Debris) sit on M_Variation_Simple without POM.<br>
+Test: MI_RubbleA on M_Masked_Simple_POM, UsePOM UV on, POM Height Map = T_RubbleA_H (residual from the scan bake, centred on 128, std 8.6/255), 16 steps, ref plane 0.5, intensity 0.04 and 0.08.<br>
+Result: <b>no extra depth</b>. The geometry (Nanite, 27k tris) already carries the stones. POM only slides the colour off its rock shapes (mean pixel difference 16–20 vs 0.5 for Variation_Simple). The texture is a unique scan unwrap, so the parallax also samples across UV islands. Recommendation: keep M_Variation_Simple.</div>
+<div class="card"><b>Close-ups</b> (zoom 4×, −20° / −35° / −60°)<img src="POM_closeup_sheet.jpg"><div class="cap">Original | Variation_Simple | POM 0.04 | POM 0.08</div></div>
+<div class="card"><b>Pixel crop</b><img src="POM_crop.jpg"><div class="cap">In the POM crops the painted rock detail no longer lines up with the geometry.</div></div>
+</body></html>

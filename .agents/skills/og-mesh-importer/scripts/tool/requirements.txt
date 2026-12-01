@@ -1,0 +1,5 @@
+# versions used for Mesh Importer 1.0.5 (Python 3.12.10, Windows x64)
+Pillow==12.3.0
+numpy==2.5.3
+tkinterdnd2==0.6.3
+pyinstaller==6.22.3

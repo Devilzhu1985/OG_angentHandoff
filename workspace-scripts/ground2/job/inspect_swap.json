@@ -1,0 +1,200 @@
+{
+ "ok": true,
+ "lines": [
+  "swapped 19 components"
+ ],
+ "world": "/Game/OG2/IMMOArts/Maps/World_Map/L_HK_Map.L_HK_Map",
+ "hits": [
+  {
+   "actor": "SM_GroundPebble_A14",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    18097,
+    -194968,
+    2559
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A17",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    17651,
+    -194207,
+    2560
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A4",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    19015,
+    -194747,
+    2559
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A7",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    19153,
+    -195175,
+    2559
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A15",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    17194,
+    -194413,
+    2559
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A13",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    18395,
+    -194808,
+    2560
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A10",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    19123,
+    -194555,
+    2560
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A19",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    17104,
+    -194417,
+    2559
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A2",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    18162,
+    -194911,
+    2553
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A8",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    19297,
+    -194356,
+    2559
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A20",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    17040,
+    -194423,
+    2559
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A12",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    18732,
+    -195501,
+    2560
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A6",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    19253,
+    -194620,
+    2558
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A16",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    17942,
+    -193740,
+    2559
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A5",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    19028,
+    -194528,
+    2559
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A3",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    19282,
+    -194788,
+    2562
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A9",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    19240,
+    -194127,
+    2560
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    18235,
+    -194869,
+    2559
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  },
+  {
+   "actor": "SM_GroundPebble_A18",
+   "level": "/Temp/Game/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_LevelInstance_2e2aa9913726397a_0.LI_LA_KWC_Atrium_01:PersistentLevel",
+   "loc": [
+    18837,
+    -195379,
+    2558
+   ],
+   "was": "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a"
+  }
+ ],
+ "remote_success": true
+}

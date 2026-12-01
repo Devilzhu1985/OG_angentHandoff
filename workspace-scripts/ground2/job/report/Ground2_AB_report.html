@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ground2 A/B</title><style>
+body{font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;background:#f6f7f9;color:#1d2330;padding:16px;max-width:1400px;margin:auto}
+h1{font-size:20px} .note{color:#555;font-size:13px;line-height:1.6;background:#fff;border:1px solid #e3e6ea;border-radius:8px;padding:10px 14px}
+.card{background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:12px;margin:14px 0} .hd{display:flex;justify-content:space-between}
+.sub{color:#666;font-size:12.5px;margin-top:4px} .m{font-size:13.5px;margin-top:6px} img{width:100%;margin-top:8px;border-radius:6px} .cap{color:#888;font-size:12px}
+.st{padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600} .OK{background:#e3f6e8;color:#1b7a35} .CHECK{background:#fff4d6;color:#8a6200} .BIG{background:#fde3e3;color:#a12020}
+table{border-collapse:collapse;font-size:13px} td,th{border:1px solid #ddd;padding:4px 8px}</style></head><body>
+<h1>Ground2: SM_AsphaltCracked + SM_GroundPebble_A</h1>
+<div class="note">Review map /Game/Developers/hongczhu/Ground2/L_Ground2_Review · standard lighting · manual exposure −11.5 · Nanite on. OK = worst view |ΔEV| &lt; 0.25 and ΔE &lt; 4.</div>
+<h1>Asphalt: conversion (no POM: chunk atlas, no height map)</h1><div class="card"><div class="hd"><b>MI_KowloonCity_Ground_AsphaltPatch</b><span class="st OK">OK</span></div><div class="sub">M_Env_Building (base layer only) → M_Variation_Simple · tint 0.332/0.313/0.290 · roughness −0.1–1.1 (= old CheapContrast 0.1) · spec 0.5</div>
+<div class="m">ΔEV mean -0.004 · worst view 0.005 · ΔE 3.94</div>
+<img src="A01_sheet.jpg"><div class="cap">Top: original · bottom: converted (4 × 40° + top-down)</div><img src="A01_close.jpg" style="max-width:700px"><div class="cap">Close-ups: left original · right converted</div></div><div class="card"><div class="hd"><b>MI_KowloonCity_Ground_AsphaltPatch1</b><span class="st OK">OK</span></div><div class="sub">M_EV_Scene_Basic_Cutout → M_Variation_Simple · tint 0.834/0.754/0.754 · roughness 0–0.75 · spec 0.5 · D alpha is 255, so the cutout never cut</div>
+<div class="m">ΔEV mean +0.000 · worst view 0.000 · ΔE 0.12</div>
+<img src="A02_sheet.jpg"><div class="cap">Top: original · bottom: converted (4 × 40° + top-down)</div><img src="A02_close.jpg" style="max-width:700px"><div class="cap">Close-ups: left original · right converted</div></div><div class="card"><div class="hd"><b>MI_KowloonCity_Ground_AsphaltPatchDark</b><span class="st OK">OK</span></div><div class="sub">Same as A02 (unused MI)</div>
+<div class="m">ΔEV mean +0.000 · worst view 0.000 · ΔE 0.12</div>
+<img src="A03_sheet.jpg"><div class="cap">Top: original · bottom: converted (4 × 40° + top-down)</div><img src="A03_close.jpg" style="max-width:700px"><div class="cap">Close-ups: left original · right converted</div></div>
+<h1>Pebble patch: which look for the 19 Atrium actors?</h1>
+<div class="note">The Atrium actors render <b>MI_Common_concrete_07_a</b> (M_EV_Scene_BaseBuilding, world-space tiling, 429 users project-wide), not the pebble material. The mesh's own MI_GroundPebble_A is already on the approved M_Variation_Simple.<br>
+<table><tr><th>Pair</th><th>ΔEV</th><th>ΔE</th><th>mean px diff</th></tr>
+<tr><td>P01 concrete_07_a → MI_GroundPebble_A</td><td>+0.012</td><td>7.66</td><td>18.3</td></tr>
+<tr><td>P02 MI_GroundPebble_A → POM 1.4 cm</td><td>+0.004</td><td>1.06</td><td>2.0</td></tr>
+<tr><td>P03 MI_GroundPebble_A → POM 3.5 cm</td><td>+0.008</td><td>1.64</td><td>3.5</td></tr></table></div>
+<div class="card"><b>Options, close-up</b><img src="pebble_options.jpg"></div>
+<div class="card"><b>POM detail, grazing crop</b><img src="pebble_pom_crop.jpg"><div class="cap">POM sharpens the pebble edges and adds some small relief. The effect is mild and there are no visible layering or edge artifacts.</div></div>
+<div class="card"><b>Full views</b><img src="P01_sheet.jpg"><div class="cap">P01: top concrete_07_a (today) · bottom MI_GroundPebble_A</div><img src="P03_sheet.jpg"><div class="cap">P03: top MI_GroundPebble_A · bottom POM 3.5 cm</div></div>
+</body></html>

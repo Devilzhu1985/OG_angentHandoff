@@ -1,0 +1,144 @@
+[
+ {
+  "src": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA",
+  "dst": "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA",
+  "parent": "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Variation_Simple.M_Variation_Simple",
+  "old_parent": "M_EV_Scene_Basic_Cutout",
+  "scalars": {},
+  "vectors": {
+   "BaseColorTint": [
+    1,
+    1,
+    1,
+    1.0
+   ],
+   "Roughness Control": [
+    0.0,
+    1,
+    1.0,
+    0.0
+   ],
+   "Specular Control": [
+    0.5,
+    0.5,
+    1.0,
+    0.0
+   ]
+  },
+  "textures": {
+   "BaseColor Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_D.T_RubbleA_D",
+   "Normal Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_N.T_RubbleA_N",
+   "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_MRO.T_RubbleA_MRO"
+  }
+ },
+ {
+  "src": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_Dark",
+  "dst": "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_Dark",
+  "parent": "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Variation_Simple.M_Variation_Simple",
+  "old_parent": "M_Env_Building",
+  "scalars": {
+   "NormalIntensity": 1.10113
+  },
+  "vectors": {
+   "BaseColorTint": [
+    0.259862,
+    0.306431,
+    0.380076,
+    1.0
+   ],
+   "Roughness Control": [
+    0.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "Specular Control": [
+    0.5,
+    0.5,
+    1.0,
+    0.0
+   ]
+  },
+  "textures": {
+   "BaseColor Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_D.T_RubbleA_D",
+   "Normal Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_N.T_RubbleA_N",
+   "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_MRO.T_RubbleA_MRO"
+  }
+ },
+ {
+  "src": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet",
+  "dst": "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet",
+  "parent": "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Variation_Simple.M_Variation_Simple",
+  "old_parent": "M_Env_Building",
+  "scalars": {},
+  "vectors": {
+   "BaseColorTint": [
+    0.375944,
+    0.375944,
+    0.375944,
+    1.0
+   ],
+   "Base Color Map HSV": [
+    0.0,
+    -0.4,
+    0.0,
+    0.0
+   ],
+   "Roughness Control": [
+    0.0,
+    0.525333,
+    1.0,
+    0.0
+   ],
+   "Specular Control": [
+    0.5,
+    0.5,
+    1.0,
+    0.0
+   ]
+  },
+  "textures": {
+   "BaseColor Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_D.T_RubbleA_D",
+   "Normal Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_N.T_RubbleA_N",
+   "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_MRO.T_RubbleA_MRO"
+  }
+ },
+ {
+  "src": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet1",
+  "dst": "/Game/Developers/hongczhu/RubbleA/Copies/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA_DarknWet1",
+  "parent": "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Variation_Simple.M_Variation_Simple",
+  "old_parent": "M_Env_Building",
+  "scalars": {},
+  "vectors": {
+   "BaseColorTint": [
+    0.539089,
+    0.62721,
+    0.668931,
+    1.0
+   ],
+   "Base Color Map HSV": [
+    0.0,
+    -0.056,
+    0.0,
+    0.0
+   ],
+   "Roughness Control": [
+    0.0,
+    0.525333,
+    1.0,
+    0.0
+   ],
+   "Specular Control": [
+    0.5,
+    0.5,
+    1.0,
+    0.0
+   ]
+  },
+  "textures": {
+   "BaseColor Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_D.T_RubbleA_D",
+   "Normal Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_N.T_RubbleA_N",
+   "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_MRO.T_RubbleA_MRO"
+  }
+ }
+]

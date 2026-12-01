@@ -1,0 +1,239 @@
+{
+ "ok": true,
+ "lines": [],
+ "map": {
+  "/Game/PW/Art/MatLib/MatFunc/Maps/MF_Layer_TextureVariation.MF_Layer_TextureVariation#decl": {
+   "MaterialExpressionNamedRerouteDeclaration_1": {
+    "name": "Noise Mask Alpha",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_2": {
+    "name": "main uv",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_3": {
+    "name": "Variation uv",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   }
+  },
+  "/Game/PW/Art/MatLib/MatFunc/Maps/MF_Layer_TextureVariation.MF_Layer_TextureVariation": {
+   "MaterialExpressionNamedRerouteUsage_1": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_3": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_4": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_7": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_8": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_9": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_10": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_2": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_5": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_6": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_12": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_13": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_14": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   }
+  },
+  "/Game/PW/Art/MatLib/MatFunc/Env/MF_Env_MaterialLayer.MF_Env_MaterialLayer#decl": {
+   "MaterialExpressionNamedRerouteDeclaration_2": {
+    "name": "Noise Mask For Blend Material",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_5": {
+    "name": "Noise Mask For Blend Material 2",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_0": {
+    "name": "BaseCol",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_1": {
+    "name": "MRO",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_3": {
+    "name": "Normal",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_4": {
+    "name": "Displacement",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   }
+  },
+  "/Game/PW/Art/MatLib/MatFunc/Env/MF_Env_MaterialLayer.MF_Env_MaterialLayer": {
+   "MaterialExpressionNamedRerouteUsage_0": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_1": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_2": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_3": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_4": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_5": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_6": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_7": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_8": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_9": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_10": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_12": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   }
+  },
+  "/Game/PW/Art/MatLib/Env/RawMaterials/M_Env_Building.M_Env_Building#decl": {
+   "MaterialExpressionNamedRerouteDeclaration_0": {
+    "name": "Base MA",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_1": {
+    "name": "Base Height",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_2": {
+    "name": "Layer1 MA",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_4": {
+    "name": "Layer2 MA",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_5": {
+    "name": "Layer2 Height",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_6": {
+    "name": "Layer3 MA",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_7": {
+    "name": "Layer3 Height",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   },
+   "MaterialExpressionNamedRerouteDeclaration_8": {
+    "name": "Layer1 Height",
+    "variable_guid_err": "ariable_guid' on 'MaterialExpressionNamedRerouteDeclaration'"
+   }
+  },
+  "/Game/PW/Art/MatLib/Env/RawMaterials/M_Env_Building.M_Env_Building": {
+   "MaterialExpressionNamedRerouteUsage_4": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_5": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_6": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_7": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_8": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_10": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_11": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_12": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_13": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_0": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_2": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_9": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   },
+   "MaterialExpressionNamedRerouteUsage_14": {
+    "declaration_guid_err": " 'declaration_guid' on 'MaterialExpressionNamedRerouteUsage'",
+    "declaration_err": "ExpressionNamedRerouteUsage' is protected and cannot be read"
+   }
+  }
+ },
+ "remote_success": true
+}

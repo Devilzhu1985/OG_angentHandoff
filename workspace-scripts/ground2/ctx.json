@@ -1,0 +1,186 @@
+{
+ "ok": true,
+ "lines": [],
+ "meshes": {
+  "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/SM_GroundPebble_A": {
+   "size_cm": [
+    138.0,
+    135.1,
+    3.7
+   ],
+   "tris": 5736,
+   "slots": [
+    [
+     "_mat_defaultMat",
+     "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A.MI_GroundPebble_A"
+    ]
+   ]
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/SM_AsphaltCracked": {
+   "size_cm": [
+    124.6,
+    36.6,
+    2.2
+   ],
+   "tris": 2577,
+   "slots": [
+    [
+     "phong_rootsasphalt6",
+     "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch.MI_KowloonCity_Ground_AsphaltPatch"
+    ]
+   ]
+  }
+ },
+ "refs": {
+  "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a": {
+   "n": 429,
+   "by_class": {
+    "StaticMesh": 8,
+    "StaticMeshActor": 417,
+    "Blueprint": 3,
+    "WorldPartitionHLOD": 1
+   },
+   "by_map": {
+    "/Developers/peixianhong/StreamingStressTest": 41,
+    "/OG2/IMMOArts/Maps/Levellnstance": 188,
+    "/Developers/MichaelAltuna/Alley_Test": 3,
+    "/OG2/IMMOArts/Maps/World_Map": 23,
+    "/OG2/IMMOArts/Maps/TestCaseMap": 14,
+    "/OG2/Gameplay/Levelinstances/Level/Mission_PV": 118,
+    "/OG2/Gameplay/Mission/VerticalSliceGym/LevelInstances": 12,
+    "/OG2/IMMOArts/Environments/Prefabs/Buildings/KWC": 4,
+    "/OG2/IMMOArts/Environments/Prefabs/Buildings/Parkour": 11,
+    "/OG2/IMMOArts/Maps/HK/LevelInstance": 1,
+    "/OG2/IMMOArts/Maps/Parkour/LevelInstance": 2,
+    "/OG2/IMMOArts/Environments/Prefabs/SetDressing/KWC": 1
+   },
+   "non_actor": [
+    "/Game/OG2/IMMOArts/Environments/Building/Landmarks/TheWalledCity/Mesh/SM_Building_WalledCity_11_10",
+    "/Game/OG2/IMMOArts/Environments/Building/Landmarks/TheWalledCity/Mesh/SM_Building_WalledCity_11_13",
+    "/Game/OG2/IMMOArts/Environments/Building/Landmarks/TheWalledCity/Mesh/SM_Building_WalledCity_11_25",
+    "/Game/CampDraft/Environments/Building/SM_Building_AutoRepairs_01",
+    "/Game/Developers/sagepark/Dentist_clinic/gutter/old/SM_Props_KWC_gutter_pieceA",
+    "/Game/Developers/sagepark/Dentist_clinic/ground/ground",
+    "/Game/Developers/MichaelAltuna/Alley_Test/BPP_PLA_KWC_Block01_Building_A",
+    "/Game/OG2/IMMOArts/Environments/Prefabs/Buildings/KWC/BPP_PLA_KWC_Building01_Block_A",
+    "/Game/OG2/IMMOArts/Environments/Whitebox/KowloonWalledCity/Mesh/SM_Ground_WalledCity_02_Fixed",
+    "/Game/CampDraft/Environments/Building/Landmarks/TheWalledCity/Mesh/SM_Ground_WalledCity_01",
+    "/Game/OG2/IMMOArts/Environments/Prefabs/SetDressing/KWC/BPP_KWC_GroundAlley_01_A"
+   ]
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A": {
+   "n": 1,
+   "by_class": {
+    "StaticMesh": 1
+   },
+   "by_map": {},
+   "non_actor": [
+    "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/SM_GroundPebble_A"
+   ]
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/SM_GroundPebble_A": {
+   "n": 67,
+   "by_class": {
+    "StaticMeshActor": 62,
+    "World": 5
+   },
+   "by_map": {
+    "/Developers/vluweili": 1,
+    "/Developers/jaycecai/StallMap": 1,
+    "/OG2/IMMOArts/Maps/Levellnstance": 20,
+    "/Developers/peixianhong/StreamingStressTest": 2,
+    "/OG2/Gameplay/Levelinstances/Level/Mission_PV": 6,
+    "/OG2/Gameplay/Mission/VerticalSliceGym/LevelInstances": 15,
+    "/OG2/IMMOArts/Environments/Prefabs/Buildings/Parkour": 15,
+    "/OG2/IMMOArts/Maps/Parkour/LevelInstance": 2
+   },
+   "non_actor": [
+    "/Game/Developers/vluweili/StallMap_03",
+    "/Game/Developers/vluweili/StallMap_02",
+    "/Game/OG2/IMMOArts/Maps/PropGym/L_AtriumPropGym",
+    "/Game/Developers/jaycecai/StallMap/L_StallTestMap",
+    "/Game/PW/Levels/Kowlooncity/L_Kowlooncity"
+   ]
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch": {
+   "n": 1,
+   "by_class": {
+    "StaticMesh": 1
+   },
+   "by_map": {},
+   "non_actor": [
+    "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/SM_AsphaltCracked"
+   ]
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch1": {
+   "n": 36,
+   "by_class": {
+    "World": 1,
+    "StaticMeshActor": 34,
+    "WorldPartitionHLOD": 1
+   },
+   "by_map": {
+    "/OG2/IMMOArts/Maps/TestCaseMap": 17,
+    "/OG2/IMMOArts/Maps/World_Map": 18
+   },
+   "non_actor": [
+    "/Game/PW/Levels/Kowlooncity/L_Kowlooncity"
+   ]
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatchDark": {
+   "n": 0,
+   "by_class": {},
+   "by_map": {},
+   "non_actor": []
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/SM_AsphaltCracked": {
+   "n": 202,
+   "by_class": {
+    "World": 5,
+    "StaticMeshActor": 195,
+    "Blueprint": 1,
+    "WorldPartitionHLOD": 1
+   },
+   "by_map": {
+    "/Developers/jaycecai/StallMap": 1,
+    "/Developers/peixianhong/StreamingStressTest": 21,
+    "/OG2/IMMOArts/Maps/TestCaseMap": 21,
+    "/Developers/vluweili": 1,
+    "/OG2/IMMOArts/Maps/World_Map": 22,
+    "/OG2/IMMOArts/Maps/Levellnstance": 26,
+    "/OG2/Gameplay/Levelinstances/Level/Mission_PV": 31,
+    "/OG2/Gameplay/Mission/VerticalSliceGym/LevelInstances": 29,
+    "/OG2/IMMOArts/Maps/Parkour/LevelInstance": 10,
+    "/OG2/IMMOArts/Environments/Prefabs/Buildings/Parkour": 31,
+    "/OG2/IMMOArts/Environments/Prefabs/SetDressing/KWC": 3
+   },
+   "non_actor": [
+    "/Game/Developers/vluweili/StallMap_03",
+    "/Game/Developers/vluweili/StallMap_02",
+    "/Game/OG2/IMMOArts/Maps/PropGym/L_AtriumPropGym",
+    "/Game/Developers/jaycecai/StallMap/L_StallTestMap",
+    "/Game/PW/Levels/Kowlooncity/L_Kowlooncity",
+    "/Game/OG2/IMMOArts/Environments/Prefabs/SetDressing/KWC/BPP_KWC_Block01_Ground_A"
+   ]
+  }
+ },
+ "parents": {
+  "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a": [
+   "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialMasters/M_EV_Scene_BaseBuilding.M_EV_Scene_BaseBuilding"
+  ],
+  "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A": [
+   "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/GenericShaders/MT_Props_MS.MT_Props_MS",
+   "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Variation_Simple.M_Variation_Simple"
+  ],
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch": [
+   "/Game/PW/Art/MatLib/Env/RawMaterials/M_Env_Building.M_Env_Building"
+  ],
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatch1": [
+   "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialMasters/M_EV_Scene_Basic_Cutout.M_EV_Scene_Basic_Cutout"
+  ],
+  "/Game/PW/Art/Env/ThirdParty/Ground/asphaltCracked/MI_KowloonCity_Ground_AsphaltPatchDark": [
+   "/Game/OG2/IMMOArts/MaterialLibrary/Environment/MaterialMasters/M_EV_Scene_Basic_Cutout.M_EV_Scene_Basic_Cutout"
+  ]
+ },
+ "remote_success": true
+}

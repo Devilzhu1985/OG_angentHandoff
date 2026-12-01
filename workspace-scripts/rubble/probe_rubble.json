@@ -1,0 +1,891 @@
+{
+ "ok": true,
+ "lines": [],
+ "tex": {
+  "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_D": {
+   "compression_settings": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+   "srgb": true,
+   "compression_no_alpha": false,
+   "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+   "virtual_texture_streaming": false,
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_N": {
+   "compression_settings": "<TextureCompressionSettings.TC_NORMALMAP: 1>",
+   "srgb": false,
+   "compression_no_alpha": false,
+   "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD_NORMAL_MAP: 1>",
+   "virtual_texture_streaming": false,
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_MRO": {
+   "compression_settings": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+   "srgb": false,
+   "compression_no_alpha": false,
+   "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+   "virtual_texture_streaming": false,
+   "size": [
+    2048,
+    2048
+   ]
+  }
+ },
+ "precedent": [
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/Decal/Road/MI_Decal_Road_TrafficLine_01",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_TrafficLine_01_DA.T_Decal_Road_TrafficLine_01_DA",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_TrafficLine_01_N.T_Decal_Road_TrafficLine_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_TrafficLine_01_SRO.T_Decal_Road_TrafficLine_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Debug/T_Default_White_D.T_Default_White_D"
+   },
+   "vec": {},
+   "sc": {
+    "NormalIntensity": 0.5,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Material/MI_Decal_Common_ManholeCover_04",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Common_ManholeCover_04_DA.T_Decal_Common_ManholeCover_04_DA",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Common_ManholeCover_04_N.T_Decal_Common_ManholeCover_04_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Common_ManholeCover_04_SRO.T_Decal_Common_ManholeCover_04_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Common_ManholeCover_04_Mask.T_Decal_Common_ManholeCover_04_Mask"
+   },
+   "vec": {
+    "BaseColorTint": [
+     0.5399,
+     0.5399,
+     0.5399,
+     1.0
+    ]
+   },
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/Decals/MeshDecals/MT_ConcreteDamage_01_MeshDecal",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_ConcreteDamage_01_D.T_ConcreteDamage_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_ConcreteDamage_01_N.T_ConcreteDamage_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_ConcreteDamage_01_SRO.T_ConcreteDamage_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_ConcreteDamage_01_A.T_ConcreteDamage_01_A"
+   },
+   "vec": {
+    "BaseColorTint": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Opacity Control": [
+     0.0,
+     1.0,
+     0.8806,
+     0.0
+    ]
+   },
+   "sc": {
+    "NormalIntensity": 1.0,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/Decals/MeshDecals/MT_ConcreteWall_01_MeshDecalEdge",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_T_Concretewall_03_EdgeDecal_D.T_T_Concretewall_03_EdgeDecal_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_Concretewall_03_EdgeDecals_N.T_Concretewall_03_EdgeDecals_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_PlasterWall_01_SRO.T_PlasterWall_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_ConcreteWall_03_EdgeDecal_A.T_ConcreteWall_03_EdgeDecal_A"
+   },
+   "vec": {
+    "BaseColorTint": [
+     0.7096,
+     0.8654,
+     0.8828,
+     1.0
+    ],
+    "Base Color Map HSV": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Opacity Control": [
+     0.0,
+     1.0,
+     3.0414,
+     0.0
+    ]
+   },
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/GenericShaders/MT_Props_Simple_Mask",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_T_Concretewall_03_EdgeDecal_D.T_T_Concretewall_03_EdgeDecal_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_Concretewall_03_EdgeDecals_N.T_Concretewall_03_EdgeDecals_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_PlasterWall_01_SRO.T_PlasterWall_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_ConcreteWall_03_EdgeDecal_A.T_ConcreteWall_03_EdgeDecal_A"
+   },
+   "vec": {
+    "BaseColorTint": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Base Color Map HSV": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Opacity Control": [
+     0.0,
+     1.0,
+     3.0414,
+     1.0
+    ]
+   },
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/BuildingKits/KWC/KWC_MangaStore_01/MI/MI_Decal_KWC_MangaStore_Stickers_A",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/BuildingKits/KWC/KWC_MangaStore_01/Texture/T_Decal_KWC_StreetStickers_01_D.T_Decal_KWC_StreetStickers_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/BuildingKits/KWC/KWC_MangaStore_01/Texture/T_Wood_Painted_01_Trim_01_N.T_Wood_Painted_01_Trim_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/BuildingKits/KWC/KWC_MangaStore_01/Texture/T_Props_KWC_Mangastore_AnimePosters_MRO.T_Props_KWC_Mangastore_AnimePosters_MRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/BuildingKits/KWC/KWC_MangaStore_01/Texture/T_Decal_KWC_StreetStickers_01_A.T_Decal_KWC_StreetStickers_01_A"
+   },
+   "vec": {
+    "BaseColorTint": [
+     0.5087,
+     0.5087,
+     0.5087,
+     1.0
+    ],
+    "Base Color Map HSV": [
+     0.0,
+     -0.3,
+     0.0,
+     0.0
+    ],
+    "Specular Control": [
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "Roughness Control": [
+     0.008,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "AO Control": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "Opacity Control": [
+     -3.0,
+     3.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sc": {
+    "NormalIntensity": 0.4000000059604645,
+    "MetalnessThreshold": 0.2933340072631836,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/AI/Props/KWC/MI/MI_Props_KWC_Advertising_04_MeshDecal",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/AI/Props/KWC/Textures/T_Props_KWC_Advertising_04_DA.T_Props_KWC_Advertising_04_DA",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/AI/Props/KWC/Textures/T_Props_KWC_Advertising_04_N.T_Props_KWC_Advertising_04_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/AI/Props/KWC/Textures/T_Props_KWC_Advertising_04_SRO.T_Props_KWC_Advertising_04_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/AI/Props/KWC/Textures/T_Props_KWC_Advertising_04_A.T_Props_KWC_Advertising_04_A"
+   },
+   "vec": {
+    "BaseColorTint": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Specular Control": [
+     0.5,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "Roughness Control": [
+     0.008,
+     0.5,
+     1.0,
+     0.0
+    ],
+    "Opacity Control": [
+     0.0,
+     1.0,
+     0.8806,
+     0.0
+    ]
+   },
+   "sc": {
+    "NormalIntensity": 1.2528009414672852,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/Decals/MeshDecals/MT_leak_01_MeshDecal_VariUV",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_RustStreaks_01_D.T_RustStreaks_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_RustStreaks_01_N.T_RustStreaks_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_RustStreaks_01_SRO.T_RustStreaks_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_RustStreaks_01_A.T_RustStreaks_01_A"
+   },
+   "vec": {
+    "BaseColorTint": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Base Color Map HSV": [
+     0.0,
+     -0.2732,
+     1.0746,
+     0.0
+    ],
+    "Opacity Control": [
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sc": {
+    "Pan Variation U": 0.5,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/Props/Common/MeshDecal/MI/MI_Props_Common_MeshDecal_Atlas01",
+   "tex": {
+    "POM Height Map": "/Game/OG2/IMMOArts/Environments/Props/Common/MeshDecal/Textures/T_Props_Common_MeshDecal_Atlas01_H.T_Props_Common_MeshDecal_Atlas01_H",
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/Props/Common/MeshDecal/Textures/T_Props_Common_MeshDecal_Atlas01_D.T_Props_Common_MeshDecal_Atlas01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/Props/Common/MeshDecal/Textures/T_Props_Common_MeshDecal_Atlas01_N.T_Props_Common_MeshDecal_Atlas01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/Props/Common/MeshDecal/Textures/T_Props_Common_MeshDecal_Atlas01_SRO.T_Props_Common_MeshDecal_Atlas01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/Props/Common/MeshDecal/Textures/T_Props_Common_MeshDecal_Atlas01_D.T_Props_Common_MeshDecal_Atlas01_D"
+   },
+   "vec": {
+    "POM Height Channel": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "POM Control": [
+     0.003,
+     16.0,
+     0.5,
+     0.0
+    ],
+    "Roughness Control": [
+     0.008,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "OpacityMapChannel": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "sc": {
+    "MetalnessThreshold": 0.20000000298023224,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/AI/Props/KWC/MI/MI_Props_KWC_Advertising_06_AI",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/AI/Props/KWC/Textures/T_Props_KWC_Advertising_06_D.T_Props_KWC_Advertising_06_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/AI/Props/KWC/Textures/T_Props_KWC_Advertising_06_N.T_Props_KWC_Advertising_06_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/AI/Props/KWC/Textures/T_Props_KWC_Advertising_06_SRO.T_Props_KWC_Advertising_06_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/AI/Props/KWC/Textures/T_Props_KWC_Advertising_06_A.T_Props_KWC_Advertising_06_A"
+   },
+   "vec": {
+    "BaseColorTint": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Specular Control": [
+     0.9551,
+     0.9303,
+     1.0,
+     0.0
+    ],
+    "Roughness Control": [
+     -0.064,
+     0.2742,
+     1.0,
+     0.0
+    ],
+    "Opacity Control": [
+     0.0,
+     1.0,
+     0.8806,
+     0.0
+    ]
+   },
+   "sc": {
+    "NormalIntensity": 1.2528009414672852,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/Decals/MeshDecals/MT_Decal_Wall_Stain_02_Large",
+   "tex": {
+    "Decal - DetailMask Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Masks/DetailMask/T_DetailMask_Plaster_01_M.T_DetailMask_Plaster_01_M",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/Decal/Wall/Textures/T_Decal_Wall_Stain_02_A.T_Decal_Wall_Stain_02_A"
+   },
+   "vec": {
+    "Decal - DetailMask - Channel": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "Decal - DetailMask - UV_Transform": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "Decal -  BlendControl (0-1)": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/BuildingKits/KWC/KWC_BlackJiao_Entrance_01/MI/MI_Decal_KWC_TeaForYou_Advertising_A",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/BuildingKits/KWC/KWC_BlackJiao_Entrance_01/Textures/T_Props_KWC_TeaForYouAdvertising_01_D.T_Props_KWC_TeaForYouAdvertising_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/BuildingKits/KWC/KWC_MangaStore_01/Texture/T_Wood_Painted_01_Trim_01_N.T_Wood_Painted_01_Trim_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/BuildingKits/KWC/KWC_MangaStore_01/Texture/T_Props_KWC_Mangastore_AnimePosters_MRO.T_Props_KWC_Mangastore_AnimePosters_MRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/BuildingKits/KWC/KWC_BlackJiao_Entrance_01/Textures/T_Props_KWC_TeaForYouAdvertising_01_A.T_Props_KWC_TeaForYouAdvertising_01_A"
+   },
+   "vec": {
+    "Specular Control": [
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "Roughness Control": [
+     0.008,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "AO Control": [
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "Opacity Control": [
+     -3.0,
+     3.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sc": {
+    "NormalIntensity": 0.4000000059604645,
+    "MetalnessThreshold": 0.2933340072631836,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Material/MI_Decal_Road_ZebraMarking_03",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_D.T_Decal_TrafficLine_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_N.T_Decal_TrafficLine_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_SRO.T_Decal_TrafficLine_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_Mask.T_Decal_TrafficLine_01_Mask"
+   },
+   "vec": {
+    "BaseColorTint": [
+     0.5295,
+     0.3483,
+     0.0,
+     1.0
+    ]
+   },
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Material/MI_Decal_Road_ZebraMarking_01",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_D.T_Decal_TrafficLine_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_N.T_Decal_TrafficLine_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_SRO.T_Decal_TrafficLine_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_Mask.T_Decal_TrafficLine_01_Mask"
+   },
+   "vec": {
+    "BaseColorTint": [
+     1.0,
+     0.6579,
+     0.0,
+     1.0
+    ]
+   },
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Material/MI_Decal_Road_ZebraMarking_02",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_D.T_Decal_TrafficLine_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_N.T_Decal_TrafficLine_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_SRO.T_Decal_TrafficLine_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_TrafficLine_01_Mask.T_Decal_TrafficLine_01_Mask"
+   },
+   "vec": {},
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Material/MI_Decal_Road_Markings_02",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_Markings_02_D.T_Decal_Road_Markings_02_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_Markings_02_N.T_Decal_Road_Markings_02_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_Markings_02_SRO.T_Decal_Road_Markings_02_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_Markings_02_Mask.T_Decal_Road_Markings_02_Mask"
+   },
+   "vec": {
+    "BaseColorTint": [
+     0.3003,
+     0.263,
+     0.535,
+     1.0
+    ],
+    "Roughness Control": [
+     0.008,
+     0.5,
+     1.0,
+     0.0
+    ],
+    "OpacityMapChannel": [
+     0.6477,
+     0.0427,
+     0.0,
+     0.0
+    ],
+    "Opacity Control": [
+     -3.0,
+     3.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Material/MI_Decal_Road_Markings_01",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_Markings_01_D.T_Decal_Road_Markings_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_Markings_01_N.T_Decal_Road_Markings_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_Markings_01_SRO.T_Decal_Road_Markings_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_Markings_01_Mask.T_Decal_Road_Markings_01_Mask"
+   },
+   "vec": {
+    "BaseColorTint": [
+     0.3003,
+     0.263,
+     0.535,
+     1.0
+    ],
+    "Roughness Control": [
+     0.008,
+     0.5,
+     1.0,
+     0.0
+    ],
+    "OpacityMapChannel": [
+     0.6477,
+     0.0427,
+     0.0,
+     0.0
+    ],
+    "Opacity Control": [
+     -3.0,
+     3.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Material/MI_Decal_Road_BUSMarkings_01",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_BUSMarkings_01_D.T_Decal_Road_BUSMarkings_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_BUSMarkings_01_N.T_Decal_Road_BUSMarkings_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_BUSMarkings_01_SRO.T_Decal_Road_BUSMarkings_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_BUSMarkings_01_Mask.T_Decal_Road_BUSMarkings_01_Mask"
+   },
+   "vec": {
+    "BaseColorTint": [
+     0.3733,
+     0.3733,
+     0.3733,
+     1.0
+    ],
+    "OpacityMapChannel": [
+     0.6477,
+     0.0427,
+     0.0,
+     0.0
+    ],
+    "Opacity Control": [
+     -3.0,
+     3.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Material/MI_Decal_Road_WheelChairMarkings_01",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_WheelChairMarkings_01_D.T_Decal_Road_WheelChairMarkings_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_WheelChairMarkings_01_N.T_Decal_Road_WheelChairMarkings_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_WheelChairMarkings_01_SRO.T_Decal_Road_WheelChairMarkings_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Environments/AI/Decal/Road/Texture/T_Decal_Road_WheelChairMarkings_01_Mask.T_Decal_Road_WheelChairMarkings_01_Mask"
+   },
+   "vec": {
+    "BaseColorTint": [
+     0.349,
+     0.349,
+     0.349,
+     1.0
+    ],
+    "OpacityMapChannel": [
+     0.6477,
+     0.0427,
+     0.0,
+     0.0
+    ],
+    "Opacity Control": [
+     -3.0,
+     3.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/Decals/MeshDecals/MT_PlasterWallDecal_01_MeshDecal_POM",
+   "tex": {
+    "POM Height Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_PlasterWallDecal_01_H.T_PlasterWallDecal_01_H",
+    "BaseColor Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_PlasterWallDecal_01_D.T_PlasterWallDecal_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_PlasterWallDecal_01_N.T_PlasterWallDecal_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_PlasterWallDecal_01_SRO.T_PlasterWallDecal_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Plaster/T_PlasterWallDecal_01_A.T_PlasterWallDecal_01_A"
+   },
+   "vec": {
+    "UV_Transform": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "POM Control": [
+     1.0,
+     8.0,
+     1.0,
+     0.0
+    ],
+    "BaseColorTint": [
+     0.4353,
+     0.4353,
+     0.4353,
+     1.0
+    ],
+    "Base Color Map HSV": [
+     0.9317,
+     0.0,
+     1.0,
+     0.0
+    ],
+    "Specular Control": [
+     0.1,
+     0.8,
+     0.5244,
+     0.0
+    ],
+    "Roughness Control": [
+     0.5897,
+     1.0,
+     0.8303,
+     0.0
+    ],
+    "AO Control": [
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "Opacity Control": [
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sc": {
+    "NormalIntensity": 1.0,
+    "MetalnessThreshold": 0.0,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/Decals/MeshDecals/MT_PasterWall_01_MeshDecal",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_PlasterWall_15_Decal_01_D.T_PlasterWall_15_Decal_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_PlasterWall_15_Decal_01_N.T_PlasterWall_15_Decal_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_PlasterWall_15_Decal_01_SRO.T_PlasterWall_15_Decal_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_PlasterWall_15_Decal_01_A.T_PlasterWall_15_Decal_01_A"
+   },
+   "vec": {
+    "BaseColorTint": [
+     0.2933,
+     0.3065,
+     0.3162,
+     1.0
+    ],
+    "Base Color Map HSV": [
+     1.5438,
+     -4.4977,
+     -0.9504,
+     0.0
+    ]
+   },
+   "sc": {
+    "NormalIntensity": 1.0,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/Decals/MeshDecals/MT_PasterWallMold_01_MeshDecal",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_PlasterWallMold_Decal_01_D.T_PlasterWallMold_Decal_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_PlasterWallMold_Decal_01_N.T_PlasterWallMold_Decal_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_PlasterWallMold_Decal_01_SRO.T_PlasterWallMold_Decal_01_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_PlasterWallMold_Decal_01_A.T_PlasterWallMold_Decal_01_A"
+   },
+   "vec": {
+    "BaseColorTint": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Base Color Map HSV": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Opacity Control": [
+     0.0,
+     1.0,
+     1.7902,
+     0.736
+    ]
+   },
+   "sc": {
+    "NormalIntensity": 1.0,
+    "ColorVaritation Amount": 0.0,
+    "Varitation Color Hue Value": 0.9758859872817993,
+    "Varitation Color Saturation Amount": 0.80308598279953,
+    "Varitation Color Value Amount": 0.8489140272140503,
+    "Varitation Roughness Amount": 0.6105139851570129,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/Decals/MeshDecals/MT_PasterPatch_01_MeshDecal",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_PlasterPatch_01_D.T_PlasterPatch_01_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_PlasterPatch_01_N.T_PlasterPatch_01_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Debug/T_Default_SRO.T_Default_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_PasterPatch_A.T_PasterPatch_A"
+   },
+   "vec": {
+    "BaseColorTint": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Base Color Map HSV": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Opacity Control": [
+     0.0,
+     1.0,
+     0.8806,
+     0.0
+    ]
+   },
+   "sc": {
+    "NormalIntensity": 1.0,
+    "ColorVaritation Amount": 0.9981709718704224,
+    "Varitation Color Hue Value": 0.9758859872817993,
+    "Varitation Color Saturation Amount": 0.80308598279953,
+    "Varitation Color Value Amount": 0.8489140272140503,
+    "Varitation Roughness Amount": 0.6105139851570129,
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/Decals/MeshDecals/MT_Decal_Wall_01_VT",
+   "tex": {
+    "BaseColor Map": "/Game/OG2/IMMOArts/Textures/V_Textures/Generic/Decal/T_Decal_Wall_01_D1.T_Decal_Wall_01_D1",
+    "Normal Map": "/Game/OG2/IMMOArts/Textures/V_Textures/Generic/Decal/T_Decal_Wall_01_N1.T_Decal_Wall_01_N1",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Textures/V_Textures/Generic/Decal/T_Decal_Wall_01_SRO1.T_Decal_Wall_01_SRO1",
+    "Opacity Map": "/Game/OG2/IMMOArts/Textures/V_Textures/Generic/Decal/T_Decal_Wall_01_Mask1.T_Decal_Wall_01_Mask1"
+   },
+   "vec": {},
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  },
+  {
+   "mi": "/Game/OG2/IMMOArts/Materials/03_MaterialTemplates/Decals/MeshDecals/MT_ConcreteDamage_04_MeshDecal",
+   "tex": {
+    "POM Height Map": "/Game/OG2/Editor/Art/Bak/Tex/Brick/T_Brick_Wall_Red_01_H.T_Brick_Wall_Red_01_H",
+    "BaseColor Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_ConcreteCrack_02_D.T_ConcreteCrack_02_D",
+    "Normal Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_ConcreteCrack_02_N.T_ConcreteCrack_02_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_ConcreteCrack_02_SRO.T_ConcreteCrack_02_SRO",
+    "Opacity Map": "/Game/OG2/IMMOArts/Textures/S_Textures/Generic/Decal/PlasterWall/T_ConcreteCrack_02_A.T_ConcreteCrack_02_A"
+   },
+   "vec": {
+    "Opacity Control": [
+     0.0,
+     1.0,
+     2.0,
+     0.0
+    ]
+   },
+   "sc": {
+    "RefractionDepthBias": 0.0
+   }
+  }
+ ],
+ "mesh": {
+  "box_extent_cm": [
+   103.0,
+   80.2,
+   10.1
+  ],
+  "slots": [
+   [
+    "_mat_defaultMat",
+    "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/MI_RubbleA.MI_RubbleA"
+   ]
+  ],
+  "nanite": true,
+  "n_referencers": 59,
+  "referencer_sample": [
+   "/Game/OG2/Gameplay/Combat/Map/L_Combat_GunFu",
+   "/Game/Developers/vluweili/StallMap_02",
+   "/Game/Developers/jaycecai/StallMap/L_StallTestMap",
+   "/Game/PW/Levels/Kowlooncity/L_Kowlooncity",
+   "/Game/OG2/IMMOArts/Maps/PropGym/L_AtriumPropGym",
+   "/Game/Developers/vluweili/StallMap_03",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/2/GL/E7E4Q89XNK6M323LUW29JR",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/7/XH/HSVE4G9ORE7KQ0DNSF3OQ8",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/3/FK/GV20GEZ71BZN0ZU1IWIIFY",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/8/EB/2YOO27IYI90TVPYDSSZ966",
+   "/Game/__ExternalActors__/Developers/vluweili/StallMap_03_WP/1/XO/XTDDX5REJ621R7XO7QV3F5",
+   "/Game/__ExternalActors__/Developers/peixianhong/StreamingStressTest/L_HK_Map_StressTest/7/0F/G3GZYE8SP71SFDEFTL4YVP",
+   "/Game/__ExternalActors__/Developers/jaycecai/StallMap/L_WP_Stalll_HK_Map/C/KY/A7JKCP592ANP51TOOVZSUK",
+   "/Game/__ExternalActors__/Developers/peixianhong/StreamingStressTest/L_HK_Map_StressTest/1/Y7/HHHSL5698MNXXNJ9NL5VBG",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/TestCaseMap/L_HK_Map_Env_Test/9/NX/3PVZMGNP1WSXMVDHGM69TV",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01/C/9R/Q0JU0L5Z7GJDLA4XZBDCFT",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_Layout/1/CI/NYZ78PVWBGWEWK8G85KVL7",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_Atrium_01_Layout/F/3U/ES8F02ZWJ1HEH6Y9E55YHW",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/0/JG/Z7WRT44EC59OCGVOIT8QYH",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/TestCaseMap/L_HK_Map_Env_Test/0/Y9/9YKQHKHAESRO69Q8CJAS8K",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/9/7S/1SJT54ZY0OJ1PL16EVQKBS",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/7/YK/J2SQEBHKKTNPZ05E49Q2UX",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Levellnstance/LI_LA_KWC_WaterWell/8/5T/UUCZDG0TNYO7IS5N67M2KW",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/TestCaseMap/L_HK_Map_Env_Test/7/5A/UAJWYQTQYJWAFDRO45NO7K",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/2/IS/TUXLLSZNTOQKCT8IRNTK8X",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Maps/Parkour/LevelInstance/LI_Parkour_Art_Main/7/6J/78MMM76KS89BECIJYBOANG",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Environments/Prefabs/Buildings/Parkour/LI_Parkour_BG_Art/2/UZ/B61EMOMIMJHAB5C0QRTT0Q",
+   "/Game/__ExternalActors__/OG2/IMMOArts/Environments/Prefabs/Buildings/Parkour/LI_Parkour_BG_Art/A/LW/3MVTTFJ4DHEBOJ3IGNTV4X",
+   "/Game/__ExternalActors__/OG2/Gameplay/Levelinstances/Level/Mission_PV/LI_LD_KwloonCity_MISSIONPV_0831/4/OD/O3TVHXOQY3JGNXISRNS4S8",
+   "/Game/__ExternalActors__/OG2/Gameplay/Levelinstances/Level/Mission_PV/LI_LD_KwloonCity_MISSIONPV_0831/B/50/0HULJOGYFK3YG3V0G3MKYE"
+  ]
+ },
+ "new_root": {
+  "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+  "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+  "two_sided": false,
+  "opacity_mask_clip_value": 0.33329999446868896,
+  "used_with_nanite": true,
+  "dithered_lod_transition": false
+ },
+ "n_children_new_master": 84,
+ "remote_success": true
+}

@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "lines": [],
+ "variants": {
+  "/Game/Developers/hongczhu/Ground2/MeshVariants/SM_GroundPebble_A_Keep5": {
+   "fallback_tris": 15312,
+   "keep": 0.05000000074505806,
+   "nanite_tris": 50757
+  }
+ },
+ "unexpected_add": [
+  "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\Developers\\hongczhu\\Ground2\\MeshVariants\\SM_GroundPebble_A_Keep5.uasset"
+ ],
+ "src": {
+  "fallback_tris": 15312,
+  "keep": 0.5,
+  "nanite_tris": 500065
+ },
+ "remote_success": true
+}

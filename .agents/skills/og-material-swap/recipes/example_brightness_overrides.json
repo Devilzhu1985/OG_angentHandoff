@@ -1,0 +1,39 @@
+{
+ "_why": "Hong 2026-11-18 方案1 follow-up: 8 still >+3EV at EV100 5 -> cat 1; 2 darker -> +1 category | round 2 (13:35): Light_05 back to cat 2 (mis-picked); Light_02/24/01 -> cat 1 I 0",
+ "MI_Prop_Signboard_Light_02": {
+  "category": 1,
+  "intensity": 0.0
+ },
+ "MI_Prop_Signboard_Light_24": {
+  "category": 1,
+  "intensity": 0.0
+ },
+ "MI_Prop_Signboard_Light_03": {
+  "category": 1,
+  "intensity": 1.0
+ },
+ "MI_Prop_Signboard_Light_01": {
+  "category": 1,
+  "intensity": 0.0
+ },
+ "MI_Prop_Signboard_Light_07": {
+  "category": 1,
+  "intensity": 1.0
+ },
+ "MI_Props_Sign_DentistSign01_Emissive1": {
+  "category": 1,
+  "intensity": 0.0
+ },
+ "MI_KowloonCity_Building_WindowsGlass_02a@M_EV_Scene_Emissive": {
+  "category": 1,
+  "intensity": 1.0
+ },
+ "MI_Props_KWC_Light_lamp_emisive_SimpleVariation1": {
+  "category": 8,
+  "intensity": 1.0
+ },
+ "MI_Props_AutoRepair_Light_001": {
+  "category": 3,
+  "intensity": 1.0
+ }
+}

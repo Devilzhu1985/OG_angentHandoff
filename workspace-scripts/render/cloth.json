@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "lines": [],
+ "chaos_caching_loaded": true,
+ "cloth_bindings": [],
+ "level_cloth_actors": [
+  {
+   "actor": "BP_Cutscene_Character_70005",
+   "cls": "BP_Cutscene_Character_C",
+   "cloth": [
+    {
+     "comp": "ChaosClothComp_Cloth1",
+     "cls": "IGChaosClothComponent"
+    }
+   ]
+  }
+ ],
+ "world": "/Game/OG2/IMMOArts/Maps/Login/L_Login.L_Login",
+ "remote_success": true
+}

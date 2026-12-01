@@ -1,0 +1,84 @@
+{
+ "variants": [
+  {
+   "src": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A",
+   "dst": "/Game/Developers/hongczhu/Ground2/POMTest/MI_GroundPebble_A_POM010",
+   "parent": "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Masked_Simple_POM.M_Masked_Simple_POM",
+   "vectors": {
+    "BaseColorTint": [
+     0.5055,
+     0.52144,
+     0.57465,
+     1.0
+    ],
+    "Base Color Map HSV": [
+     0.0,
+     -0.512,
+     0.0,
+     0.0
+    ],
+    "POM Control": [
+     0.01,
+     16.0,
+     0.5,
+     0.0
+    ],
+    "POM Height Channel": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "textures": {
+    "BaseColor Map": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/T_GroundPebbleA_D.T_GroundPebbleA_D",
+    "Normal Map": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/T_GroundPebbleA_N.T_GroundPebbleA_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/T_GroundPebbleA_MRO.T_GroundPebbleA_MRO",
+    "POM Height Map": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/T_GroundPebbleA_H.T_GroundPebbleA_H"
+   },
+   "switches": {
+    "UsePOM UV": true
+   }
+  },
+  {
+   "src": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/MI_GroundPebble_A",
+   "dst": "/Game/Developers/hongczhu/Ground2/POMTest/MI_GroundPebble_A_POM025",
+   "parent": "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Masked_Simple_POM.M_Masked_Simple_POM",
+   "vectors": {
+    "BaseColorTint": [
+     0.5055,
+     0.52144,
+     0.57465,
+     1.0
+    ],
+    "Base Color Map HSV": [
+     0.0,
+     -0.512,
+     0.0,
+     0.0
+    ],
+    "POM Control": [
+     0.025,
+     16.0,
+     0.5,
+     0.0
+    ],
+    "POM Height Channel": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "textures": {
+    "BaseColor Map": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/T_GroundPebbleA_D.T_GroundPebbleA_D",
+    "Normal Map": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/T_GroundPebbleA_N.T_GroundPebbleA_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/T_GroundPebbleA_MRO.T_GroundPebbleA_MRO",
+    "POM Height Map": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/T_GroundPebbleA_H.T_GroundPebbleA_H"
+   },
+   "switches": {
+    "UsePOM UV": true
+   }
+  }
+ ]
+}

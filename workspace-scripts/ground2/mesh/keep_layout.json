@@ -1,0 +1,77 @@
+[
+ {
+  "id": "K50",
+  "group": "A",
+  "group_desc": "SM_GroundPebble_A Nanite Keep Triangle Percent (material MI_Common_concrete_07_a, as in Atrium)",
+  "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/SM_GroundPebble_A.SM_GroundPebble_A",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+  ],
+  "count": 1,
+  "emissive": [
+   "Keep 50% (#3 restored, CL 270858): 500,065 Nanite tris"
+  ],
+  "note": ""
+ },
+ {
+  "id": "K25",
+  "group": "A",
+  "group_desc": "SM_GroundPebble_A Nanite Keep Triangle Percent (material MI_Common_concrete_07_a, as in Atrium)",
+  "mesh": "/Game/Developers/hongczhu/Ground2/MeshVariants/SM_GroundPebble_A_Keep25.SM_GroundPebble_A_Keep25",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+  ],
+  "count": 1,
+  "emissive": [
+   "Keep 25%: 249,988 Nanite tris"
+  ],
+  "note": ""
+ },
+ {
+  "id": "K15",
+  "group": "A",
+  "group_desc": "SM_GroundPebble_A Nanite Keep Triangle Percent (material MI_Common_concrete_07_a, as in Atrium)",
+  "mesh": "/Game/Developers/hongczhu/Ground2/MeshVariants/SM_GroundPebble_A_Keep15.SM_GroundPebble_A_Keep15",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+  ],
+  "count": 1,
+  "emissive": [
+   "Keep 15%: 150,871 Nanite tris"
+  ],
+  "note": ""
+ },
+ {
+  "id": "K05",
+  "group": "A",
+  "group_desc": "SM_GroundPebble_A Nanite Keep Triangle Percent (material MI_Common_concrete_07_a, as in Atrium)",
+  "mesh": "/Game/Developers/hongczhu/Ground2/MeshVariants/SM_GroundPebble_A_Keep5.SM_GroundPebble_A_Keep5",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+  ],
+  "count": 1,
+  "emissive": [
+   "Keep 5%: 50,757 Nanite tris"
+  ],
+  "note": ""
+ },
+ {
+  "id": "K005",
+  "group": "A",
+  "group_desc": "SM_GroundPebble_A Nanite Keep Triangle Percent (material MI_Common_concrete_07_a, as in Atrium)",
+  "mesh": "/Game/Developers/hongczhu/_wb_probe_tmp/rev4/SM_GroundPebble_A.SM_GroundPebble_A",
+  "comp_class": "StaticMeshComponent",
+  "mats": [
+   "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+  ],
+  "count": 1,
+  "emissive": [
+   "Keep 0.5% (#4, CL 253238, for reference): ~5k tris"
+  ],
+  "note": ""
+ }
+]

@@ -1,0 +1,106 @@
+{
+ "ok": true,
+ "lines": [],
+ "bindings": {
+  "BP_Cutscene_Character_70005": [
+   {
+    "track": "MovieSceneSpawnTrack",
+    "name": "Spawned",
+    "sections": [
+     {
+      "cls": "MovieSceneSpawnSection",
+      "range": [
+       0,
+       3750
+      ],
+      "active": true,
+      "pre_roll_frames": "<Struct 'FrameNumber' (0x00000115127C9140) {value: 0}>",
+      "post_roll_frames": "<Struct 'FrameNumber' (0x00000115127C9144) {value: 0}>",
+      "channels": [
+       [
+        "MovieSceneScriptingBoolChannel_2",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "track": "MovieScene3DTransformTrack",
+    "name": "Transform",
+    "sections": [
+     {
+      "cls": "MovieScene3DTransformSection",
+      "range": [
+       0,
+       3750
+      ],
+      "active": true,
+      "pre_roll_frames": "<Struct 'FrameNumber' (0x00000111CA52E1C0) {value: 0}>",
+      "post_roll_frames": "<Struct 'FrameNumber' (0x00000111CA52E1C4) {value: 0}>",
+      "channels": [
+       [
+        "Location.X_0",
+        5
+       ],
+       [
+        "Location.Y_0",
+        9
+       ],
+       [
+        "Location.Z_0",
+        5
+       ],
+       [
+        "Rotation.X_0",
+        2
+       ],
+       [
+        "Rotation.Y_0",
+        2
+       ],
+       [
+        "Rotation.Z_0",
+        2
+       ],
+       [
+        "Scale.X_0",
+        2
+       ],
+       [
+        "Scale.Y_0",
+        2
+       ],
+       [
+        "Scale.Z_0",
+        2
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "track": "MovieScene3DAttachTrack",
+    "name": "Attach",
+    "sections": [
+     {
+      "cls": "MovieScene3DAttachSection",
+      "range": [
+       null,
+       null
+      ],
+      "active": true,
+      "constraint_binding_id": "<Struct 'MovieSceneObjectBindingID' (0x0000011513186820) {}>",
+      "attach_socket_name": "None",
+      "attach_component_name": "None",
+      "pre_roll_frames": "<Struct 'FrameNumber' (0x00000115131867C0) {value: 0}>",
+      "post_roll_frames": "<Struct 'FrameNumber' (0x00000115131867C4) {value: 0}>",
+      "channels": []
+     }
+    ]
+   }
+  ]
+ },
+ "package_read_only": null,
+ "remote_success": true
+}

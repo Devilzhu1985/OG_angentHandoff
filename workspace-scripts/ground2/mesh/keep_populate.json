@@ -1,0 +1,175 @@
+{
+ "ok": true,
+ "lines": [
+  "removed 9 previous review actors",
+  "spawned 5 review objects",
+  "saved level: True"
+ ],
+ "assets": [],
+ "unexpected_add": [],
+ "n_places": 5,
+ "world": "/Game/Developers/hongczhu/Ground2/L_PebbleMesh_Review.L_PebbleMesh_Review",
+ "manifest": [
+  {
+   "id": "K50",
+   "group": "A",
+   "actor": "K50_SM_GroundPebble_A",
+   "actor_conv": null,
+   "mesh": "/Game/PW/Art/Env/ThirdParty/Ground/GroundPebbleA/SM_GroundPebble_A.SM_GroundPebble_A",
+   "mats": [
+    "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+   ],
+   "mats_conv": null,
+   "emissive": [
+    "Keep 50% (#3 restored, CL 270858): 500,065 Nanite tris"
+   ],
+   "cell": 250.0,
+   "center": [
+    -125.0,
+    125.0
+   ],
+   "origin": [
+    0.865264892578125,
+    7.493555068969727,
+    1.6974961534142494
+   ],
+   "extent": [
+    69.0,
+    67.5695629119873,
+    1.8702602609992027
+   ],
+   "radius": 86.35034969524655,
+   "kind": "mesh",
+   "conv_info": null
+  },
+  {
+   "id": "K25",
+   "group": "A",
+   "actor": "K25_SM_GroundPebble_A_Keep25",
+   "actor_conv": null,
+   "mesh": "/Game/Developers/hongczhu/Ground2/MeshVariants/SM_GroundPebble_A_Keep25.SM_GroundPebble_A_Keep25",
+   "mats": [
+    "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+   ],
+   "mats_conv": null,
+   "emissive": [
+    "Keep 25%: 249,988 Nanite tris"
+   ],
+   "cell": 250.0,
+   "center": [
+    -125.0,
+    375.0
+   ],
+   "origin": [
+    0.865264892578125,
+    7.493555068969727,
+    1.6974961534142494
+   ],
+   "extent": [
+    69.0,
+    67.5695629119873,
+    1.8702602609992027
+   ],
+   "radius": 86.35034969524655,
+   "kind": "mesh",
+   "conv_info": null
+  },
+  {
+   "id": "K15",
+   "group": "A",
+   "actor": "K15_SM_GroundPebble_A_Keep15",
+   "actor_conv": null,
+   "mesh": "/Game/Developers/hongczhu/Ground2/MeshVariants/SM_GroundPebble_A_Keep15.SM_GroundPebble_A_Keep15",
+   "mats": [
+    "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+   ],
+   "mats_conv": null,
+   "emissive": [
+    "Keep 15%: 150,871 Nanite tris"
+   ],
+   "cell": 250.0,
+   "center": [
+    -125.0,
+    625.0
+   ],
+   "origin": [
+    0.865264892578125,
+    7.493555068969727,
+    1.6974961534142494
+   ],
+   "extent": [
+    69.0,
+    67.5695629119873,
+    1.8702602609992027
+   ],
+   "radius": 86.35034969524655,
+   "kind": "mesh",
+   "conv_info": null
+  },
+  {
+   "id": "K05",
+   "group": "A",
+   "actor": "K05_SM_GroundPebble_A_Keep5",
+   "actor_conv": null,
+   "mesh": "/Game/Developers/hongczhu/Ground2/MeshVariants/SM_GroundPebble_A_Keep5.SM_GroundPebble_A_Keep5",
+   "mats": [
+    "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+   ],
+   "mats_conv": null,
+   "emissive": [
+    "Keep 5%: 50,757 Nanite tris"
+   ],
+   "cell": 250.0,
+   "center": [
+    -125.0,
+    875.0
+   ],
+   "origin": [
+    0.865264892578125,
+    7.493555068969727,
+    1.6974961534142494
+   ],
+   "extent": [
+    69.0,
+    67.5695629119873,
+    1.8702602609992027
+   ],
+   "radius": 86.35034969524655,
+   "kind": "mesh",
+   "conv_info": null
+  },
+  {
+   "id": "K005",
+   "group": "A",
+   "actor": "K005_SM_GroundPebble_A",
+   "actor_conv": null,
+   "mesh": "/Game/Developers/hongczhu/_wb_probe_tmp/rev4/SM_GroundPebble_A.SM_GroundPebble_A",
+   "mats": [
+    "/Game/OG2/IMMOArts/Environments/Building/Landmarks/LanQiStreet/Material/MI_Common_concrete_07_a.MI_Common_concrete_07_a"
+   ],
+   "mats_conv": null,
+   "emissive": [
+    "Keep 0.5% (#4, CL 253238, for reference): ~5k tris"
+   ],
+   "cell": 250.0,
+   "center": [
+    -125.0,
+    1125.0
+   ],
+   "origin": [
+    0.865264892578125,
+    7.493555068969727,
+    1.6974961534142494
+   ],
+   "extent": [
+    69.0,
+    67.5695629119873,
+    1.8702602609992027
+   ],
+   "radius": 86.35034969524655,
+   "kind": "mesh",
+   "conv_info": null
+  }
+ ],
+ "remote_success": true
+}

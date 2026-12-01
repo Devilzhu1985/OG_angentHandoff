@@ -94,9 +94,11 @@ if (-not $linkedAgents) {
     }
     if (-not $linkedAgents) {
         New-Item -ItemType Directory -Path $TargetAgents -Force | Out-Null
+        New-Item -ItemType Directory -Path (Join-Path $TargetAgents "scripts") -Force | Out-Null
+        New-Item -ItemType Directory -Path (Join-Path $TargetAgents "skills") -Force | Out-Null
         Copy-Item -Path (Join-Path $SourceAgents "hooks.json") -Destination (Join-Path $TargetAgents "hooks.json") -Force
-        Copy-Item -Path (Join-Path $SourceAgents "scripts") -Destination $TargetAgents -Recurse -Force
-        Copy-Item -Path (Join-Path $SourceAgents "skills") -Destination $TargetAgents -Recurse -Force
+        Copy-Item -Path (Join-Path $SourceAgents "scripts\*") -Destination (Join-Path $TargetAgents "scripts") -Recurse -Force
+        Copy-Item -Path (Join-Path $SourceAgents "skills\*") -Destination (Join-Path $TargetAgents "skills") -Recurse -Force
         Write-Host "Synced $SourceAgents -> $TargetAgents (copy mode)"
     }
 }

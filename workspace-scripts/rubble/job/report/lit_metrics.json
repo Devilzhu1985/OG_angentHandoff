@@ -1,0 +1,42 @@
+[
+ {
+  "id": "R01",
+  "mi": "MI_RubbleA",
+  "old": "M_EV_Scene_Basic_Cutout",
+  "ev": -0.0,
+  "evmax": 0.001,
+  "de": 0.65,
+  "cover": 24.9,
+  "st": "OK"
+ },
+ {
+  "id": "R02",
+  "mi": "MI_RubbleA_Dark",
+  "old": "M_Env_Building",
+  "ev": -0.006,
+  "evmax": 0.013,
+  "de": 1.74,
+  "cover": 24.9,
+  "st": "OK"
+ },
+ {
+  "id": "R03",
+  "mi": "MI_RubbleA_DarknWet",
+  "old": "M_Env_Building",
+  "ev": 0.023,
+  "evmax": 0.033,
+  "de": 1.88,
+  "cover": 24.9,
+  "st": "OK"
+ },
+ {
+  "id": "R04",
+  "mi": "MI_RubbleA_DarknWet1",
+  "old": "M_Env_Building",
+  "ev": 0.008,
+  "evmax": 0.013,
+  "de": 1.46,
+  "cover": 24.9,
+  "st": "OK"
+ }
+]

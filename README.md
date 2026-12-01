@@ -1,8 +1,8 @@
-# Portable UE5 + Perforce + Blender AI Handoff Kit
+# Portable UE5 + Perforce + Blender AI Handoff Kit (OG2 / IMMO)
 
-Private Git repository (`hongczhu@tencent.com`) for carrying Antigravity workspace guardrails, skills, and task handoff notes across multiple machines.
+Private Git repository (`hongczhu@tencent.com`) carrying Antigravity workspace guardrails, 11 OG/handoff skills, 114 pre-written workflow scripts, and task handoff notes across multiple machines.
 
-> **Repository Boundary**: This repo contains **only** portable AI rules, safety hooks, bootstrap scripts, and handoff notes (`handoff/`). Do not commit game source code, `.uasset`/`.umap` binaries, credentials, or machine-local state here. Actual project WIP migrates across machines via **Perforce Shelving** (`p4 shelve` / `p4 unshelve`).
+> **Repository Boundary**: Contains portable AI rules, safety hooks, skills, workflow scripts (`workspace-scripts/`), and handoff docs (`handoff/`). Excludes `.uasset`/`.umap` binaries, `_libs/` compiled binaries (`cv2.pyd` / OpenCV DLLs), credentials, and machine-local state (`.agents/state/`). Actual UE5 project WIP migrates across machines via **Perforce Shelving** (`p4 shelve` / `p4 unshelve`).
 
 ## First-Time Setup on a New Computer
 
@@ -11,10 +11,11 @@ Private Git repository (`hongczhu@tencent.com`) for carrying Antigravity workspa
    cd D:\OG2
    git clone <your-repo-url> _agent_handoff
    ```
-2. Run the bootstrap script (links/syncs `GEMINI.md` & `.agents/` and auto-detects local Perforce/UE5/Blender paths into gitignored `.agents/state/machine.local.json`):
+2. Run the bootstrap script (links/syncs `GEMINI.md` & `.agents/` and auto-detects local Perforce/UE5/Blender/Python/ffmpeg paths into gitignored `.agents/state/machine.local.json`):
    ```powershell
    .\_agent_handoff\setup_box.ps1
    ```
+3. *(Optional for `og-mesh-decal`)*: Install `opencv-python-headless` into your Python venv if `_libs/` was not copied separately.
 
 ## Daily Multi-Box Flow
 

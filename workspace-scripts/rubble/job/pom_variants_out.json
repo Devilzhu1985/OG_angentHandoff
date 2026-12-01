@@ -1,0 +1,104 @@
+{
+ "ok": true,
+ "lines": [],
+ "assets": [
+  "/Game/Developers/hongczhu/RubbleA/POMTest/MI_RubbleA_POM04",
+  "/Game/Developers/hongczhu/RubbleA/POMTest/MI_RubbleA_POM08"
+ ],
+ "unexpected_add": [
+  "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\Developers\\hongczhu\\RubbleA\\POMTest\\MI_RubbleA_POM04.uasset",
+  "D:\\OG2\\MMO\\UE5\\IMMO_Client\\Content\\Developers\\hongczhu\\RubbleA\\POMTest\\MI_RubbleA_POM08.uasset"
+ ],
+ "errors": [],
+ "readback": {
+  "/Game/Developers/hongczhu/RubbleA/POMTest/MI_RubbleA_POM04": {
+   "parent": "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Masked_Simple_POM.M_Masked_Simple_POM",
+   "switches": {
+    "UsePOM UV": true
+   },
+   "vec": {
+    "BaseColorTint": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Roughness Control": [
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "Specular Control": [
+     0.5,
+     0.5,
+     1.0,
+     0.0
+    ],
+    "POM Control": [
+     0.04,
+     16.0,
+     0.5,
+     0.0
+    ],
+    "POM Height Channel": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "tex": {
+    "BaseColor Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_D.T_RubbleA_D",
+    "Normal Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_N.T_RubbleA_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_MRO.T_RubbleA_MRO",
+    "POM Height Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_H.T_RubbleA_H"
+   }
+  },
+  "/Game/Developers/hongczhu/RubbleA/POMTest/MI_RubbleA_POM08": {
+   "parent": "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Masked_Simple_POM.M_Masked_Simple_POM",
+   "switches": {
+    "UsePOM UV": true
+   },
+   "vec": {
+    "BaseColorTint": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Roughness Control": [
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "Specular Control": [
+     0.5,
+     0.5,
+     1.0,
+     0.0
+    ],
+    "POM Control": [
+     0.08,
+     16.0,
+     0.5,
+     0.0
+    ],
+    "POM Height Channel": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "tex": {
+    "BaseColor Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_D.T_RubbleA_D",
+    "Normal Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_N.T_RubbleA_N",
+    "Surface map(R: Spec & Metalness ;G: Roughness ; B: AO)": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_MRO.T_RubbleA_MRO",
+    "POM Height Map": "/Game/PW/Art/Env/ThirdParty/Ground/RubbleA/T_RubbleA_H.T_RubbleA_H"
+   }
+  }
+ },
+ "remote_success": true
+}

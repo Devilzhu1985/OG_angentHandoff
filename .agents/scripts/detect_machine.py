@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
-"""Auto-detect local machine environment (Perforce, UE5, Blender) and write
-gitignored `.agents/state/machine.local.json`.
-
-Never commits internal server URLs, workstation names, or local paths to Git.
+"""Auto-detect local machine environment (Perforce, UE5, Blender, Python, ffmpeg)
+and write gitignored `.agents/state/machine.local.json`.
 """
 
 import glob
@@ -16,9 +14,7 @@ from pathlib import Path
 
 
 def find_workspace_root() -> Path:
-    # Prefer the parent of `.agents` when run via symlink/junction, or parent of `_agent_handoff`
     script_dir = Path(__file__).resolve().parent
-    # script_dir = <repo>/.agents/scripts -> repo = script_dir.parent.parent
     repo_root = script_dir.parent.parent
     if repo_root.name.lower() == "_agent_handoff":
         return repo_root.parent
@@ -76,18 +72,50 @@ def detect_blender() -> list[dict]:
             pass
         found.append({"path": os.path.normpath(exe), "version": version})
 
-    # Sort newest version first (descending by path/version string)
     found.sort(key=lambda item: item["version"] or item["path"], reverse=True)
     return found
+
+
+def detect_toolbuild_python() -> str:
+    home = Path.home()
+    candidates = [
+        home / ".workbuddy" / "binaries" / "python" / "envs" / "toolbuild" / "Scripts" / "python.exe",
+    ]
+    for c in candidates:
+        try:
+            if c.is_file():
+                return str(c)
+        except OSError:
+            continue
+    return shutil.which("python") or ""
+
+
+def detect_ffmpeg() -> str:
+    which = shutil.which("ffmpeg")
+    if which:
+        return which
+    home = Path.home()
+    patterns = [
+        str(home / ".workbuddy" / "binaries" / "ffmpeg" / "*" / "bin" / "ffmpeg.exe"),
+        r"C:\Program Files\ShareX\ffmpeg.exe",
+    ]
+    for pat in patterns:
+        try:
+            matches = glob.glob(pat)
+            if matches:
+                return os.path.normpath(matches[0])
+        except OSError:
+            continue
+    return ""
 
 
 def main() -> None:
     ws_root = find_workspace_root()
 
-    # Locate UE5 project under workspace root
     uproject = None
     p4_root = None
     sc_ini = None
+    ue_cmd = None
 
     for candidate_rel in [
         Path("MMO/UE5/IMMO_Client/IMMO_Client.uproject"),
@@ -101,12 +129,15 @@ def main() -> None:
 
     if uproject is not None:
         client_dir = uproject.parent
+        ue_root = client_dir.parent
         sc_ini = client_dir / "Saved" / "Config" / "WindowsEditor" / "SourceControlSettings.ini"
-        # Perforce root is typically <ws_root>/MMO when structured as <ws>/MMO/UE5/IMMO_Client
-        if client_dir.parent.name.upper() == "UE5" and client_dir.parent.parent.name.upper() == "MMO":
-            p4_root = client_dir.parent.parent
+        cmd_exe = ue_root / "Engine" / "Binaries" / "Win64" / "UnrealEditor-Cmd.exe"
+        if cmd_exe.is_file():
+            ue_cmd = cmd_exe
+        if ue_root.name.upper() == "UE5" and ue_root.parent.name.upper() == "MMO":
+            p4_root = ue_root.parent
         else:
-            p4_root = client_dir.parent
+            p4_root = ue_root
 
     p4_info = parse_source_control_ini(sc_ini) if sc_ini else {}
     if p4_root:
@@ -118,7 +149,13 @@ def main() -> None:
         "hostname": platform.node(),
         "workspaceRoot": str(ws_root),
         "uproject": str(uproject) if uproject else "",
+        "unrealEditorCmd": str(ue_cmd) if ue_cmd else "",
         "p4": p4_info,
+        "python": {
+            "toolbuild": detect_toolbuild_python(),
+            "system": shutil.which("python") or "",
+        },
+        "ffmpeg": detect_ffmpeg(),
         "blender": {
             "default": blenders[0]["path"] if blenders else "",
             "installed": blenders,

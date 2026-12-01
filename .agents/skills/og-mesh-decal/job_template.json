@@ -1,0 +1,39 @@
+{
+  "_doc": "og-mesh-decal job. Copy to <work>/job.json (md.py <work> init) and edit. Keys starting with _ are comments.",
+
+  "source_folder": "/Game/PW/Art/Env/Decal",
+  "_source_folder": "folder with the deferred-decal MIs to convert (CNR decal masters, M_Decal_CNR cards, M_EV_Scene_Decal)",
+
+  "root": "/Game/OG2/IMMOArts/Environments/Props/Common/MeshDecal",
+  "_root": "where Mesh/, Textures/, MI/ are written. Use the sandbox (/Game/Developers/hongczhu/...) for a pilot.",
+  "mesh_prefix": "SM_Props_Common_MeshDecal_",
+  "tex_name": "T_Props_Common_MeshDecal_Atlas01_%s",
+  "mi_name": "MI_Props_Common_MeshDecal_Atlas01",
+  "rename": {},
+  "_rename": "{\"MI_x\": \"SM_custom_name\"} when two decals collapse to the same short name",
+
+  "include": ["hard", "borderline"],
+  "drop": ["MI_Decal_StoreDecal_01_I"],
+  "add": [],
+  "_selection": "verdicts from classify (+ overrides.json); drop/add by original MI name",
+
+  "tri_budget": 96,
+  "tri_budget_big": 400,
+  "card_long_cm": 100,
+  "pom_depth_cm": 4.0,
+  "pom_steps": 56,
+  "pom_ref": 0.5,
+  "master": "/Game/OG2/IMMOArts/Materials/02_MasterMaterials/M_Masked_Simple_POM",
+
+  "sandbox": "/Game/Developers/hongczhu/MeshDecal_Pilot",
+  "_sandbox": "YOUR developer folder: /Game/Developers/<you>/<folder>. Pilot assets, the gym level and every map switch are limited to /Game/Developers/<you>/.",
+  "gym_level": "L_MeshDecal_Gym",
+
+  "uproject": "D:/OG2/MMO/UE5/IMMO_Client/IMMO_Client.uproject",
+  "content_dir": "D:/OG2/MMO/UE5/IMMO_Client/Content",
+  "_machine": "uproject / content_dir / blender / p4 are per machine - change them to yours (p4 set, or the editor's Saved/Config/WindowsEditor/SourceControlSettings.ini)",
+  "blender": "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe",
+  "p4": {"exe": "C:/Program Files/Perforce/p4.exe", "port": "og2-usproxy.ces.qq.com:8666",
+         "user": "hongczhu", "client": "hongczhu_HONGCZHU-PC2_OG2IMMO"},
+  "cl_description": ""
+}
