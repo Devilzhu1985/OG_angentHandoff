@@ -112,4 +112,7 @@ if (-not $linkedAgents) {
     python (Join-Path $RepoRoot ".agents\scripts\detect_machine.py") | Out-Null
 }
 
+# 5. Ensure MovieRenderPipeline is locally enabled in IMMO_Client.uproject (survives P4 syncs)
+python (Join-Path $TargetAgents "scripts\enable_mrq.py")
+
 Write-Host "`nBootstrap complete! Antigravity will now automatically load GEMINI.md, hooks, and park/resume skills."
