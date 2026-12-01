@@ -1,0 +1,47 @@
+# Local machine state & secrets (NEVER commit)
+.agents/state/
+*.local.json
+.env
+.env.*
+
+# Never commit company source code, configs, or binary/game assets
+*.uasset
+*.umap
+*.uproject
+*.uplugin
+*.cpp
+*.c
+*.h
+*.hpp
+*.cs
+*.ts
+*.tsx
+*.js
+*.ini
+*.fbx
+*.obj
+*.glb
+*.gltf
+*.blend
+*.blend1
+*.png
+*.jpg
+*.jpeg
+*.tga
+*.exr
+*.psd
+*.wav
+*.mp4
+*.dll
+*.exe
+*.pdb
+*.lib
+*.log
+
+# OS / Python / Editor junk
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
