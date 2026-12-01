@@ -106,6 +106,17 @@ as `_0000` in almost every session: non-fatal ensure, engine noise — ignore.
   properties. Earlier in the same session duplicate_actor on the *spawned instance* worked but the copy came out invisible
   (runtime appearance components of the LQTMass character were duplicated, not rebuilt).
 
+### C9 — 2026-12-01 14:12 — Second MRQ PIE render launched from loaded garage map without boot -ExecCmds
+- Symptom: `Assertion failed: State != D3D12_RESOURCE_STATE_COMMON` (`D3D12LegacyBarriers.cpp:339`,
+  `FD3D12LegacyBarriersForContext::HandleResourceDiscardTransitions`) ~1 min after launching `MoviePipelinePIEExecutor_1`
+  for `Garage_D_120_Full_S4` (0 PNGs written). Same assert recurred at 14:37 when `L_HK_Map` opened without `-ExecCmds`.
+- Cause: Unlike the clean v2 run at 12:28 (first PIE session from empty `L_Login`), the 14:11 S4 launch ran inside an
+  already-used Editor session with `Combet_Fight_CarRepairShops_LDtest_01_a` and Sequencer open, and without boot-time
+  `-ExecCmds="d3d12.AllowDiscardResources 0,d3d12.BatchResourceBarriers 0,d3d12.DisableDiscardOfDepthResources 1"`.
+  Live console commands applied right before PIE were too late for already-in-flight D3D12 resources.
+- Guard: `launch_120_render.py` now refuses any non-`L_Login` world by default (`allow_non_login=False`), and
+  `Launch_Editor_SafeMRQ.bat` boots Editor straight into `L_Login` with the 3 D3D12 `-ExecCmds` flags active from frame 0.
+
 ## General guards (from the above + earlier sessions)
 - Don't modify (reparent, clear params, change static switches, delete) materials or textures that are
   loaded in the current world or open in an asset editor. Open an empty level first.

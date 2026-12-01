@@ -1,16 +1,18 @@
-"""[runs INSIDE Unreal] Safely launch the Garage 120fps MRG PIE render in the open Editor.
+"""[runs INSIDE Unreal] Safely update & launch the Garage 120fps MRG PIE render in the open Editor.
 
 Safety guards built in:
 1. REFUSES to run if current editor world is L_HK_Map (must be on a light map like L_Login).
 2. REFUSES if a render is already in progress.
 3. Applies the 3 D3D12 mitigation cvars live before starting PIE.
-4. Optionally redirects the sandbox graph's output_directory to a fresh folder (e.g. v2)
-   so previous renders are preserved. Never modifies any P4-tracked asset.
+4. Optionally updates output_directory, spatial_sample_count, and anti_aliasing_method on the
+   sandbox graph ONLY (never modifies any P4-tracked asset; disables bSCCAutoAddNewFiles while saving).
 
 params:
-  queue_asset: str = "/Game/Developers/hongczhu/Cinematic_Temp/Garage_D_120_Full_RenderQueue_MRG"
-  output_dir:  str = "D:/OG2/_renders/Garage_D_120_Full_v2"
-  dry_run:     bool = True
+  queue_asset:     str  = "/Game/Developers/hongczhu/Cinematic_Temp/Garage_D_120_Full_RenderQueue_MRG"
+  output_dir:      str  = "D:/OG2/_renders/Garage_D_120_Full_S4"
+  spatial_samples: int  = None   (e.g. 4)
+  aa_method:       str  = None   ("TSR" or "None")
+  dry_run:         bool = True
 """
 import json
 import os
@@ -25,10 +27,24 @@ D3D12_CVARS = [
 ]
 
 
+def _resolve_aa(name):
+    if not name:
+        return None
+    u = str(name).strip().upper()
+    if u in ("TSR", "AAM_TSR"):
+        return unreal.AntiAliasingMethod.AAM_TSR
+    if u in ("NONE", "AAM_NONE"):
+        return unreal.AntiAliasingMethod.AAM_NONE
+    raise ValueError(f"Unsupported aa_method: {name}")
+
+
 def run(
     result_file=None,
     queue_asset="/Game/Developers/hongczhu/Cinematic_Temp/Garage_D_120_Full_RenderQueue_MRG",
-    output_dir="D:/OG2/_renders/Garage_D_120_Full_v2",
+    output_dir="D:/OG2/_renders/Garage_D_120_Full_S4",
+    spatial_samples=None,
+    aa_method=None,
+    allow_non_login=False,
     dry_run=True,
     **_,
 ):
@@ -41,9 +57,11 @@ def run(
         world_path = world.get_path_name() if world else ""
         out["current_world"] = world_path
 
-        # Hard guard: never kick off MRQ PIE from the massive World Partition main map
-        if "L_HK_Map" in world_path:
-            log("REFUSED: Editor is currently on L_HK_Map. Please manually open L_Login (or a light map) first.")
+        if "L_HK_Map" in world_path or (not allow_non_login and "L_Login" not in world_path):
+            log(
+                f"REFUSED: Editor is on {world_path}. Launch fresh Editor into L_Login via "
+                "Launch_Editor_SafeMRQ.bat (with boot -ExecCmds D3D12 mitigations) to avoid C9 barrier crash."
+            )
             if result_file:
                 json.dump(out, open(result_file, "w", encoding="utf-8"), default=str, indent=2)
             return out
@@ -78,7 +96,7 @@ def run(
         out["output_dir"] = output_dir
 
         if dry_run:
-            log("DRY RUN OK: ready to apply D3D12 cvars, set output_dir, and launch PIE executor.")
+            log("DRY RUN OK: ready to apply D3D12 cvars, update sandbox graph, and launch PIE executor.")
             out["ok"] = True
             if result_file:
                 json.dump(out, open(result_file, "w", encoding="utf-8"), default=str, indent=2)
@@ -89,21 +107,47 @@ def run(
             unreal.SystemLibrary.execute_console_command(world, f"{cname} {cval}")
             log(f"Applied live cvar: {cname} {cval}")
 
-        # 2. Update output directory on sandbox graph only (never touch non-sandbox assets)
-        if output_dir:
-            os.makedirs(output_dir, exist_ok=True)
+        # 2. Update sandbox graph (output_directory, spatial_sample_count, anti_aliasing_method)
+        need_save = bool(output_dir or spatial_samples is not None or aa_method)
+        if need_save:
             if not graph_path.startswith(SANDBOX):
                 raise RuntimeError(f"Refusing to modify graph outside sandbox: {graph_path}")
+            if output_dir:
+                os.makedirs(output_dir, exist_ok=True)
             cdo = unreal.find_object(None, _CDO)
             prev_auto = bool(cdo.get_editor_property("bSCCAutoAddNewFiles")) if cdo else False
             if cdo:
                 cdo.set_editor_property("bSCCAutoAddNewFiles", False)
             try:
-                for n in graph.get_nodes_for_branch(unreal.MovieGraphGlobalOutputSettingNode, "Globals"):
-                    n.set_editor_property("override_output_directory", True)
-                    n.set_editor_property("output_directory", unreal.DirectoryPath(output_dir))
+                if output_dir:
+                    for n in graph.get_nodes_for_branch(unreal.MovieGraphGlobalOutputSettingNode, "Globals"):
+                        n.set_editor_property("override_output_directory", True)
+                        n.set_editor_property("output_directory", unreal.DirectoryPath(output_dir))
+                    log(f"Updated sandbox graph output_directory -> {output_dir}")
+
+                aa_enum = _resolve_aa(aa_method)
+                deferred_audit = []
+                for b in graph.get_branch_names():
+                    for n in graph.get_nodes_for_branch(unreal.MovieGraphDeferredRenderPassNode, str(b)):
+                        if spatial_samples is not None:
+                            n.set_editor_property("override_spatial_sample_count", True)
+                            n.set_editor_property("spatial_sample_count", int(spatial_samples))
+                        if aa_enum is not None:
+                            n.set_editor_property("override_anti_aliasing_method", True)
+                            n.set_editor_property("anti_aliasing_method", aa_enum)
+                        deferred_audit.append({
+                            "branch": str(b),
+                            "spatial": int(n.get_editor_property("spatial_sample_count")),
+                            "aa": str(n.get_editor_property("anti_aliasing_method")),
+                        })
+                out["deferred_passes"] = deferred_audit
+                # Confirm temporal remains 1 (Chaos Cloth safe)
+                out["temporal"] = [
+                    int(n.get_editor_property("temporal_sample_count"))
+                    for n in graph.get_nodes_for_branch(unreal.MovieGraphSamplingMethodNode, "Globals")
+                ]
                 eal.save_loaded_asset(graph, False)
-                log(f"Updated sandbox graph output_directory -> {output_dir}")
+                log(f"Saved sandbox graph: deferred={deferred_audit}, temporal={out['temporal']}")
             finally:
                 if cdo:
                     cdo.set_editor_property("bSCCAutoAddNewFiles", prev_auto)
