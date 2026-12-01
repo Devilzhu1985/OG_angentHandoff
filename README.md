@@ -1,6 +1,6 @@
 # Portable UE5 + Perforce + Blender AI Handoff Kit (OG2 / IMMO)
 
-Private Git repository (`hongczhu@tencent.com`) carrying Antigravity workspace guardrails, 11 OG/handoff skills, 114 pre-written workflow scripts, and task handoff notes across multiple machines.
+Private GitHub repository (`devilzhu1985@gmail.com`) carrying Antigravity workspace guardrails, 11 OG/handoff skills, pre-written workflow scripts, and task handoff notes across multiple machines.
 
 > **Repository Boundary**: Contains portable AI rules, safety hooks, skills, workflow scripts (`workspace-scripts/`), and handoff docs (`handoff/`). Excludes `.uasset`/`.umap` binaries, `_libs/` compiled binaries (`cv2.pyd` / OpenCV DLLs), credentials, and machine-local state (`.agents/state/`). Actual UE5 project WIP migrates across machines via **Perforce Shelving** (`p4 shelve` / `p4 unshelve`).
 

@@ -33,15 +33,17 @@ if ($GitUserEmail) {
     git -C $RepoRoot config --local user.email $GitUserEmail
 }
 
-$effectiveEmail = git -C $RepoRoot config --get user.email 2>$null
-$effectiveName = git -C $RepoRoot config --get user.name 2>$null
-if (-not $effectiveEmail) {
-    Write-Warning "No git user.email is configured. Set it before committing:"
-    Write-Warning "  git -C `"$RepoRoot`" config --local user.name `"hongczhu`""
-    Write-Warning "  git -C `"$RepoRoot`" config --local user.email `"hongczhu@tencent.com`""
-} else {
-    Write-Host "Git author: $effectiveName <$effectiveEmail>"
+$localEmail = git -C $RepoRoot config --local --get user.email 2>$null
+$localName = git -C $RepoRoot config --local --get user.name 2>$null
+if (-not $localEmail) {
+    git -C $RepoRoot config --local user.email "devilzhu1985@gmail.com"
+    if (-not $localName) {
+        git -C $RepoRoot config --local user.name "hongczhu"
+    }
+    $localEmail = "devilzhu1985@gmail.com"
+    $localName = git -C $RepoRoot config --local --get user.name 2>$null
 }
+Write-Host "Repo-local Git author: $localName <$localEmail>"
 
 function Try-CmdLink([string]$Flag, [string]$LinkPath, [string]$TargetPath) {
     $prev = $ErrorActionPreference
