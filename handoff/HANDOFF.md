@@ -1,33 +1,33 @@
 # Active Session Handoff (OG2 / IMMO)
 
-- **Last Updated**: 2026-11-30 (imported from WorkBuddy complete handoff)
+- **Last Updated**: 2026-12-01 (end-of-day park on HONGCZHU-PC2)
 - **Full Reference Archive**: `handoff/archive/OG2_IMMO_完整交接_2026-11-30.md`
-- **Active Perforce State (PC2)**:
-  - Default CL checkout: `//OG2Content/Develop/Content/Developers/hongczhu/Cinematic_Temp/LocalTemp/shot/LightingSetup.uasset#15` (`binary+l` exclusive)
-  - Recently submitted: **CL 270896** (`RubbleA` 4 MIs -> `M_Variation_Simple`, `SM_GroundPebble_A` keep 15%, Atrium external actors)
-  - Local untracked sandbox assets on PC2: `Garage_D_120_Full_RenderGraph` / `_RenderQueue_MRG` (rebuilt & 12-check verified 2026-11-30 19:20), `Garage_raw_root_*`, `RubbleA/`, `Ground2/`, `_wb_probe_tmp/`
-  - Source machine exclusive checkouts still held: `DemoGarage_Fight_RenderGraph`, `DemoGarage_Fight_RenderQueue_MRG`, `LightingSetup#14` (shelve/release before editing across boxes)
+- **Machine-Local State**: `.agents/state/machine.local.json` (gitignored; regenerate on any new box with `.\_agent_handoff\setup_box.ps1`)
 
-## Current Workstream Summary
+## Completed Today (2026-12-01)
+1. **Portable Safety Guards, 11 Skills & 118+ Scripts**:
+   - Hard-enforced `PreToolUse` hook (blocks `p4 submit` and uncl'd P4 mutations; `force_ask` on `p4 revert` / force-deletes) + `PostToolUse` edit ledger.
+   - Integrated all 9 OG skills (`og-material-swap`, `og-texture-pipeline`, `og-mesh-importer`, `og-mesh-decal`, `og2-unreal-asset-import`, `hunyuan3d-props-pipeline`, `h-art-asset-planner`, `static-html-bundle`, `grill-me`) + `park` & `resume`.
+   - Added idempotent post-sync `enable_mrq.py` (+ `Enable_MRQ.bat` and `Launch_Editor_SafeMRQ.bat`) because Perforce restricts checkout/shelving on `IMMO_Client.uproject`.
+2. **Garage 120fps Re-Render + RTX 4090 Bidirectional GPU Flow Smear (Updated Lighting + 125% Supersampling)**:
+   - Confirmed **C9** in `ue-crash-log.md`: `spatial_sample_count > 1` (`Spatial 4`) triggers `D3D12LegacyBarriers.cpp:339` (`HandleResourceDiscardTransitions`) on Frame 0 after warm-up even on fresh `L_Login` with boot `-ExecCmds`.
+   - **Proven 0-crash config**: `Spatial 1 + TSR + r.ScreenPercentage 125`, `temporal = 1`, all 7 engine MB cvars = `0`, 3 D3D12 cvars active.
+   - Rendered **7,482 / 7,482** fresh PNGs (`Demo_garage_seq_raw.Layer1.0000..7481.png`, 2560x1440, 41.10 GB) in **25.2 min** with 0 crashes -> `D:\OG2\_renders\Garage_D_120_Full_v2\`.
+   - Ran RTX 4090 bidirectional GPU optical-flow smear (`SUB=4, K=32` = 128 samples/frame, `flow_clamp=160`, `0.384 s/frame`) -> `D:\OG2\_renders\Garage_D_120_Full_v2_flowsmear\`.
+   - Encoded & decode-verified official **1,857-frame (61.90s @ 30fps)** deliverables:
+     - Master 1440p30 CRF 16: `D:\OG2\_renders\Garage_Full_flowsmear_v2_30fps.mp4` (146.45 MB, `decode_ok: true`)
+     - Share 1080p30 CRF 21 / 12M: `D:\OG2\_renders\Garage_Full_flowsmear_v2_1080p30_share.mp4` (52.10 MB, `decode_ok: true`)
+     - Poster JPEG: `D:\OG2\_renders\Garage_Full_flowsmear_v2_poster.jpg`
+3. **Prepared 90fps Alternate Pass (For Splicing Out Random Mid-Video Chaos Cloth Pop)**:
+   - Wrote `workspace-scripts/render/launch_90_render.py` (`90 fps`, `warm_up = 96`, `Spatial 1 + TSR + r.ScreenPercentage 125`, `temporal = 1`, engine MB off, output `D:\OG2\_renders\Garage_D_90_Full`).
+   - Ready to launch once Editor is on `L_Login` (paused because Editor was on `L_ChrLookDev_AXin`).
 
-| Workstream | Status | Next Step |
-| :--- | :--- | :--- |
-| RubbleA 4 MIs swap | Done (CL 270896) | None |
-| `SM_GroundPebble_A` Nanite keep 15% | Done (CL 270896) | Decide whether to keep `ConcreteBC` sandbox MI |
-| Ground2 Asphalt 3 MIs (`AsphaltPatch*` -> `M_Variation_Simple`) | A/B passed, awaiting approval | Write back from `L_Login` into new pending CL |
-| WaterWellBaseSkirt A–D Nanite triangles | Diagnosed (cannot roll back to #1 due to CL 252398 collision change) | Make 50/25/15/5 keep variants in `L_PebbleMesh_Review` -> pick -> `set_nanite_keep.py` in new CL |
-| Garage full 30fps engine-MB render | Done (`Garage_A_S1_30fps.mp4` / `Garage_Final_S4_30fps.mp4` on source box) | Deliver if look is approved |
-| Garage 120fps + optical-flow smear | Blocked by D3D12 barrier assert (`HandleResourceDiscardTransitions`); 120fps graph/queue rebuilt on PC2 | Launch Editor with `-ExecCmds` (3 D3D12 cvars), render `Garage_D_120_Full_RenderQueue_MRG`, run `post_render.py` (no parallel CUDA) |
-| Chaos cloth x temporal 8 (Plan A') | Shelved (bypassed via temporal 1 + TSR) | Revisit only if temporal 8 is needed later |
-
-## Open Decisions for Hong
-1. Deliver existing 30fps engine-MB full cut, or pursue 120fps + optical-flow smear?
-2. If D3D12 barrier assert still fires with `-ExecCmds`, is `r.RayTracing 0` acceptable?
-3. Add the sandbox graph/queue assets to P4 for multi-box sync, or rebuild locally per box via `workspace-scripts/handoff/rebuild_120_graph.py`?
-4. Approve Ground2 Asphalt 3 MIs write-back on `L_Login`?
-5. Keep or discard `MI_GroundPebble_A_ConcreteBC_POM` / `_v2`?
-
-## Imported Tooling
-- **9 OG Skills** integrated into `.agents/skills/` (`og-material-swap`, `og-texture-pipeline`, `og-mesh-importer`, `og-mesh-decal`, `og2-unreal-asset-import`, `hunyuan3d-props-pipeline`, `h-art-asset-planner`, `static-html-bundle`, `grill-me`) + `park` & `resume`.
-- **114 pre-written scripts** integrated into `_agent_handoff/workspace-scripts/` (`ground2/`, `handoff/`, `render/`, `rubble/`, `skirt/`).
-- `og-mesh-decal/_libs/` (125 MB cv2 binaries for Python 3.12) kept local in `d:\OG2\.agents\skills\og-mesh-decal\_libs\` and gitignored.
+## Exact Next Step on Resume
+1. **Garage 90fps Cloth-Pop Patch Render**:
+   - Open Editor on `L_Login` (via `Launch_Editor_SafeMRQ.bat` or normal launch after `Enable_MRQ.bat`).
+   - Run `launch_90_render.py` (~19 min for ~5,612 PNGs -> `D:\OG2\_renders\Garage_D_90_Full`).
+   - Run `flow_smear_gpu.py --sub 3 --k 42 --flow-clamp 200` (126 samples/frame) -> encode exact 1,857-frame `Garage_Full_flowsmear_90fps_30fps.mp4` aligned to `Garage_Full_flowsmear_v2_30fps.mp4` for splicing.
+2. **Other Pending Workstreams (from 2026-11-30 Archive)**:
+   - WaterWellBaseSkirt A-D Nanite keep variants (50/25/15/5) in `L_PebbleMesh_Review` (preserve CL 252398 collision edits).
+   - Ground2 Asphalt 3 MIs write-back (`M_Variation_Simple`) from `L_Login` once Hong approves.
+   - Decide fate of `MI_GroundPebble_A_ConcreteBC_POM` / `_v2`.
