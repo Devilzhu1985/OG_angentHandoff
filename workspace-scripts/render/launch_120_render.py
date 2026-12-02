@@ -41,9 +41,10 @@ def _resolve_aa(name):
 def run(
     result_file=None,
     queue_asset="/Game/Developers/hongczhu/Cinematic_Temp/Garage_D_120_Full_RenderQueue_MRG",
-    output_dir="D:/OG2/_renders/Garage_D_120_Full_S4",
+    output_dir="D:/OG2/_renders/Garage_D_120_Full_v2",
     spatial_samples=None,
     aa_method=None,
+    screen_percentage=None,
     allow_non_login=False,
     dry_run=True,
     **_,
@@ -152,10 +153,23 @@ def run(
                 if cdo:
                     cdo.set_editor_property("bSCCAutoAddNewFiles", prev_auto)
 
-        # 3. Load queue into subsystem and launch PIE executor
+        # 3. Load queue into subsystem, apply optional screen_percentage cvar override on the live job, and launch PIE
         live_queue = mpq_sub.get_queue()
         live_queue.delete_all_jobs()
         live_queue.copy_from(src_queue)
+        if screen_percentage is not None:
+            sp_val = float(screen_percentage)
+            live_job = live_queue.get_jobs()[0]
+            existing = [
+                (str(x.get_editor_property("name")), float(x.get_editor_property("value")))
+                for x in live_job.get_editor_property("console_variable_overrides")
+                if str(x.get_editor_property("name")).lower() != "r.screenpercentage"
+            ]
+            existing.append(("r.ScreenPercentage", sp_val))
+            live_job.set_editor_property("console_variable_overrides", existing)
+            unreal.SystemLibrary.execute_console_command(world, f"r.ScreenPercentage {sp_val:g}")
+            out["screen_percentage"] = sp_val
+            log(f"Applied r.ScreenPercentage = {sp_val:g} on live MRQ job ({len(existing)} cvar overrides)")
         executor = mpq_sub.render_queue_with_executor(unreal.MoviePipelinePIEExecutor)
         out["executor"] = str(executor)
         out["ok"] = bool(executor)
