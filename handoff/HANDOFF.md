@@ -1,33 +1,42 @@
 # Active Session Handoff (OG2 / IMMO)
 
-- **Last Updated**: 2026-12-01 (end-of-day park on HONGCZHU-PC2)
+- **Last Updated**: 2026-12-03 19:33 PST (end-of-day park on `HOT-SEAT-12`)
+- **Source Machine**: `HOT-SEAT-12` (`Hongczhu_hot_seat_12_IMMO`, `D:\OG2\UE5\IMMO_Client`)
 - **Full Reference Archive**: `handoff/archive/OG2_IMMO_完整交接_2026-11-30.md`
-- **Machine-Local State**: `.agents/state/machine.local.json` (gitignored; regenerate on any new box with `.\_agent_handoff\setup_box.ps1`)
+- **Machine-Local State**: `.agents/state/machine.local.json` (gitignored; regenerate on any new box with `.\OG_angentHandoff\setup_box.ps1`)
 
-## Completed Today (2026-12-01)
-1. **Portable Safety Guards, 11 Skills & 118+ Scripts**:
-   - Hard-enforced `PreToolUse` hook (blocks `p4 submit` and uncl'd P4 mutations; `force_ask` on `p4 revert` / force-deletes) + `PostToolUse` edit ledger.
-   - Integrated all 9 OG skills (`og-material-swap`, `og-texture-pipeline`, `og-mesh-importer`, `og-mesh-decal`, `og2-unreal-asset-import`, `hunyuan3d-props-pipeline`, `h-art-asset-planner`, `static-html-bundle`, `grill-me`) + `park` & `resume`.
-   - Added idempotent post-sync `enable_mrq.py` (+ `Enable_MRQ.bat` and `Launch_Editor_SafeMRQ.bat`) because Perforce restricts checkout/shelving on `IMMO_Client.uproject`.
-2. **Garage 120fps Re-Render + RTX 4090 Bidirectional GPU Flow Smear (Updated Lighting + 125% Supersampling)**:
-   - Confirmed **C9** in `ue-crash-log.md`: `spatial_sample_count > 1` (`Spatial 4`) triggers `D3D12LegacyBarriers.cpp:339` (`HandleResourceDiscardTransitions`) on Frame 0 after warm-up even on fresh `L_Login` with boot `-ExecCmds`.
-   - **Proven 0-crash config**: `Spatial 1 + TSR + r.ScreenPercentage 125`, `temporal = 1`, all 7 engine MB cvars = `0`, 3 D3D12 cvars active.
-   - Rendered **7,482 / 7,482** fresh PNGs (`Demo_garage_seq_raw.Layer1.0000..7481.png`, 2560x1440, 41.10 GB) in **25.2 min** with 0 crashes -> `D:\OG2\_renders\Garage_D_120_Full_v2\`.
-   - Ran RTX 4090 bidirectional GPU optical-flow smear (`SUB=4, K=32` = 128 samples/frame, `flow_clamp=160`, `0.384 s/frame`) -> `D:\OG2\_renders\Garage_D_120_Full_v2_flowsmear\`.
-   - Encoded & decode-verified official **1,857-frame (61.90s @ 30fps)** deliverables:
-     - Master 1440p30 CRF 16: `D:\OG2\_renders\Garage_Full_flowsmear_v2_30fps.mp4` (146.45 MB, `decode_ok: true`)
-     - Share 1080p30 CRF 21 / 12M: `D:\OG2\_renders\Garage_Full_flowsmear_v2_1080p30_share.mp4` (52.10 MB, `decode_ok: true`)
-     - Poster JPEG: `D:\OG2\_renders\Garage_Full_flowsmear_v2_poster.jpg`
-3. **Prepared 90fps Alternate Pass (For Splicing Out Random Mid-Video Chaos Cloth Pop)**:
-   - Wrote `workspace-scripts/render/launch_90_render.py` (`90 fps`, `warm_up = 96`, `Spatial 1 + TSR + r.ScreenPercentage 125`, `temporal = 1`, engine MB off, output `D:\OG2\_renders\Garage_D_90_Full`).
-   - Ready to launch once Editor is on `L_Login` (paused because Editor was on `L_ChrLookDev_AXin`).
+## Perforce State (Clean — Already Submitted by Hong)
+- **Active Shelved CLs**: None (`p4 opened` = `0` files on `Hongczhu_hot_seat_12_IMMO`).
+- **Submitted Today**:
+  - **CL `274423`** — `[Lighting] Lighting BP --story=138033641`:
+    - `BP_Lamp_KWC_Hanging_A_ParaExposed` (new hanging lamp BP, Slot 1 bulb DMI)
+    - `BP_TatooWorkLight_Rigged_ParaExposed` + `MI_KWC_TattooShop_StandLight_02_Off` + 4 full-res `SOURCE_MODEL` modular meshes (`SM_KWC_TattooShop_StandLight_{Base,GooseneckSeg,Head,Phone}`) with flexible `SplineMeshComponent` goosenecks, 3 `Transform` gizmo/numeric controls, and `LightOff` TRUE-only branch
+    - `BP_IndustrialWallLight_W_ParaExposed` + `MI_Props_Lighting_IndustrialLighting_01_03_Off` (`EmissiveBrightness = 0.0`)
+    - `BP_CeillingLight_01#14` (fixed `BackLightOn` exec-order bug, defaulted `BackLightOn = True`, exposed `BackLightIntensity = 4.0` EV)
+  - **CL `274425`** — `Eod check in, lighting over all tweak, npc lighting tweak, setdressing mod` (Atrium, MangaShop, TattooShop, BlackJiao, ApartmentLobby, `L_HK_Map` updates)
+- **Note**: 3 empty pending CL shells (`274275`, `274287`, `274377`, 0 open files / 0 shelved files) remain on `Hongczhu_hot_seat_12_IMMO` and can be deleted anytime.
+
+## Completed Today (2026-12-03 on `HOT-SEAT-12`)
+1. **Bootstrapped `HOT-SEAT-12` Workspace & Handoff Improvements**:
+   - Linked `OG_angentHandoff` (`GEMINI.md`, `.agents/`) on `HOT-SEAT-12` with Python 3.12 (`toolbuild`), Git, `gh`, and Blender 5.2.1 LTS.
+   - Updated `enable_mrq.py` (`--restore`), `setup_box.ps1`, `resume/SKILL.md`, and `GEMINI.md` for **just-in-time MRQ toggling** (never pre-enables `MovieRenderPipeline` in `IMMO_Client.uproject`).
+   - Added `from __future__ import annotations` in `p4_safety_guard.py` and `enable_mrq.py` for Python 3.9 compatibility.
+   - Logged **C10** (`RenderResource.cpp:254` when toggling Nanite right before `fast_build=True` in interactive Editor) in `ue-crash-log.md`.
+2. **Created Portable Skill `og-lighting-bp`**:
+   - Added `.agents/skills/og-lighting-bp/` (`SKILL.md`, `references/handoff-spec.md`, `scripts/ue/{probe_lamp,build_para_lamp_bp,verify_para_lamp_bp}.py`) and registered it in `GEMINI.md`.
+3. **Built, Render-Verified & Shipped 4 Lighting BPs (Submitted in CL `274423`)**:
+   - `BP_Lamp_KWC_Hanging_A_ParaExposed`
+   - `BP_TatooWorkLight_Rigged_ParaExposed` (with `Transform` controls + `SplineMeshComponent` goosenecks + full-res `SOURCE_MODEL` split)
+   - `BP_IndustrialWallLight_W_ParaExposed` + `MI_Props_Lighting_IndustrialLighting_01_03_Off`
+   - `BP_CeillingLight_01` uplight fix (`BackLightOn` + `BackLightIntensity`)
+4. **Exported Local DCC Reference FBX (Not in Perforce)**:
+   - `D:\WorkFiles\OG\Exports\SM_ShopWindow_Shelves_Open_3Bay_100pct.fbx` — 3 placed MangaShop `SM_ShopWindow_Shelves_Open` instances merged from full-res `SOURCE_MODEL` (`4,890` tris), baked scale `(0.695735, 0.6175, 0.705)` at `100%` FBX scale (`48.07 × 184.86 × 74.02 cm`), axis-aligned at origin. *(Copy manually if needed on another machine.)*
 
 ## Exact Next Step on Resume
-1. **Garage 90fps Cloth-Pop Patch Render**:
-   - Open Editor on `L_Login` (via `Launch_Editor_SafeMRQ.bat` or normal launch after `Enable_MRQ.bat`).
-   - Run `launch_90_render.py` (~19 min for ~5,612 PNGs -> `D:\OG2\_renders\Garage_D_90_Full`).
-   - Run `flow_smear_gpu.py --sub 3 --k 42 --flow-clamp 200` (126 samples/frame) -> encode exact 1,857-frame `Garage_Full_flowsmear_90fps_30fps.mp4` aligned to `Garage_Full_flowsmear_v2_30fps.mp4` for splicing.
-2. **Other Pending Workstreams (from 2026-11-30 Archive)**:
-   - WaterWellBaseSkirt A-D Nanite keep variants (50/25/15/5) in `L_PebbleMesh_Review` (preserve CL 252398 collision edits).
-   - Ground2 Asphalt 3 MIs write-back (`M_Variation_Simple`) from `L_Login` once Hong approves.
+1. **Sync P4** on the next machine (`p4 sync` picks up submitted CLs `274423` & `274425`) and pull this Git repo (`git pull`) to get the new `og-lighting-bp` skill + MRQ/hook fixes.
+2. **If continuing MangaShop shelves DCC edit**: copy `D:\WorkFiles\OG\Exports\SM_ShopWindow_Shelves_Open_3Bay_100pct.fbx` from `HOT-SEAT-12` (or re-export via `GeometryScript` `SOURCE_MODEL`).
+3. **Carry-Over Workstreams (from 2026-12-01)**:
+   - **Garage 90fps Cloth-Pop Patch Render**: Run `enable_mrq.py` just-in-time on `L_Login`, run `workspace-scripts/render/launch_90_render.py` (~19 min -> `D:\OG2\_renders\Garage_D_90_Full`), run `flow_smear_gpu.py --sub 3 --k 42 --flow-clamp 200`, then `enable_mrq.py --restore`.
+   - **WaterWellBaseSkirt A–D** Nanite keep variants (`50/25/15/5`) in `L_PebbleMesh_Review` (preserve CL `252398` collision edits).
+   - **Ground2 Asphalt 3 MIs** write-back (`M_Variation_Simple`) from `L_Login` once approved.
    - Decide fate of `MI_GroundPebble_A_ConcreteBC_POM` / `_v2`.

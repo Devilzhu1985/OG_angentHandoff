@@ -43,6 +43,7 @@ Read `.agents/skills/og-texture-pipeline/references/ue-crash-log.md` before writ
    - Never run two UE Editors simultaneously (they collide on Python remote execution multicast `239.0.0.1:6766`).
    - Never blindly retry after a crash — run `.agents/skills/og-texture-pipeline/scripts/check_last_crash.py`, inspect `Saved/Crashes/*/CrashContext.runtime-xml`, and log our-script crashes to `ue-crash-log.md`.
 7. **MRQ / D3D12 Rendering**:
+   - **Just-in-time MRQ plugin toggle**: Do NOT leave `MovieRenderPipeline` enabled in `IMMO_Client.uproject` during normal work, `setup_box.ps1`, or `resume`. Enable it right before launching a render (`python .agents/scripts/enable_mrq.py`) and restore the original `.uproject` right after (`python .agents/scripts/enable_mrq.py --restore`).
    - Never run CUDA workloads in parallel with MRQ rendering (VRAM OOM / RayTracingPageFault).
    - Never use `MoviePipelineNewProcessExecutor` (`MissionGraphEditor` is `UncookedOnly` and asserts `GEditor` in `-game`).
    - Launch Editor with `-ExecCmds="d3d12.AllowDiscardResources 0,d3d12.BatchResourceBarriers 0,d3d12.DisableDiscardOfDepthResources 1"` before MRQ renders (PIE startup assert can fire before graph/job cvars apply).
@@ -75,6 +76,7 @@ Read `.agents/skills/og-texture-pipeline/references/ue-crash-log.md` before writ
 ## 6. Installed Skills & Pre-Written Scripts
 
 All skills live in `.agents/skills/` (use their pre-written CLIs/scripts instead of rewriting inline code):
+- `og-lighting-bp` — Build and verify parameterized `ParaExposed` UE5 lighting Blueprints from pasted/placed mesh actors or existing lamp BPs (`scripts/ue/probe_lamp.py`, `build_para_lamp_bp.py`, `verify_para_lamp_bp.py`).
 - `og-material-swap` — Audit/convert/review/write-back legacy MIs onto approved master materials (`scripts/swap.py`).
 - `og-texture-pipeline` — Texture survey, MRO packing, SRO repair, UE remote bridge (`ue_run.py`, `check_last_crash.py`, `ue-crash-log.md`).
 - `og-mesh-importer` — Mesh Importer v1.0.6 CLI (`scripts/mesh_import_cli.py scan / import / --apply`).

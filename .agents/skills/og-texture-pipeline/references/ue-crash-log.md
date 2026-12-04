@@ -118,6 +118,11 @@ as `_0000` in almost every session: non-fatal ensure, engine noise — ignore.
 - Guard: Do not use `spatial_sample_count > 1` on this UE 5.8.3 build without testing `r.RDG.TransientAllocator 0` first;
   use `spatial_sample_count = 1` + TSR (optionally higher `r.ScreenPercentage` for supersampling).
 
+### C10 — 2026-12-03 16:12 — `build_from_static_mesh_descriptions(fast_build=True)` after `set_nanite_settings(..., True)` deletes unreleased `FRenderResource`
+- Symptom: `Fatal error: A FRenderResource was deleted without being released first! [Resource=None, Owner=.../SM_KWC_TattooShop_StandLight_GooseneckSeg [LOD0]]` (`RenderResource.cpp:254`) inside `/Script/Engine.StaticMesh.BuildFromStaticMeshDescriptions`.
+- Cause: `build_tatoo_assets.py` duplicated a Nanite StaticMesh, called `StaticMeshEditorSubsystem.set_nanite_settings(sm, ns, True)` (rebuilding live LOD0 render resources in the interactive Editor), and immediately called `sm.build_from_static_mesh_descriptions([desc], fast_build=True)` on the same mesh. `fast_build=True` replaces LOD0 without flushing/releasing the just-created `FRenderResource`.
+- Guard: Never call `build_from_static_mesh_descriptions(..., fast_build=True)` after `set_nanite_settings(..., True)` in the interactive Editor. Either pass `fast_build=False` and apply `set_nanite_settings` *after* geometry build (or run pure StaticMesh creation in headless `UnrealEditor-Cmd.exe -SCCProvider=None -nullrhi`), or use `GeometryScript_AssetUtils.copy_mesh_to_static_mesh` which properly releases render resources.
+
 ## General guards (from the above + earlier sessions)
 - Don't modify (reparent, clear params, change static switches, delete) materials or textures that are
   loaded in the current world or open in an asset editor. Open an empty level first.

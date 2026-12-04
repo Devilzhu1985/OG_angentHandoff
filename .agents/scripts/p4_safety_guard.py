@@ -10,6 +10,8 @@ Enforces:
 4. Preserves normal approval prompts (`ask`) for any `BypassSandbox: true` command.
 """
 
+from __future__ import annotations
+
 import json
 import os
 import re

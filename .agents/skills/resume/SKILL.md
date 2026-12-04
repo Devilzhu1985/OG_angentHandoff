@@ -12,7 +12,7 @@ Run this procedure when arriving at a different computer or starting a new sessi
 1. **Pull Latest Handoff & Guardrails**:
    - Run `git -C _agent_handoff pull --ff-only`.
    - If `.agents/state/machine.local.json` is missing (or this is a new box), run `.\_agent_handoff\setup_box.ps1` (or `python .agents/scripts/detect_machine.py`).
-   - Run `python .agents/scripts/enable_mrq.py` after any `p4 sync` so `MovieRenderPipeline` stays enabled in local `IMMO_Client.uproject` without clobbering teammates' plugin changes.
+   - Do **not** pre-enable `MovieRenderPipeline` in `IMMO_Client.uproject` on resume; run `python .agents/scripts/enable_mrq.py` just-in-time right before launching a render and `python .agents/scripts/enable_mrq.py --restore` afterward.
 
 2. **Read Local Machine Config & Handoff Notes**:
    - Read `.agents/state/machine.local.json` to get this machine's `<P4CLIENT>`, `<P4ROOT>`, and Blender path.

@@ -1,16 +1,25 @@
 #!/usr/bin/env python3
-"""Idempotently ensure MovieRenderPipeline is enabled in local IMMO_Client.uproject.
+"""Just-in-time MovieRenderPipeline toggler for local IMMO_Client.uproject.
 
 Because Perforce server protections block `p4 edit` / `p4 shelve` on IMMO_Client.uproject,
-run this after any `p4 sync` (or via setup_box.ps1 / resume skill) to cleanly re-enable
-MovieRenderPipeline without clobbering newly synced plugins from other teammates.
+keep the file untouched during normal work and toggle it only right around a render:
+  - Before render: `python .agents/scripts/enable_mrq.py`
+    (records original bytes + read-only state in gitignored `.agents/state/uproject.mrq_backup.json`
+    and enables MovieRenderPipeline cleanly)
+  - After render:  `python .agents/scripts/enable_mrq.py --restore`
+    (restores the exact original `.uproject` bytes and read-only flag)
 """
 
+from __future__ import annotations
+
+import argparse
+import base64
 import json
 import os
 import stat
-import sys
 from pathlib import Path
+
+BACKUP_FILE = Path(__file__).resolve().parent.parent / "state" / "uproject.mrq_backup.json"
 
 
 def locate_uproject() -> Path:
@@ -40,7 +49,8 @@ def locate_uproject() -> Path:
 
 
 def ensure_mrq_enabled(uproject: Path) -> bool:
-    raw = uproject.read_text(encoding="utf-8")
+    raw_bytes = uproject.read_bytes()
+    raw = raw_bytes.decode("utf-8")
     data = json.loads(raw)
     plugins = data.get("Plugins", [])
     for p in plugins:
@@ -50,8 +60,25 @@ def ensure_mrq_enabled(uproject: Path) -> bool:
 
     # Clear read-only flag if P4 sync restored it
     mode = uproject.stat().st_mode
-    if not (mode & stat.S_IWRITE):
+    was_readonly = not bool(mode & stat.S_IWRITE)
+    if was_readonly:
         os.chmod(uproject, mode | stat.S_IWRITE)
+
+    # Save exact pre-render backup once (don't overwrite an existing active backup)
+    if not BACKUP_FILE.is_file():
+        BACKUP_FILE.parent.mkdir(parents=True, exist_ok=True)
+        BACKUP_FILE.write_text(
+            json.dumps(
+                {
+                    "uproject": str(uproject),
+                    "was_readonly": was_readonly,
+                    "content_b64": base64.b64encode(raw_bytes).decode("ascii"),
+                },
+                indent=2,
+            )
+            + "\n",
+            encoding="utf-8",
+        )
 
     # Preserve exact UE tab formatting by inserting cleanly right after `"Plugins": [`
     needle = '\t"Plugins": ['
@@ -80,13 +107,38 @@ def ensure_mrq_enabled(uproject: Path) -> bool:
         data["Plugins"] = plugins
         uproject.write_text(json.dumps(data, indent="\t") + "\n", encoding="utf-8")
 
-    print(f"PATCHED: Enabled MovieRenderPipeline in {uproject}")
+    print(f"PATCHED: Enabled MovieRenderPipeline in {uproject} (backup saved for --restore)")
+    return True
+
+
+def restore_uproject(uproject_override: Path | None = None) -> bool:
+    if not BACKUP_FILE.is_file():
+        print("OK: No MRQ backup found; IMMO_Client.uproject was not patched by enable_mrq.py.")
+        return False
+    meta = json.loads(BACKUP_FILE.read_text(encoding="utf-8"))
+    target = uproject_override or Path(meta["uproject"])
+    raw_bytes = base64.b64decode(meta["content_b64"])
+    mode = target.stat().st_mode
+    if not (mode & stat.S_IWRITE):
+        os.chmod(target, mode | stat.S_IWRITE)
+    target.write_bytes(raw_bytes)
+    if meta.get("was_readonly"):
+        os.chmod(target, stat.S_IREAD)
+    BACKUP_FILE.unlink()
+    print(f"RESTORED: Reverted {target} to its original pre-render state.")
     return True
 
 
 def main() -> None:
-    uproj = Path(sys.argv[1]) if len(sys.argv) > 1 else locate_uproject()
-    ensure_mrq_enabled(uproj)
+    parser = argparse.ArgumentParser(description="Just-in-time MovieRenderPipeline toggler.")
+    parser.add_argument("uproject", nargs="?", help="Optional path to IMMO_Client.uproject")
+    parser.add_argument("--restore", action="store_true", help="Restore original .uproject after render")
+    args = parser.parse_args()
+    uproj = Path(args.uproject) if args.uproject else None
+    if args.restore:
+        restore_uproject(uproj)
+    else:
+        ensure_mrq_enabled(uproj or locate_uproject())
 
 
 if __name__ == "__main__":
