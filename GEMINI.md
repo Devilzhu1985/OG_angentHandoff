@@ -55,8 +55,9 @@ Read `.agents/skills/og-texture-pipeline/references/ue-crash-log.md` before writ
 
 ## 3. Project Art & Material Conventions
 
+- **NEVER Alter Master Materials or Material Templates (MANDATORY)**: Never edit or save any master material (`M_*`), material template (`MT_*`), or shared material function (`MF_*`). Only create/edit Material Instances (`MI_*`) and textures.
 - **Approved Material Root**: `/Game/OG2/IMMOArts/Materials/` (props template: `03_MaterialTemplates/GenericShaders/MT_Props_MS`; scanned Nanite props: `M_Variation_Simple`).
-- **Textures**: Store under `.../Texture/`, max resolution 4096 (4K), `_MRO` passes project validator (`_SRO` does not). R = studio-band metal+spec, G = roughness, B = AO.
+- **Textures**: Store under `.../Texture/` (or `<Category>/Textures/` under `Environments/Decal/`), max resolution 4096 (4K), `_MRO` passes project validator (`_SRO` does not). R = studio-band metal+spec, G = roughness, B = AO.
 - **Dry-run first**: Always preview/dry-run and get Hong's confirmation before `--apply` or write-back.
 
 ## 4. Version Control, IP & File Safety Boundaries
@@ -87,4 +88,4 @@ All skills live in `.agents/skills/` (use their pre-written CLIs/scripts instead
 - `static-html-bundle` — Self-contained offline single-file HTML bundler.
 - `grill-me` — Relentless design/plan stress-test interview.
 - `park` / `resume` — Multi-machine Perforce shelve + Git handoff workflows.
-- Pre-written session scripts (120fps MRG rebuild/verify, headless runner, ground2/rubble/skirt/render helpers): `_agent_handoff/workspace-scripts/`.
+- Pre-written session scripts (120fps MRG rebuild/verify, headless runner, headless offscreen CineCamera 360 cubemap capture in `workspace-scripts/cubemap/`, ground2/rubble/skirt/render helpers): `_agent_handoff/workspace-scripts/`.
